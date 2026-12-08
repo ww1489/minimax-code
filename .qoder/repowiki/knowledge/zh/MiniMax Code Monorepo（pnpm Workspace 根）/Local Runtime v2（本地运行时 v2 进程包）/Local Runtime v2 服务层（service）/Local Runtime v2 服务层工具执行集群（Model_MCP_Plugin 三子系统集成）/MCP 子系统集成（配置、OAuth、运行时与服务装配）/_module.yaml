@@ -1,0 +1,23 @@
+schema_version: 1
+module_path: local_runtime_v2/service_layer/tool_execution_cluster/mcp_subsystem
+title: MCP 子系统集成（配置、OAuth、运行时与服务装配）
+scope:
+    - packages/local-runtime-v2/src/service/mcp/
+source_files: []
+depends_on: []
+related_to: []
+kk_module_id: f165b368-e1e9-4d08-a163-b365aaa73d38
+kk_ordinal: 1
+kk_cards:
+    architecture_design:
+        id: 8478e236-83b2-4a94-a709-1599079c2e13
+        title: MCP 子系统集成（配置、OAuth、运行时与服务装配）
+    coding_conventions:
+        id: 9391808f-d18c-41f4-a77f-5cb7eeb4da17
+        title: MCP 子系统集成（配置、OAuth、运行时与服务装配）
+    overview:
+        id: d50e2ddd-70dd-403e-9f92-c635eddf023a
+        title: MCP 子系统集成（配置、OAuth、运行时与服务装配）
+    tech_stack:
+        id: d875161d-ac78-443d-8565-8f3662781d2d
+        title: MCP 子系统集成（配置、OAuth、运行时与服务装配）

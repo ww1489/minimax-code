@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="366" viewBox="0 0 900 366" role="img" aria-labelledby="d05-title d05-desc" lang="zh-CN" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="20" fill="#f8fafc">
+  <title id="d05-title">已开启按需披露时，先找用法，再做业务</title>
+  <desc id="d05-desc">这是非 PTC 示例。用户想查工单，先通过 tool_search 获取工具名称和参数说明，再通过 mcp_invoke 执行查询，模型才得到工单状态。搜索本身不返回业务数据，也不动态注册工具。再查另一张工单时，如果历史仍有用法，可以直接查询，不必再次搜索。</desc>
+  <defs>
+    <marker id="d05-arrow" markerWidth="10" markerHeight="8" refX="10" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M 0 0 L 10 4 L 0 8 Z" fill="#94a3b8"/></marker>
+  </defs>
+  <rect width="900" height="366" fill="#0f172a"/>
+  <g fill="none" stroke="#94a3b8" stroke-width="2" marker-end="url(#d05-arrow)">
+    <path d="M 192 180 H 250"/>
+    <path d="M 440 180 H 498"/>
+    <path d="M 674 180 H 732"/>
+  </g>
+  <g stroke-width="2">
+    <rect x="28" y="122" width="164" height="112" rx="10" fill="#0c2234" stroke="#22d3ee"/>
+    <rect x="250" y="122" width="190" height="112" rx="10" fill="#0b2d31" stroke="#34d399"/>
+    <rect x="498" y="122" width="176" height="112" rx="10" fill="#0b2d31" stroke="#34d399"/>
+    <rect x="732" y="122" width="140" height="112" rx="10" fill="#172033" stroke="#94a3b8"/>
+  </g>
+  <text x="28" y="49" font-size="28" font-weight="700">已开启按需披露时，先找用法，再做业务</text>
+  <text x="28" y="82" font-size="18" fill="#cbd5e1">非 PTC 示例：先搜索说明，再调用工具。</text>
+  <g text-anchor="middle">
+    <text x="110" y="170">用户想查工单</text>
+    <text x="110" y="205" font-size="16" fill="#cbd5e1">比如 DEMO-42</text>
+    <text x="345" y="170">找到工具用法</text>
+    <text x="345" y="205" font-size="16" fill="#cbd5e1">tool_search</text>
+    <text x="586" y="170">执行工单查询</text>
+    <text x="586" y="205" font-size="16" fill="#cbd5e1">mcp_invoke</text>
+    <text x="802" y="170">模型得到</text>
+    <text x="802" y="205">工单状态</text>
+    <g font-size="16" fill="#cbd5e1">
+      <text x="221" y="163">先找</text>
+      <text x="469" y="163">再查</text>
+      <text x="703" y="163">返回</text>
+    </g>
+    <text x="450" y="279">搜索返回名称和参数说明，不是工单数据，也不动态注册工具。</text>
+    <text x="450" y="330">再查另一张工单：历史仍有用法 → 可直接查询，不必再搜索。</text>
+  </g>
+</svg>

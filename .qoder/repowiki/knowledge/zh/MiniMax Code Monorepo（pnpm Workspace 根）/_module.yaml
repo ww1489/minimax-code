@@ -1,0 +1,58 @@
+schema_version: 1
+module_path: root
+title: MiniMax Code Monorepo（pnpm Workspace 根）
+scope:
+    - README.md
+    - README_ZH.md
+    - AGENTS.md
+    - CONTRIBUTING.md
+    - LICENSE-STATUS.md
+    - SECURITY.md
+    - .eslintrc.cjs
+    - .gitignore
+    - .npmrc
+    - package.json
+    - pnpm-workspace.yaml
+    - tsconfig.node.json
+    - vitest.oss.config.mjs
+source_files: []
+depends_on: []
+related_to: []
+kk_module_id: 26eeda40-c837-4b60-af5b-1305d0db4cf1
+kk_cards:
+    architecture_design:
+        id: 94ff16b4-2807-432c-83cb-a15cdaa16720
+        title: MiniMax Code Monorepo（pnpm Workspace 根）
+    coding_conventions:
+        id: 5665b4fd-ce75-4753-a95a-8bef8b5070a7
+        title: MiniMax Code Monorepo（pnpm Workspace 根）
+    overview:
+        id: fd97b9db-189f-47c5-8434-4e55f9875a4b
+        title: MiniMax Code Monorepo（pnpm Workspace 根）
+    tech_stack:
+        id: 0f5b65e9-955c-4625-b3c8-57f703b2e762
+        title: MiniMax Code Monorepo（pnpm Workspace 根）
+    unique_setup_and_commands:
+        id: 4e37fd2b-bffd-4d23-8d00-139a93d7da6c
+        title: MiniMax Code Monorepo（pnpm Workspace 根）
+    build_system:
+        id: 5dd1443b-f6c8-477f-bc7a-d33aa20cf7fa
+        title: 构建系统与发布流水线（pnpm + esbuild + GitHub Actions）
+    configuration_system:
+        id: e6019c0b-92e3-4133-987c-81fb076f8204
+        title: Mavis YAML + 环境变量 + 私钥文件三层配置系统
+    dependency_management:
+        id: e369b9c1-35d6-40be-9d68-264d17b9fdb1
+        title: pnpm Workspace 多语言依赖统一管理（含补丁与锁定）
+    error_handling:
+        id: 2809adf0-3b8c-4124-b010-ebd2ee7a325f
+        title: MiniMax Code 错误处理体系：分层错误类、结构化失败码、前端展示与可观测上报
+    logging_system:
+        id: 979fb5d6-5c88-49c2-af20-739716e7157c
+        title: pino 结构化日志 + 双通道 (stdout + 磁盘轮转) 日志系统
+kk_repo_cards:
+    - build_system
+    - configuration_system
+    - dependency_management
+    - error_handling
+    - logging_system

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="308" viewBox="0 0 900 308" role="img" aria-labelledby="d01-title d01-desc" lang="zh-CN" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="20" fill="#f8fafc">
+  <title id="d01-title">一次任务，谁负责哪一段？</title>
+  <desc id="d01-desc">用户输入任务，MiniMax 准备会话和工具，pi 推进模型与工具循环，宿主保存并展示结果。这是任务分工，不是四个独立服务。</desc>
+  <defs>
+    <marker id="d01-arrow" markerWidth="10" markerHeight="8" refX="10" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M 0 0 L 10 4 L 0 8 Z" fill="#94a3b8"/></marker>
+  </defs>
+  <rect width="900" height="308" fill="#0f172a"/>
+  <g fill="none" stroke="#94a3b8" stroke-width="2" marker-end="url(#d01-arrow)">
+    <path d="M 198 165 H 253"/>
+    <path d="M 428 165 H 483"/>
+    <path d="M 673 165 H 728"/>
+  </g>
+  <g stroke-width="2">
+    <rect x="28" y="108" width="170" height="114" rx="10" fill="#0c2234" stroke="#22d3ee"/>
+    <rect x="253" y="108" width="175" height="114" rx="10" fill="#0b2d31" stroke="#34d399"/>
+    <rect x="483" y="108" width="190" height="114" rx="10" fill="#0b2d31" stroke="#34d399"/>
+    <rect x="728" y="108" width="144" height="114" rx="10" fill="#0b2d31" stroke="#34d399"/>
+  </g>
+  <text x="28" y="49" font-size="28" font-weight="700">一次任务，谁负责哪一段？</text>
+  <g text-anchor="middle">
+    <text x="113" y="155" font-size="22">用户输入</text>
+    <text x="113" y="190" font-size="16" fill="#cbd5e1">“帮我改代码”</text>
+    <text x="340.5" y="153" font-size="22">MiniMax</text>
+    <text x="340.5" y="190">准备会话和工具</text>
+    <text x="578" y="142" font-size="22">pi</text>
+    <text x="578" y="174">推进模型</text>
+    <text x="578" y="203">与工具循环</text>
+    <text x="800" y="153" font-size="22">宿主</text>
+    <text x="800" y="190">保存并展示</text>
+    <g font-size="16" fill="#cbd5e1">
+      <text x="225.5" y="148">提交</text>
+      <text x="455.5" y="148">交给</text>
+      <text x="700.5" y="148">回传</text>
+    </g>
+    <text x="450" y="278">pi 负责反复问模型，MiniMax 负责本地执行与产品能力。</text>
+  </g>
+</svg>

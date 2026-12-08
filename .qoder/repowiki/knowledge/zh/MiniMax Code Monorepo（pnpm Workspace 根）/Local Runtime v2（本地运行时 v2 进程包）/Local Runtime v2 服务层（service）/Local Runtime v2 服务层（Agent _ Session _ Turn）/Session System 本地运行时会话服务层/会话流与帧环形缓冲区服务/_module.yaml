@@ -1,0 +1,27 @@
+schema_version: 1
+module_path: local_runtime_v2/service_layer/agent_session_turn/session_system/stream
+title: 会话流与帧环形缓冲区服务
+scope:
+    - packages/local-runtime-v2/src/service/session-system/stream/
+source_files: []
+depends_on: []
+related_to:
+    - path: local_runtime_v2/service_layer/agent_session_turn/session_system/messages
+      reason: Session Stream 与 Messages/Queue 共同构成会话持久化与回放流：Stream 基于帧环形缓冲 + 持久回放，被 messages 消费。
+    - path: local_runtime_v2/service_layer/agent_session_turn/turn_system
+      reason: Session Stream 以有序帧环形缓冲 + 持久回放支撑 Turn 执行期间的流式写入与订阅推送。
+kk_module_id: 9b76d785-bfc8-4614-834f-6d1bd3047129
+kk_ordinal: 7
+kk_cards:
+    architecture_design:
+        id: c89c655f-9044-4375-9851-70e0439eee9a
+        title: 会话流与帧环形缓冲区服务
+    coding_conventions:
+        id: 895eb122-fc2d-4794-a5d4-0ef9014729a7
+        title: 会话流与帧环形缓冲区服务
+    overview:
+        id: 728634c0-c408-4666-9d8f-0f5e487decad
+        title: 会话流与帧环形缓冲区服务
+    tech_stack:
+        id: e6ac3871-ec22-434e-82a4-1d8b33fa7ea3
+        title: 会话流与帧环形缓冲区服务

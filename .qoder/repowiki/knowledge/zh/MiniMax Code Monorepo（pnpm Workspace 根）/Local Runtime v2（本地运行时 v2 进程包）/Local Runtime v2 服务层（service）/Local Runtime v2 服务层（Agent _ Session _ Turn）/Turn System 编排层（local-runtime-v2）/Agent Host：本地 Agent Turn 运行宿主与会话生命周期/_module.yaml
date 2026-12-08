@@ -1,0 +1,24 @@
+schema_version: 1
+module_path: local_runtime_v2/service_layer/agent_session_turn/turn_system/agent_host
+title: Agent Host：本地 Agent Turn 运行宿主与会话生命周期
+scope:
+    - packages/local-runtime-v2/src/service/turn-system/agent-host/
+source_files: []
+depends_on: []
+related_to:
+    - path: local_runtime_v2/service_layer/agent_session_turn/turn_system/execution
+      reason: Turn Execution 通过 initializeTurnSystem 装配 AgentHost、Compaction、Runaway Guard 与 Persistence，共同驱动单条 Turn 生命周期。
+kk_module_id: 4da463b0-2593-4c5d-9ad2-0b217988e81c
+kk_cards:
+    architecture_design:
+        id: 603c07f7-82a1-4456-a574-d1c547ae31ba
+        title: Agent Host：本地 Agent Turn 运行宿主与会话生命周期
+    coding_conventions:
+        id: de8f299c-ecef-4dc1-a89a-4ca37f8cd791
+        title: Agent Host：本地 Agent Turn 运行宿主与会话生命周期
+    overview:
+        id: 5d78af3a-4347-4ac2-8763-3431858f6b74
+        title: Agent Host：本地 Agent Turn 运行宿主与会话生命周期
+    tech_stack:
+        id: 047fb76f-edd0-45c5-ae22-488a10139cc7
+        title: Agent Host：本地 Agent Turn 运行宿主与会话生命周期

@@ -1,0 +1,27 @@
+schema_version: 1
+module_path: agent_runtime
+title: Agent 运行时扩展层（@mavis/agent-runtime）
+scope:
+    - packages/agent-runtime/
+source_files: []
+depends_on: []
+related_to:
+    - path: agent_extension
+      reason: Agent Extension 适配器将会话报告、权限、技能、来源引用等能力对接到 agent-runtime 的 Extension SPI 生命周期。
+    - path: agent_core
+      reason: "@mavis/agent-runtime 在 @mavis/agent-core 之上装配 per-turn 扩展，并从其 exports 复用工具与 next-step 契约类型。"
+kk_module_id: 821a9919-6987-4124-af09-6a06193bf9ba
+kk_ordinal: 3
+kk_cards:
+    architecture_design:
+        id: 9adf1dfd-d326-419c-b230-501703930323
+        title: Agent 运行时扩展层（@mavis/agent-runtime）
+    coding_conventions:
+        id: e214b891-cf8b-4843-9a10-45f49daef371
+        title: Agent 运行时扩展层（@mavis/agent-runtime）
+    overview:
+        id: 0c231926-a667-4512-ae74-21bec36c99df
+        title: Agent 运行时扩展层（@mavis/agent-runtime）
+    tech_stack:
+        id: b6702640-85b3-44de-aaed-39c119e683ee
+        title: Agent 运行时扩展层（@mavis/agent-runtime）

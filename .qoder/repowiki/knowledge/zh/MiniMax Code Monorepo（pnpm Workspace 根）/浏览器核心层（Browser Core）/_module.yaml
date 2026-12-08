@@ -1,0 +1,26 @@
+schema_version: 1
+module_path: browser_core
+title: 浏览器核心层（Browser Core）
+scope:
+    - packages/browser-core/
+source_files: []
+depends_on: []
+related_to: []
+kk_module_id: cd4c0caa-9fdf-4341-a52b-f198a3a3c0a8
+kk_ordinal: 5
+kk_cards:
+    architecture_design:
+        id: ad499bf3-cf08-4b1d-b481-efa56c3964cd
+        title: 浏览器核心层（Browser Core）
+    coding_conventions:
+        id: 4f6358c9-3698-4eae-bafb-43a382fbaa5e
+        title: 浏览器核心层（Browser Core）
+    overview:
+        id: b72f628b-73ba-489a-b7a8-15e915c3b3b8
+        title: 浏览器核心层（Browser Core）
+    tech_stack:
+        id: e2368027-a389-46ac-955d-245466dc3fab
+        title: 浏览器核心层（Browser Core）
+    unique_setup_and_commands:
+        id: 1bd4d795-c873-435b-a4c5-b638536de691
+        title: 浏览器核心层（Browser Core）

@@ -1,0 +1,23 @@
+schema_version: 1
+module_path: local_runtime_v2/service_layer/agent_session_turn/session_system/messages
+title: 会话消息持久化与回放仓储
+scope:
+    - packages/local-runtime-v2/src/service/session-system/messages/
+source_files: []
+depends_on: []
+related_to: []
+kk_module_id: a550990b-61e6-4250-8e55-893904696548
+kk_ordinal: 1
+kk_cards:
+    architecture_design:
+        id: f10a6d8f-1fcc-4e8d-912a-a7471db924ba
+        title: 会话消息持久化与回放仓储
+    coding_conventions:
+        id: 963fd075-b631-4d64-a784-2f664443446d
+        title: 会话消息持久化与回放仓储
+    overview:
+        id: c21ec5a8-40fc-4e9b-9613-8cde45e76b8d
+        title: 会话消息持久化与回放仓储
+    tech_stack:
+        id: d30098a4-6187-40a3-ba23-baa05afda8d5
+        title: 会话消息持久化与回放仓储

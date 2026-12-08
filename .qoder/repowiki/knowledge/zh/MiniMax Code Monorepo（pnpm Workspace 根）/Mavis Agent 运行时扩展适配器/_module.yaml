@@ -1,0 +1,26 @@
+schema_version: 1
+module_path: agent_extension
+title: Mavis Agent 运行时扩展适配器
+scope:
+    - packages/agent-extension/
+source_files: []
+depends_on: []
+related_to: []
+kk_module_id: a1f2a7f4-9fa1-409f-a9ee-0e3d1cfbfaaf
+kk_ordinal: 1
+kk_cards:
+    architecture_design:
+        id: 4b390529-b363-4f51-b6b9-1010fda094fe
+        title: Mavis Agent 运行时扩展适配器
+    coding_conventions:
+        id: aa7b96cc-a85e-4387-ba84-252e4cdb7d3c
+        title: Mavis Agent 运行时扩展适配器
+    overview:
+        id: 3fd5a210-ae71-4bf3-bcc6-9b58a03d9465
+        title: Mavis Agent 运行时扩展适配器
+    tech_stack:
+        id: e5089489-b060-4e36-a6d8-3b4384ab3a25
+        title: Mavis Agent 运行时扩展适配器
+    unique_setup_and_commands:
+        id: 4ac3c5c8-4284-49b8-bd31-e7f6deca5eea
+        title: Mavis Agent 运行时扩展适配器

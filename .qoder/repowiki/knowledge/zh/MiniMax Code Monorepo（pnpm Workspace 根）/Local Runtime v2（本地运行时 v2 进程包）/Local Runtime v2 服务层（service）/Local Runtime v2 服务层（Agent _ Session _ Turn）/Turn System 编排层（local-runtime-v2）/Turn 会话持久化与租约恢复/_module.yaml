@@ -1,0 +1,28 @@
+schema_version: 1
+module_path: local_runtime_v2/service_layer/agent_session_turn/turn_system/persistence
+title: Turn 会话持久化与租约恢复
+scope:
+    - packages/local-runtime-v2/src/service/turn-system/persistence/
+source_files: []
+depends_on: []
+related_to:
+    - path: local_runtime_v2/service_layer/agent_session_turn/turn_system/execution
+      reason: Turn 持久化提供 Drizzle ORM 表与分布式租约（lockfile）给 Execution/Lifecycle 使用以实现进程重启恢复。
+kk_module_id: 5d25f558-51a4-4ee2-b162-ed924233aa53
+kk_ordinal: 4
+kk_cards:
+    architecture_design:
+        id: 2fda2f57-5b84-4273-8fc4-d226a65cd8a3
+        title: Turn 会话持久化与租约恢复
+    coding_conventions:
+        id: bf1ec108-c860-4872-a793-fcf932feab8c
+        title: Turn 会话持久化与租约恢复
+    overview:
+        id: 9ceb731d-1ec9-4907-b725-3450c2e169c3
+        title: Turn 会话持久化与租约恢复
+    tech_stack:
+        id: 9d23181a-af52-4eac-adde-40a0781ad00f
+        title: Turn 会话持久化与租约恢复
+    unique_setup_and_commands:
+        id: 918c1a54-9b33-403f-95cc-fcd211ecf66b
+        title: Turn 会话持久化与租约恢复

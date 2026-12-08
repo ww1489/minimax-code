@@ -1,0 +1,26 @@
+schema_version: 1
+module_path: local_runtime_v2/test_suite
+title: 本地运行时 v2 测试套件
+scope:
+    - packages/local-runtime-v2/test/
+source_files: []
+depends_on: []
+related_to: []
+kk_module_id: 7b8171bd-81ba-4756-881e-915927d94908
+kk_ordinal: 5
+kk_cards:
+    architecture_design:
+        id: f08c5ced-7a7a-472f-838a-1097845caf51
+        title: 本地运行时 v2 测试套件
+    coding_conventions:
+        id: ded1ba0b-27bf-4486-bba3-450921b14804
+        title: 本地运行时 v2 测试套件
+    overview:
+        id: c11d4cc0-299f-48da-ac7f-91b16ffb68fb
+        title: 本地运行时 v2 测试套件
+    tech_stack:
+        id: c159a821-b692-4b6c-9d0a-7648d920c8aa
+        title: 本地运行时 v2 测试套件
+    unique_setup_and_commands:
+        id: 91bfe408-6698-4063-8872-06825a3126b3
+        title: 本地运行时 v2 测试套件

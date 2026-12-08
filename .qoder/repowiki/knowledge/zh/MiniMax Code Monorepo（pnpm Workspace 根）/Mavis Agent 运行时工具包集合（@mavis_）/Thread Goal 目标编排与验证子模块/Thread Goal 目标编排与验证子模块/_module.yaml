@@ -1,0 +1,23 @@
+schema_version: 1
+module_path: agent_modules/goal_and_verification/goal_orchestration
+title: Thread Goal 目标编排与验证子模块
+scope:
+    - packages/agent-modules/goal/src/
+source_files: []
+depends_on: []
+related_to: []
+kk_module_id: 3765d900-c41b-4e50-bccf-f94b108871ce
+kk_ordinal: 1
+kk_cards:
+    architecture_design:
+        id: 09bfc581-43a9-4fc5-85ad-6de442c098f0
+        title: Thread Goal 目标编排与验证子模块
+    coding_conventions:
+        id: 0dc0dabe-41a5-447e-99bd-be9dcc007e74
+        title: Thread Goal 目标编排与验证子模块
+    overview:
+        id: 08d224be-06ff-4017-9888-cdd55910133c
+        title: Thread Goal 目标编排与验证子模块
+    tech_stack:
+        id: 59603c7e-59dc-4b79-a354-36b294ed786d
+        title: Thread Goal 目标编排与验证子模块

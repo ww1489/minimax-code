@@ -1,0 +1,25 @@
+schema_version: 1
+module_path: local_runtime_v2/service_layer/agent_session_turn/session_system
+title: Session System 本地运行时会话服务层
+scope:
+    - packages/local-runtime-v2/src/service/session-system/
+source_files: []
+depends_on: []
+related_to:
+    - path: local_runtime_v2/service_layer/agent_session_turn/turn_system
+      reason: 会话系统以 Drizzle SQLite 作为统一持久化后端编排 Session/Message/File/Project/Queue，是 Turn System 的会话数据层。
+kk_module_id: b74d24a8-1a08-45ad-8c4b-e38cceef8ba5
+kk_ordinal: 1
+kk_cards:
+    architecture_design:
+        id: 9b6b7735-9c7d-4bff-8321-598262876afd
+        title: Session System 本地运行时会话服务层
+    coding_conventions:
+        id: d7ad79d7-aa6b-45ad-bf0e-950963260040
+        title: Session System 本地运行时会话服务层
+    overview:
+        id: 3b73f092-2a1d-49aa-a8ff-b32027bf09ef
+        title: Session System 本地运行时会话服务层
+    tech_stack:
+        id: 01993e4b-b7b0-4989-9587-17b86685922b
+        title: Session System 本地运行时会话服务层

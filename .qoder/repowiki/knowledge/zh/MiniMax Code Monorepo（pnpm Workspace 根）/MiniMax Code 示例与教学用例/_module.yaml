@@ -1,0 +1,26 @@
+schema_version: 1
+module_path: examples
+title: MiniMax Code 示例与教学用例
+scope:
+    - examples/
+source_files: []
+depends_on: []
+related_to: []
+kk_module_id: bd565b93-3a50-427b-8a5c-c6a53d7de13e
+kk_ordinal: 14
+kk_cards:
+    architecture_design:
+        id: f47bee72-d325-40ee-baf1-223d9f59ad3e
+        title: MiniMax Code 示例与教学用例
+    coding_conventions:
+        id: 965357ea-47c2-4e5e-90bd-615d671a84b0
+        title: MiniMax Code 示例与教学用例
+    overview:
+        id: 191956a6-d17f-46a6-a645-0a9953a46ffd
+        title: MiniMax Code 示例与教学用例
+    tech_stack:
+        id: 6d0118ae-65df-4c0a-8281-5df0e4679904
+        title: MiniMax Code 示例与教学用例
+    unique_setup_and_commands:
+        id: 91430828-c1d9-4ab0-a50d-57bee0242bd1
+        title: MiniMax Code 示例与教学用例

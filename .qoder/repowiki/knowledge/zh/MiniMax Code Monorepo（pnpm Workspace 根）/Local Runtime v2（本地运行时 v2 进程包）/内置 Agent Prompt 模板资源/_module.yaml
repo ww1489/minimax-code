@@ -1,0 +1,28 @@
+schema_version: 1
+module_path: local_runtime_v2/built_in_agents_prompts
+title: 内置 Agent Prompt 模板资源
+scope:
+    - packages/local-runtime-v2/assets/agents/
+source_files: []
+depends_on: []
+related_to:
+    - path: local_runtime_v2/service_layer/agent_session_turn/turn_system
+      reason: built_in_agents_prompts 静态提示词模板被 session-system 与 Turn 系统引用，作为内置 Agent/mavis/explore/worker 等子模式的模板源。
+kk_module_id: 95942b5f-9013-40b5-9aad-3973cb263bf0
+kk_ordinal: 3
+kk_cards:
+    architecture_design:
+        id: c2605628-4d3a-472e-8184-2f0972f8b658
+        title: 内置 Agent Prompt 模板资源
+    coding_conventions:
+        id: f8fab6e0-6a44-4e87-92e9-96f795598705
+        title: 内置 Agent Prompt 模板资源
+    overview:
+        id: 858f78b4-bac2-45de-8d59-53450b67c951
+        title: 内置 Agent Prompt 模板资源
+    tech_stack:
+        id: 3c864c15-c81d-4820-a664-83552e09e7bf
+        title: 内置 Agent Prompt 模板资源
+    unique_setup_and_commands:
+        id: a56b1ff1-8edd-4ab5-9e01-d3ce8192f4fd
+        title: 内置 Agent Prompt 模板资源

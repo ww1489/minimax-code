@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "ok": true,
+  "command": "deliver",
+  "type": "architecture",
+  "input": "C:\\Users\\admin\\.qoder\\artifacts\\minimax-code-architecture\\minimax-code.architecture.json",
+  "output": "C:\\Users\\admin\\.qoder\\artifacts\\minimax-code-architecture\\minimax-code.html",
+  "specification": {
+    "sha256": "ce717492cb19ad0bcdc994b6ee515af140043239d185cd6a1c6ff2637fa7eba5",
+    "bytes": 8360
+  },
+  "artifact": {
+    "sha256": "f8864bb9b4db92fa74361cfbcadaaeb12510663fb1db37c86b0cd1fde7b83ca6",
+    "bytes": 743480
+  },
+  "validation": {
+    "checksPassed": 9,
+    "checkCount": 9,
+    "compositionProfile": "showcase",
+    "compositionStatus": "pass",
+    "errors": 0,
+    "warnings": 0
+  },
+  "evidence": {
+    "verified": true,
+    "repository": "https://github.com/ww1489/minimax-code",
+    "revision": "009354d72657d021b5b7492e1783f8fba702e9b6",
+    "references": 23
+  }
+}

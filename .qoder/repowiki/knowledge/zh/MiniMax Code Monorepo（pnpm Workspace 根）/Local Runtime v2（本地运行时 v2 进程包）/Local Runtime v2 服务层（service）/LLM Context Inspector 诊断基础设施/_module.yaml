@@ -1,0 +1,23 @@
+schema_version: 1
+module_path: local_runtime_v2/service_layer/diagnostics_infrastructure
+title: LLM Context Inspector 诊断基础设施
+scope:
+    - packages/local-runtime-v2/src/service/llm-context-inspector/
+source_files: []
+depends_on: []
+related_to: []
+kk_module_id: b9636045-7250-4f5a-8a24-d26019e4dd56
+kk_ordinal: 7
+kk_cards:
+    architecture_design:
+        id: ec441654-a003-4a51-94e4-d1950158e76b
+        title: LLM Context Inspector 诊断基础设施
+    coding_conventions:
+        id: 4156c672-29df-4766-969d-a71c88ca78c9
+        title: LLM Context Inspector 诊断基础设施
+    overview:
+        id: ec78cd7c-86e4-4882-8552-2a853a48b82a
+        title: LLM Context Inspector 诊断基础设施
+    tech_stack:
+        id: aea5dbe1-6804-48fb-83c2-1b109b5002c2
+        title: LLM Context Inspector 诊断基础设施

@@ -1,0 +1,30 @@
+schema_version: 1
+module_path: agent_modules/permission_engine
+title: Agent 工具调用权限决策引擎
+scope:
+    - packages/agent-modules/permission/
+source_files: []
+depends_on: []
+related_to:
+    - path: agent_modules/goal_and_verification
+      reason: Thread Goal 编排的子模块包含 LLM 工具定义，通过 permission/permission_engine 对 bash/fs/MCP/Cloud 等调用路径做权限决策。
+    - path: local_runtime_v2/service_layer/safety_permission_policy
+      reason: Permission Engine 在 agent_modules 提供工具调用权限决策检查器集合，由 local_runtime_v2 的 safety_permission_policy 复用组装。
+kk_module_id: 34ee8ef3-2b21-43a0-ac50-402540cd70b0
+kk_ordinal: 5
+kk_cards:
+    architecture_design:
+        id: 809af883-60b7-487a-93cb-908092d7a397
+        title: Agent 工具调用权限决策引擎
+    coding_conventions:
+        id: 06946731-354d-4b46-ada3-6a3926b0fe16
+        title: Agent 工具调用权限决策引擎
+    overview:
+        id: 569e9f10-5700-4e64-a8b6-5b616040d9fd
+        title: Agent 工具调用权限决策引擎
+    tech_stack:
+        id: 561146e6-83ee-4313-8f2b-75bdd5d5686c
+        title: Agent 工具调用权限决策引擎
+    unique_setup_and_commands:
+        id: efabfe41-1953-4d3c-aa6d-4ffabdfbe6ed
+        title: Agent 工具调用权限决策引擎

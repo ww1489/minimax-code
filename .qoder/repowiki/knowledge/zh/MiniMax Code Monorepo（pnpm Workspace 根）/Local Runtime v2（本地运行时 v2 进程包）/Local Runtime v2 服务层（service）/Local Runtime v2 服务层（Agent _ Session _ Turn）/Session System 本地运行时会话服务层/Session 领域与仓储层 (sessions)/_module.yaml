@@ -1,0 +1,30 @@
+schema_version: 1
+module_path: local_runtime_v2/service_layer/agent_session_turn/session_system/sessions
+title: Session 领域与仓储层 (sessions)
+scope:
+    - packages/local-runtime-v2/src/service/session-system/sessions/
+source_files: []
+depends_on: []
+related_to:
+    - path: local_runtime_v2/service_layer/agent_session_turn/session_system/messages
+      reason: Session System 的 messages/queue/files/projects/sub-domain 依赖 sessions 领域模型与仓储，共同构成会话持久化层。
+version_of:
+    - path: local_runtime_v2/service_layer/agent_session_turn/session_system/legacy_migration
+      reason: session-system/legacy-migration 将旧版 opencode Session/历史单向迁移为 pi-agent Session/canonical history，与 sessions 域模型对应。
+kk_module_id: 298116ea-7e75-43a0-b52c-257e8f10dfbd
+kk_cards:
+    architecture_design:
+        id: 7293a3ee-62a8-4813-9cbc-13286ffed733
+        title: Session 领域与仓储层 (sessions)
+    coding_conventions:
+        id: 89a0e492-1995-4697-a990-9610e02b5ea9
+        title: Session 领域与仓储层 (sessions)
+    overview:
+        id: 6b0c17bb-e38a-4952-9922-ad8616aa6c65
+        title: Session 领域与仓储层 (sessions)
+    tech_stack:
+        id: 75dd88ee-19c1-4db3-bc26-2faddc68d369
+        title: Session 领域与仓储层 (sessions)
+    unique_setup_and_commands:
+        id: 2bdf830f-1f77-4b6d-b4d0-5826baf7b186
+        title: Session 领域与仓储层 (sessions)

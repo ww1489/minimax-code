@@ -1,0 +1,24 @@
+schema_version: 1
+module_path: agent_modules/goal_and_verification/verification
+title: Goal 验证器适配层
+scope:
+    - packages/agent-modules/goal/src/verification/
+source_files: []
+depends_on: []
+related_to:
+    - path: local_runtime_v2/service_layer/agent_session_turn/session_system
+      reason: Goal 验证器适配层依赖 session-system 的消息/文件索引以定位并读取工具调用结果与产物，实现 met/not_met 判定。
+kk_module_id: 82c77702-2a91-4380-bb8f-7a02cdaffe30
+kk_cards:
+    architecture_design:
+        id: fd56bfd3-9eb1-4616-a6ad-f03f3100997b
+        title: Goal 验证器适配层
+    coding_conventions:
+        id: 0d31d2b2-2be0-4fa2-91a6-b6823a7438e8
+        title: Goal 验证器适配层
+    overview:
+        id: 206f1634-aefd-48b0-ba8a-8b681a3011eb
+        title: Goal 验证器适配层
+    tech_stack:
+        id: c1eed228-d16c-41b9-8930-094fd03cb3b3
+        title: Goal 验证器适配层

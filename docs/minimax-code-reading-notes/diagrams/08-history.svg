@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="316" viewBox="0 0 900 316" role="img" aria-labelledby="d08-title d08-desc" lang="zh-CN" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="20" fill="#f8fafc">
+  <title id="d08-title">下一轮怎么接着聊？先保存，再读回</title>
+  <desc id="d08-desc">第一轮 Agent 执行后，宿主把历史保存到文件。第二轮宿主读取历史，交给新 Agent 接着处理。连续对话靠保存并重读历史，不靠同一个 Agent 一直活着。本图不展开数据库细节。</desc>
+  <defs>
+    <marker id="d08-arrow" markerWidth="10" markerHeight="8" refX="10" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M 0 0 L 10 4 L 0 8 Z" fill="#94a3b8"/></marker>
+  </defs>
+  <rect width="900" height="316" fill="#0f172a"/>
+  <g fill="none" stroke="#94a3b8" stroke-width="2" marker-end="url(#d08-arrow)">
+    <path d="M 198 180 H 253"/>
+    <path d="M 433 180 H 488"/>
+    <path d="M 672 180 H 727"/>
+  </g>
+  <g stroke-width="2">
+    <rect x="28" y="130" width="170" height="100" rx="10" fill="#0b2d31" stroke="#34d399"/>
+    <rect x="253" y="130" width="180" height="100" rx="10" fill="#271955" stroke="#a78bfa"/>
+    <rect x="488" y="130" width="184" height="100" rx="10" fill="#0b2d31" stroke="#34d399"/>
+    <rect x="727" y="130" width="145" height="100" rx="10" fill="#0b2d31" stroke="#34d399"/>
+  </g>
+  <text x="28" y="49" font-size="28" font-weight="700">下一轮怎么接着聊？先保存，再读回</text>
+  <g text-anchor="middle">
+    <text x="113" y="166">第一轮</text>
+    <text x="113" y="201">Agent 执行</text>
+    <text x="343" y="166">宿主保存历史</text>
+    <text x="343" y="201">存入文件</text>
+    <text x="580" y="166">第二轮</text>
+    <text x="580" y="201">宿主读取历史</text>
+    <text x="799.5" y="166">新 Agent</text>
+    <text x="799.5" y="201">接着处理</text>
+    <g font-size="16" fill="#cbd5e1">
+      <text x="225.5" y="163">写入</text>
+      <text x="460.5" y="163">下一轮</text>
+      <text x="699.5" y="163">带入</text>
+    </g>
+    <text x="450" y="281">连续对话靠保存并重读历史，不靠同一个 Agent 一直活着。</text>
+  </g>
+</svg>

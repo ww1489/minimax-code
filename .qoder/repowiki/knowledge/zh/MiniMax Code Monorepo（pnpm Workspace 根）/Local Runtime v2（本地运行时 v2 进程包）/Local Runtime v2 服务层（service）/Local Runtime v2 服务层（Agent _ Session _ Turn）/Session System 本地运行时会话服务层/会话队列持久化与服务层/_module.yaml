@@ -1,0 +1,23 @@
+schema_version: 1
+module_path: local_runtime_v2/service_layer/agent_session_turn/session_system/queue
+title: 会话队列持久化与服务层
+scope:
+    - packages/local-runtime-v2/src/service/session-system/queue/
+source_files: []
+depends_on: []
+related_to: []
+kk_module_id: 02e41722-8282-414f-a1dc-351ae39d8484
+kk_ordinal: 3
+kk_cards:
+    architecture_design:
+        id: 1c2e866a-44e4-44c8-8455-874a1b0d91f5
+        title: 会话队列持久化与服务层
+    coding_conventions:
+        id: 9f75951e-5472-4214-bbcc-73f781d5ce47
+        title: 会话队列持久化与服务层
+    overview:
+        id: e65595c1-0379-44cd-81f9-e38850440877
+        title: 会话队列持久化与服务层
+    tech_stack:
+        id: bac3ed77-8378-4a88-8f72-d56a9aec9655
+        title: 会话队列持久化与服务层

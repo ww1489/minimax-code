@@ -1,0 +1,23 @@
+schema_version: 1
+module_path: local_runtime_v2/service_layer/agent_session_turn/session_system/files
+title: 会话文件索引与资源仓库
+scope:
+    - packages/local-runtime-v2/src/service/session-system/files/
+source_files: []
+depends_on: []
+related_to: []
+kk_module_id: 48fd9882-a261-427b-8b79-859d561a925f
+kk_ordinal: 2
+kk_cards:
+    architecture_design:
+        id: c2f4ae77-a559-4d0f-84c0-320f3d8d21e7
+        title: 会话文件索引与资源仓库
+    coding_conventions:
+        id: eea7a570-e36d-4751-a0ac-3bc47d537104
+        title: 会话文件索引与资源仓库
+    overview:
+        id: dbf9615b-74da-4e5e-8746-cb32caf74e65
+        title: 会话文件索引与资源仓库
+    tech_stack:
+        id: 4d525814-f7f4-43e8-8513-d6a3bc5bea0f
+        title: 会话文件索引与资源仓库

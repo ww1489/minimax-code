@@ -1,0 +1,27 @@
+schema_version: 1
+module_path: ci_github
+title: GitHub CI/CD 与 Agent 技能编排
+scope:
+    - .github/
+    - .agents/
+source_files: []
+depends_on: []
+related_to: []
+kk_module_id: b2b82f91-0411-4128-8987-a87f61654dc0
+kk_ordinal: 16
+kk_cards:
+    architecture_design:
+        id: 6b601605-c271-4334-8c23-600c0e202152
+        title: GitHub CI/CD 与 Agent 技能编排
+    coding_conventions:
+        id: 17e2ee00-68ce-403b-aa31-c3343aa7cc06
+        title: GitHub CI/CD 与 Agent 技能编排
+    overview:
+        id: 211ac189-c54a-4d13-83ea-8c0a25b6d0cb
+        title: GitHub CI/CD 与 Agent 技能编排
+    tech_stack:
+        id: 99fa12d4-d566-423a-a8f4-4d9d5db5db10
+        title: GitHub CI/CD 与 Agent 技能编排
+    unique_setup_and_commands:
+        id: c40723f0-72c5-44e9-b240-481bc0c4346d
+        title: GitHub CI/CD 与 Agent 技能编排

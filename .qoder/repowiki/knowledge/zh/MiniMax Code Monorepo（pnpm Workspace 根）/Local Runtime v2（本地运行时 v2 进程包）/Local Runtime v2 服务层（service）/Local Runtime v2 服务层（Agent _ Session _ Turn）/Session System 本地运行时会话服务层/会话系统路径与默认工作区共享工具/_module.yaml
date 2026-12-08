@@ -1,0 +1,23 @@
+schema_version: 1
+module_path: local_runtime_v2/service_layer/agent_session_turn/session_system/shared_utils
+title: 会话系统路径与默认工作区共享工具
+scope:
+    - packages/local-runtime-v2/src/service/session-system/shared/
+source_files: []
+depends_on: []
+related_to: []
+kk_module_id: 11400d97-a6af-4d6a-9160-7ddff8417d52
+kk_ordinal: 11
+kk_cards:
+    architecture_design:
+        id: 57cdaa52-8427-44db-8722-de4a7699e5ed
+        title: 会话系统路径与默认工作区共享工具
+    coding_conventions:
+        id: c2ff2252-56d6-48d0-9779-5b6567b87db0
+        title: 会话系统路径与默认工作区共享工具
+    overview:
+        id: 97be94fd-f380-4ce0-83fe-80c8e7523eb6
+        title: 会话系统路径与默认工作区共享工具
+    tech_stack:
+        id: 53bbb062-3e2c-4713-94d2-f1043c6215ac
+        title: 会话系统路径与默认工作区共享工具

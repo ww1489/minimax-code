@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="426" viewBox="0 0 900 426" role="img" aria-labelledby="d07-title d07-desc" lang="zh-CN" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="20" fill="#f8fafc">
+  <title id="d07-title">满足外置条件的长日志</title>
+  <desc id="d07-desc">测试工具返回满足外置条件的长日志后，程序自动触发结果后处理。完整日志存到本地文件，短回执交给模型。这两个结果的目标不同，无需模型再调用一个扩展工具。</desc>
+  <defs>
+    <marker id="d07-arrow" markerWidth="10" markerHeight="8" refX="10" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M 0 0 L 10 4 L 0 8 Z" fill="#94a3b8"/></marker>
+  </defs>
+  <rect width="900" height="426" fill="#0f172a"/>
+  <g fill="none" stroke="#94a3b8" stroke-width="2" stroke-linejoin="round" marker-end="url(#d07-arrow)">
+    <path d="M 218 218 H 308"/>
+    <path d="M 550 206 H 588 V 158 H 674"/>
+    <path d="M 550 238 H 588 V 344 H 674"/>
+  </g>
+  <g stroke-width="2">
+    <rect x="28" y="170" width="190" height="96" rx="10" fill="#0b2d31" stroke="#34d399"/>
+    <rect x="308" y="170" width="242" height="96" rx="10" fill="#0b2d31" stroke="#34d399"/>
+    <rect x="674" y="120" width="198" height="76" rx="10" fill="#271955" stroke="#a78bfa"/>
+    <rect x="674" y="306" width="198" height="76" rx="10" fill="#172033" stroke="#94a3b8"/>
+  </g>
+  <text x="28" y="49" font-size="28" font-weight="700">满足外置条件的长日志</text>
+  <text x="28" y="82" font-size="18" fill="#cbd5e1">日志按条件自动处理，不增加模型的一次工具调用。</text>
+  <g text-anchor="middle">
+    <text x="123" y="207">测试工具</text>
+    <text x="123" y="240">返回长日志</text>
+    <text x="429" y="207">程序自动触发</text>
+    <text x="429" y="240">结果后处理</text>
+    <text x="773" y="150">完整日志</text>
+    <text x="773" y="179">存本地文件</text>
+    <text x="773" y="336">短回执</text>
+    <text x="773" y="365">交给模型</text>
+    <g font-size="16" fill="#cbd5e1">
+      <text x="263" y="201">返回日志</text>
+      <text x="636" y="141">完整内容</text>
+      <text x="636" y="327">简短结果</text>
+    </g>
+  </g>
+  <g font-size="18" fill="#cbd5e1">
+    <text x="28" y="336">无需模型再调用</text>
+    <text x="28" y="365">一个扩展工具。</text>
+  </g>
+</svg>

@@ -1,0 +1,25 @@
+schema_version: 1
+module_path: local_runtime_v2/service_layer/agent_session_turn/session_system/diffs
+title: Session Diff 能力入口与 Eligibility 校验
+scope:
+    - packages/local-runtime-v2/src/service/session-system/diffs/
+source_files: []
+depends_on: []
+related_to:
+    - path: local_runtime_v2/service_layer/agent_session_turn/session_system/fork
+      reason: Session Diff 子能力与 Fork 能力均依赖 sessions/messages 以探测显示边界与历史边界，并执行资产复制补偿。
+kk_module_id: 1a8d6c2c-ae8d-4724-b9a1-0dda23679378
+kk_ordinal: 5
+kk_cards:
+    architecture_design:
+        id: c8ac37b7-9174-47ae-b7b1-aca6669732f8
+        title: Session Diff 能力入口与 Eligibility 校验
+    coding_conventions:
+        id: 56e61618-edc7-4c7b-b22d-1da885a094ac
+        title: Session Diff 能力入口与 Eligibility 校验
+    overview:
+        id: 5e1953ba-2baf-41cc-9941-59756380d3e4
+        title: Session Diff 能力入口与 Eligibility 校验
+    tech_stack:
+        id: e0921c2c-53a8-4970-b4fe-35a71b0432ae
+        title: Session Diff 能力入口与 Eligibility 校验

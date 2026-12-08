@@ -1,0 +1,27 @@
+schema_version: 1
+module_path: scripts_build
+title: MiniMax Code CLI 构建与发布脚本集
+scope:
+    - scripts/
+    - patches/
+source_files: []
+depends_on: []
+related_to: []
+kk_module_id: 9d7f5f4e-8cc0-4451-80c1-2ae0fd92d90a
+kk_ordinal: 15
+kk_cards:
+    architecture_design:
+        id: 80be3763-e008-40d5-8a38-aee72cbd944a
+        title: MiniMax Code CLI 构建与发布脚本集
+    coding_conventions:
+        id: 92a07207-675e-40cb-bb56-dae1ac38a397
+        title: MiniMax Code CLI 构建与发布脚本集
+    overview:
+        id: e31ac301-8483-4ca4-9895-38c0ca86b9db
+        title: MiniMax Code CLI 构建与发布脚本集
+    tech_stack:
+        id: 36f742f4-2bf3-49ed-b080-9a1d1af3e118
+        title: MiniMax Code CLI 构建与发布脚本集
+    unique_setup_and_commands:
+        id: 3f55d130-c410-466a-8396-b3a5dee95f23
+        title: MiniMax Code CLI 构建与发布脚本集

@@ -1,0 +1,26 @@
+schema_version: 1
+module_path: local_runtime_v2/service_layer/tool_execution_cluster/plugin_system/plugin_package
+title: 插件包清单读取与归档校验层
+scope:
+    - packages/local-runtime-v2/src/service/plugin-system/plugin/package/
+source_files: []
+depends_on: []
+related_to: []
+kk_module_id: 354c22ef-22e8-430f-b6b6-17ee02a280f2
+kk_ordinal: 3
+kk_cards:
+    architecture_design:
+        id: 150bfe85-18a9-4be6-bc87-f039c72a1507
+        title: 插件包清单读取与归档校验层
+    coding_conventions:
+        id: 61920da1-23e8-4c9d-9426-54289be9e516
+        title: 插件包清单读取与归档校验层
+    overview:
+        id: 3543e6c4-5c82-4c64-87a5-97e80c226c61
+        title: 插件包清单读取与归档校验层
+    tech_stack:
+        id: cb595acf-89ed-4d91-82fb-520aa90f68db
+        title: 插件包清单读取与归档校验层
+    unique_setup_and_commands:
+        id: 249cb903-178e-4aef-b2a0-062a41ea47c4
+        title: 插件包清单读取与归档校验层

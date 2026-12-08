@@ -1,0 +1,26 @@
+schema_version: 1
+module_path: agent_modules/skills_registry
+title: Skills 注册表与目录监听子系统
+scope:
+    - packages/agent-modules/skills/
+source_files: []
+depends_on: []
+related_to: []
+kk_module_id: a9cb488d-2f9b-4ae7-b629-2fe7bc2e8f6b
+kk_ordinal: 8
+kk_cards:
+    architecture_design:
+        id: e38d8942-7c29-44dc-829b-a5a649e77c0f
+        title: Skills 注册表与目录监听子系统
+    coding_conventions:
+        id: b427faec-227d-4403-9c84-3fb2c015acd5
+        title: Skills 注册表与目录监听子系统
+    overview:
+        id: 4cb0bfe8-7259-4fa5-a681-f95792743802
+        title: Skills 注册表与目录监听子系统
+    tech_stack:
+        id: 2273f432-da50-4573-a9f7-90c02f02981c
+        title: Skills 注册表与目录监听子系统
+    unique_setup_and_commands:
+        id: bb2ec855-1955-4fb3-a870-d78edaaf5322
+        title: Skills 注册表与目录监听子系统

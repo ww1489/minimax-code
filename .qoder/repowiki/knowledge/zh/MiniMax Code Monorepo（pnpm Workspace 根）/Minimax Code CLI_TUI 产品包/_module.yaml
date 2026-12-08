@@ -1,0 +1,32 @@
+schema_version: 1
+module_path: tui
+title: Minimax Code CLI/TUI 产品包
+scope:
+    - packages/tui/
+source_files: []
+depends_on: []
+related_to:
+    - path: local_runtime
+      reason: TUI 通过 createLocalRuntimeHost / LocalRuntimeApiHost 消费本地运行时，提供命令行与终端交互界面。
+    - path: scripts_build
+      reason: TUI 通过 scripts_build 的 esbuild 脚本构建产物（TUI/MCode Tools CLI），scripts_build 维护依赖更新与发布清单。
+    - path: config
+      reason: TUI CLI/TUI 产品包消费 @mavis/config 以加载运行时配置，并调用 createLocalRuntimeHost 启动本地会话。
+kk_module_id: 206b36e4-18fe-4f90-ba9c-d0a632b2bf51
+kk_ordinal: 12
+kk_cards:
+    architecture_design:
+        id: fb658caf-5d41-4676-a06b-29c950795b64
+        title: Minimax Code CLI/TUI 产品包
+    coding_conventions:
+        id: 5805166a-81ca-4338-848a-f707e05b6ccf
+        title: Minimax Code CLI/TUI 产品包
+    overview:
+        id: 6fccbd25-b296-4506-9e64-434a87bb1c7e
+        title: Minimax Code CLI/TUI 产品包
+    tech_stack:
+        id: 072a63c3-dfbb-4a25-b08d-8610043dbd2c
+        title: Minimax Code CLI/TUI 产品包
+    unique_setup_and_commands:
+        id: 00ec9247-dc69-4953-993e-8bb2fc806da7
+        title: Minimax Code CLI/TUI 产品包

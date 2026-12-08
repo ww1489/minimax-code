@@ -1,0 +1,28 @@
+schema_version: 1
+module_path: agent_modules/mcp_client
+title: MCP 运行时共享子层（@mavis/mcp）
+scope:
+    - packages/agent-modules/mcp/
+source_files: []
+depends_on: []
+related_to:
+    - path: local_runtime_v2/service_layer/tool_execution_cluster/mcp_subsystem
+      reason: "@mavis/mcp 共享子层复用 @modelcontextprotocol/sdk 封装连接池、传输工厂与认证拦截，被 local-runtime-v2 的 MCP 子系统消费。"
+kk_module_id: 47046ba7-4892-4923-93b2-9fe241873074
+kk_ordinal: 4
+kk_cards:
+    architecture_design:
+        id: 9dac33ce-23b5-4811-8420-6d87ecf70022
+        title: MCP 运行时共享子层（@mavis/mcp）
+    coding_conventions:
+        id: e5d57531-c5db-4d0f-b238-3c63c870c38d
+        title: MCP 运行时共享子层（@mavis/mcp）
+    overview:
+        id: 4c30bacd-3285-42bb-8456-de3a576acc26
+        title: MCP 运行时共享子层（@mavis/mcp）
+    tech_stack:
+        id: 1bf01a92-8492-4c93-81d6-b4f0887fb122
+        title: MCP 运行时共享子层（@mavis/mcp）
+    unique_setup_and_commands:
+        id: d94bf75b-7276-47f7-8070-2507466b65f7
+        title: MCP 运行时共享子层（@mavis/mcp）

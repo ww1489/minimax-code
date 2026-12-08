@@ -1,0 +1,31 @@
+schema_version: 1
+module_path: local_runtime_v2/runtime_entry_and_compat
+title: Local Runtime v2 运行时入口与 v1 兼容层
+scope:
+    - packages/local-runtime-v2/src/
+    - packages/local-runtime-v2/package.json
+source_files: []
+depends_on: []
+related_to:
+    - path: local_runtime
+      reason: 本地运行时 v2 的进程入口 re-export createLocalRuntimeHost / LocalRuntimeApiHost 并依赖旧版 API（如 SqliteSessionAssetStore、ThreadGoalContractError）做兼容。
+    - path: local_runtime_v2/test_suite
+      reason: Test Suite 覆盖 Agent、会话系统、V1 兼容层及 MCP，为 local_runtime_v2 各服务层提供验证入口。
+kk_module_id: 3a08a207-9d05-4f83-ac77-31e8db0b20f4
+kk_ordinal: 4
+kk_cards:
+    architecture_design:
+        id: d602a48a-7741-4cf2-9083-aedff370e221
+        title: Local Runtime v2 运行时入口与 v1 兼容层
+    coding_conventions:
+        id: ac6b8414-ae4a-4dd0-83f2-05c74361ec67
+        title: Local Runtime v2 运行时入口与 v1 兼容层
+    overview:
+        id: ef4542a8-be82-41ba-a465-114bcf734330
+        title: Local Runtime v2 运行时入口与 v1 兼容层
+    tech_stack:
+        id: cf17b46c-3c57-43f0-abff-6f5b397914d1
+        title: Local Runtime v2 运行时入口与 v1 兼容层
+    unique_setup_and_commands:
+        id: 93e0585d-748a-45a7-b546-9821f1204e9e
+        title: Local Runtime v2 运行时入口与 v1 兼容层

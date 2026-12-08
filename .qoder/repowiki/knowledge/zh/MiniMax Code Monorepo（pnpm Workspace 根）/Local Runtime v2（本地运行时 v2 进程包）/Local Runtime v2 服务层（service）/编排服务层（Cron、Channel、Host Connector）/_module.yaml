@@ -1,0 +1,30 @@
+schema_version: 1
+module_path: local_runtime_v2/service_layer/orchestration_services
+title: 编排服务层（Cron、Channel、Host Connector）
+scope:
+    - packages/local-runtime-v2/src/service/cron/
+    - packages/local-runtime-v2/src/service/channel-system/
+    - packages/local-runtime-v2/src/service/host-connector-system/
+source_files: []
+depends_on: []
+related_to:
+    - path: agent_modules/agent_lifecycle
+      reason: Agent Lifecycle 后台任务与会话契约被 local_runtime_v2 的 orchestrator 服务（Cron、Channel、Connector）作为跨会话领域模型引用。
+kk_module_id: 5e48225e-33a5-434c-a99d-fb5de1111c14
+kk_ordinal: 4
+kk_cards:
+    architecture_design:
+        id: 5e0d9775-659c-43df-a863-9fd21b3fac92
+        title: 编排服务层（Cron、Channel、Host Connector）
+    coding_conventions:
+        id: d137c5c2-615a-47ba-8d8d-d63018c2f00a
+        title: 编排服务层（Cron、Channel、Host Connector）
+    overview:
+        id: 35d540f4-bcb9-41a3-9bb9-8330a7ffe136
+        title: 编排服务层（Cron、Channel、Host Connector）
+    tech_stack:
+        id: ac0ca983-c6c5-4c86-ba17-cd5a40950d70
+        title: 编排服务层（Cron、Channel、Host Connector）
+    unique_setup_and_commands:
+        id: 0a7293df-7fa0-433d-93fa-92c41e1396d1
+        title: 编排服务层（Cron、Channel、Host Connector）

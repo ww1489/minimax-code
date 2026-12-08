@@ -1,0 +1,26 @@
+schema_version: 1
+module_path: local_runtime_v2
+title: Local Runtime v2（本地运行时 v2 进程包）
+scope:
+    - packages/local-runtime-v2/
+source_files: []
+depends_on: []
+related_to: []
+kk_module_id: bfebab3e-b109-48dc-a7e7-6fc7d893a25a
+kk_ordinal: 11
+kk_cards:
+    architecture_design:
+        id: 6f07eb6a-d60f-4fd5-9b8d-d7e69208f6dc
+        title: Local Runtime v2（本地运行时 v2 进程包）
+    coding_conventions:
+        id: 4de3942c-15c8-44de-9702-6bfda0da5f78
+        title: Local Runtime v2（本地运行时 v2 进程包）
+    overview:
+        id: 9101340a-8b90-46c7-a48b-25f939fbf626
+        title: Local Runtime v2（本地运行时 v2 进程包）
+    tech_stack:
+        id: 45904ea9-9708-4ecb-888b-7ae9dee60860
+        title: Local Runtime v2（本地运行时 v2 进程包）
+    unique_setup_and_commands:
+        id: 000bd61c-2a04-4a75-b706-4a51008ad7a3
+        title: Local Runtime v2（本地运行时 v2 进程包）

@@ -1,0 +1,23 @@
+schema_version: 1
+module_path: local_runtime_v2/service_layer/agent_session_turn/session_system/projects
+title: 会话系统项目域（Project Domain）
+scope:
+    - packages/local-runtime-v2/src/service/session-system/projects/
+source_files: []
+depends_on: []
+related_to: []
+kk_module_id: 3625c299-cf4b-434c-b49c-e61bc78e82ba
+kk_ordinal: 4
+kk_cards:
+    architecture_design:
+        id: 30ed6422-1087-459e-9d25-5557700486c0
+        title: 会话系统项目域（Project Domain）
+    coding_conventions:
+        id: 59b90c31-e5d0-4c14-bfa4-b3aa4f8c4d2a
+        title: 会话系统项目域（Project Domain）
+    overview:
+        id: 92965e43-01f5-4e62-89ec-c65f13d68319
+        title: 会话系统项目域（Project Domain）
+    tech_stack:
+        id: 5fd2682d-c9b7-48d2-9948-6511bf86c137
+        title: 会话系统项目域（Project Domain）

@@ -1,0 +1,25 @@
+schema_version: 1
+module_path: local_runtime_v2/service_layer/prompt_config_workspace_pin
+title: Prompt、Workspace 与 Pin 服务层
+scope:
+    - packages/local-runtime-v2/src/service/prompt-config/
+    - packages/local-runtime-v2/src/service/workspace/
+    - packages/local-runtime-v2/src/service/pin/
+source_files: []
+depends_on: []
+related_to: []
+kk_module_id: fae653c7-b049-4a1d-8f83-155de81487cd
+kk_ordinal: 6
+kk_cards:
+    architecture_design:
+        id: 0baf30ff-f805-47aa-8e13-a1438e49e845
+        title: Prompt、Workspace 与 Pin 服务层
+    coding_conventions:
+        id: 95ff7dd0-050b-43ad-a0de-d4c848689470
+        title: Prompt、Workspace 与 Pin 服务层
+    overview:
+        id: 3f6e1261-0e2e-4d75-9829-b9e87169c6fb
+        title: Prompt、Workspace 与 Pin 服务层
+    tech_stack:
+        id: a6439d2b-92f7-4bfa-9dc0-39abf8882e94
+        title: Prompt、Workspace 与 Pin 服务层

@@ -1,0 +1,25 @@
+schema_version: 1
+module_path: agent_core
+title: Agent 核心运行时契约与 PiTurnRunner 组装层
+scope:
+    - packages/agent-core/
+source_files: []
+depends_on: []
+related_to: []
+kk_module_id: fea19596-e2d2-4bc0-a89a-58f16fca79d4
+kk_cards:
+    architecture_design:
+        id: 240eaddf-55d3-4a78-860b-7215e62b7fe8
+        title: Agent 核心运行时契约与 PiTurnRunner 组装层
+    coding_conventions:
+        id: fdfcb045-a114-4d8c-ae9f-c6508cd3f5ae
+        title: Agent 核心运行时契约与 PiTurnRunner 组装层
+    overview:
+        id: 5bb1c1cc-73f9-48fa-9c1e-628ef965a3ee
+        title: Agent 核心运行时契约与 PiTurnRunner 组装层
+    tech_stack:
+        id: b9757499-002d-4951-97c0-77633b66c496
+        title: Agent 核心运行时契约与 PiTurnRunner 组装层
+    unique_setup_and_commands:
+        id: 1fa36e46-6098-4aaf-8b4f-63e94149f831
+        title: Agent 核心运行时契约与 PiTurnRunner 组装层

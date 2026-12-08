@@ -1,0 +1,29 @@
+schema_version: 1
+module_path: local_runtime_v2/service_layer/browser_use_background
+title: 本地运行时服务：Browser Use 与后台 Bash
+scope:
+    - packages/local-runtime-v2/src/service/browser-use/
+    - packages/local-runtime-v2/src/service/background-bash/
+source_files: []
+depends_on: []
+related_to:
+    - path: browser_core
+      reason: browser_core 作为 Provider 中立的浏览器控制核心，被 local_runtime_v2 的 Browser Use 服务层以 playwight 后端复用。
+kk_module_id: 2e5ff77d-7e35-4f1b-b3c5-65cb8c89518c
+kk_ordinal: 3
+kk_cards:
+    architecture_design:
+        id: 90760879-b1de-4fdf-a88f-578edfd05ba5
+        title: 本地运行时服务：Browser Use 与后台 Bash
+    coding_conventions:
+        id: eb0685b9-14b8-438e-951c-67a7e73e9c4e
+        title: 本地运行时服务：Browser Use 与后台 Bash
+    overview:
+        id: 5d20405b-624e-4702-8f92-9807a5274bef
+        title: 本地运行时服务：Browser Use 与后台 Bash
+    tech_stack:
+        id: 19e6d166-13cb-45d6-a7b4-359049f39c3e
+        title: 本地运行时服务：Browser Use 与后台 Bash
+    unique_setup_and_commands:
+        id: 49d3c40d-6697-4923-bc0d-0621dc2d8f83
+        title: 本地运行时服务：Browser Use 与后台 Bash

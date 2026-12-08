@@ -1,0 +1,25 @@
+schema_version: 1
+module_path: local_runtime_v2/service_layer/tool_execution_cluster/plugin_system/skill
+title: Skill 定义与启用状态解析
+scope:
+    - packages/local-runtime-v2/src/service/plugin-system/skill/
+source_files: []
+depends_on: []
+related_to:
+    - path: agent_modules/skills_registry
+      reason: Skill 定义与启用状态解析由 Plugin Skill 模块复用并扩展，负责 YAML frontmatter 解析与持久化启用/禁用状态。
+kk_module_id: a9c1e16e-2177-4ecf-8008-9d43547f6a29
+kk_ordinal: 5
+kk_cards:
+    architecture_design:
+        id: de7ff23c-96cf-4e60-ab06-86a12f0383e3
+        title: Skill 定义与启用状态解析
+    coding_conventions:
+        id: c0d4e978-2a26-4772-a9bf-804841b8bfdb
+        title: Skill 定义与启用状态解析
+    overview:
+        id: 84147cda-95e2-4fbc-95eb-715b1d194b3d
+        title: Skill 定义与启用状态解析
+    tech_stack:
+        id: 257e9434-b879-4a77-aa1a-275f5d2a9078
+        title: Skill 定义与启用状态解析

@@ -1,0 +1,23 @@
+schema_version: 1
+module_path: agent_modules/runaway_guard
+title: Runaway Agent Guard & Bounded Reminder策略
+scope:
+    - packages/agent-modules/runaway-guard/
+source_files: []
+depends_on: []
+related_to: []
+kk_module_id: d99b53dd-4311-478e-8bed-601f8fc9f6d8
+kk_ordinal: 7
+kk_cards:
+    architecture_design:
+        id: 93e68e1d-0490-4f50-9ac6-a076602d343c
+        title: Runaway Agent Guard & Bounded Reminder策略
+    coding_conventions:
+        id: 883bbf36-7965-4f33-acb7-ccc356c35c69
+        title: Runaway Agent Guard & Bounded Reminder策略
+    overview:
+        id: c8030810-d8f3-4863-bbb6-2bb9a96ecf7d
+        title: Runaway Agent Guard & Bounded Reminder策略
+    tech_stack:
+        id: 4d6c9c2a-8523-4f25-a64f-7918d3c44909
+        title: Runaway Agent Guard & Bounded Reminder策略

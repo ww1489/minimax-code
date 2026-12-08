@@ -1,0 +1,23 @@
+schema_version: 1
+module_path: local_runtime_v2/service_layer/agent_session_turn/turn_system
+title: Turn System 编排层（local-runtime-v2）
+scope:
+    - packages/local-runtime-v2/src/service/turn-system/
+source_files: []
+depends_on: []
+related_to: []
+kk_module_id: e42d1ffb-f018-443b-a619-b664dce5fca5
+kk_ordinal: 2
+kk_cards:
+    architecture_design:
+        id: b2f1777e-2985-4dc0-9611-f616c7d1d09e
+        title: Turn System 编排层（local-runtime-v2）
+    coding_conventions:
+        id: 21b7aec6-a417-43de-912a-3a8c8399083d
+        title: Turn System 编排层（local-runtime-v2）
+    overview:
+        id: df9a5bcc-6bc1-4e47-a463-e99ece31a68f
+        title: Turn System 编排层（local-runtime-v2）
+    tech_stack:
+        id: c02bdaac-0e96-4b90-9190-8679ef83bbca
+        title: Turn System 编排层（local-runtime-v2）

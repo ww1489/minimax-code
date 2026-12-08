@@ -1,0 +1,26 @@
+schema_version: 1
+module_path: local_runtime_v2/service_layer/tool_execution_cluster/plugin_system/plugin_runtime
+title: 插件运行时发布与快照构建核心
+scope:
+    - packages/local-runtime-v2/src/service/plugin-system/plugin/runtime/
+    - packages/local-runtime-v2/src/service/plugin-system/publication.ts
+source_files: []
+depends_on: []
+related_to:
+    - path: local_runtime_v2/service_layer/tool_execution_cluster/plugin_system/skill
+      reason: Plugin Runtime 发布与快照构建管线依赖 Skill 解析模块以生成默认名称并管理启用状态。
+kk_module_id: 674a2ecd-e4fa-4ce7-b40a-ecae48d8fba5
+kk_ordinal: 4
+kk_cards:
+    architecture_design:
+        id: 10068df5-353e-4152-9455-a292c49f8f6d
+        title: 插件运行时发布与快照构建核心
+    coding_conventions:
+        id: 1b6bffd8-21c1-4a74-bea4-ceb0a02d7a9f
+        title: 插件运行时发布与快照构建核心
+    overview:
+        id: 04fb1d42-8da0-4fe8-a6fc-bac20a16515a
+        title: 插件运行时发布与快照构建核心
+    tech_stack:
+        id: 66498f17-2085-4358-b878-e9b05bb0feb5
+        title: 插件运行时发布与快照构建核心

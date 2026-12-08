@@ -1,0 +1,25 @@
+schema_version: 1
+module_path: local_runtime_v2/service_layer/agent_session_turn/turn_system/execution
+title: Turn 执行与编排（Execution Layer）
+scope:
+    - packages/local-runtime-v2/src/service/turn-system/execution/
+source_files: []
+depends_on: []
+related_to:
+    - path: local_runtime_v2/service_layer/agent_session_turn/turn_system/compaction
+      reason: Turn Execution 在持久化准入与结果结算之间嵌入 Compaction 检查点，将压缩检查点写回 session-system。
+kk_module_id: 6b6cad60-c7a7-43d9-b398-f0db87060d70
+kk_ordinal: 2
+kk_cards:
+    architecture_design:
+        id: a1f6a480-1656-499c-83f1-f9083e218304
+        title: Turn 执行与编排（Execution Layer）
+    coding_conventions:
+        id: c9730b6f-eb60-4883-a6bc-a4d26650565a
+        title: Turn 执行与编排（Execution Layer）
+    overview:
+        id: 0d44b113-ee14-49f5-a2f6-3c8323d5ea9b
+        title: Turn 执行与编排（Execution Layer）
+    tech_stack:
+        id: 202b035d-6a1b-4c2b-81ee-a4226d8cd238
+        title: Turn 执行与编排（Execution Layer）

@@ -1,0 +1,32 @@
+schema_version: 1
+module_path: agent_tools
+title: Mavis Agent 运行时工具集 (@mavis/agent-tools)
+scope:
+    - packages/agent-tools/
+source_files: []
+depends_on: []
+related_to:
+    - path: agent_runtime
+      reason: Agent Runtime Extension SPI（extension SPI + assembly）被 @mavis/agent-tools 的工具集与本地运行时复用以扩展 turn 装配。
+    - path: agent_modules/skills_registry
+      reason: agent_modules/skills_registry 提供基于文件系统的 Skills 注册中心，被 agent_tools 的工具装配复用以暴露给宿主。
+    - path: agent_core
+      reason: "@mavis/agent-tools 暴露 MCP/Skill Catalog 等核心工具类给 Mavis 宿主消费，是 agent-core 的运行时工具实现。"
+kk_module_id: 5accf658-02a5-4a97-9a68-2f5f50dce3fd
+kk_ordinal: 4
+kk_cards:
+    architecture_design:
+        id: 44c09851-ede2-48e2-8af4-e19d54d8b688
+        title: Mavis Agent 运行时工具集 (@mavis/agent-tools)
+    coding_conventions:
+        id: c9836fa4-bc10-4ba2-b697-3ff84319ad31
+        title: Mavis Agent 运行时工具集 (@mavis/agent-tools)
+    overview:
+        id: a93e96d9-043b-405c-b422-00a07758bc44
+        title: Mavis Agent 运行时工具集 (@mavis/agent-tools)
+    tech_stack:
+        id: 7432519c-1d2a-4835-9b60-fcd659e4f4f0
+        title: Mavis Agent 运行时工具集 (@mavis/agent-tools)
+    unique_setup_and_commands:
+        id: c3f74a30-d479-4179-806c-e6c4476b5ea4
+        title: Mavis Agent 运行时工具集 (@mavis/agent-tools)

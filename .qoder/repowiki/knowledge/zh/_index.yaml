@@ -1,0 +1,919 @@
+# 知识卡导出索引文件
+schema_version: 1
+locale: zh-CN
+commit: 009354d72657d021b5b7492e1783f8fba702e9b6
+branch: main
+exported_at: "2026-12-07T04:21:11Z"
+modules:
+    agent_core:
+        dir_name: Agent 核心运行时契约与 PiTurnRunner 组装层
+        title: Agent 核心运行时契约与 PiTurnRunner 组装层
+        scope:
+            - packages/agent-core/
+        source_files: []
+        children: []
+        depends_on: []
+        related_to: []
+    agent_extension:
+        dir_name: Mavis Agent 运行时扩展适配器
+        title: Mavis Agent 运行时扩展适配器
+        scope:
+            - packages/agent-extension/
+        source_files: []
+        children: []
+        depends_on: []
+        related_to: []
+    agent_modules:
+        dir_name: Mavis Agent 运行时工具包集合（@mavis_）
+        title: Mavis Agent 运行时工具包集合（@mavis/*）
+        scope:
+            - packages/agent-modules/
+        source_files: []
+        children:
+            - agent_modules/agent_lifecycle
+            - agent_modules/context_manager
+            - agent_modules/goal_and_verification
+            - agent_modules/mcp_client
+            - agent_modules/permission_engine
+            - agent_modules/plugin_hooks
+            - agent_modules/runaway_guard
+            - agent_modules/scheduler_session
+            - agent_modules/skills_registry
+            - agent_modules/system_reminder
+        depends_on: []
+        related_to: []
+    agent_modules/agent_lifecycle:
+        dir_name: Agent 生命周期：后台任务与会话契约
+        title: Agent 生命周期：后台任务与会话契约
+        scope:
+            - packages/agent-modules/background-task/
+            - packages/agent-modules/conversation-contract/
+        source_files: []
+        children: []
+        depends_on: []
+        related_to: []
+    agent_modules/context_manager:
+        dir_name: Mavis Agent 上下文压缩与 Token 预算管理
+        title: Mavis Agent 上下文压缩与 Token 预算管理
+        scope:
+            - packages/agent-modules/context-manager/
+        source_files: []
+        children: []
+        depends_on: []
+        related_to: []
+    agent_modules/goal_and_verification:
+        dir_name: Thread Goal 目标编排与验证子模块
+        title: Thread Goal 目标编排与验证子模块
+        scope:
+            - packages/agent-modules/goal/
+        source_files: []
+        children:
+            - agent_modules/goal_and_verification/goal_orchestration
+            - agent_modules/goal_and_verification/verification
+        depends_on: []
+        related_to: []
+    agent_modules/goal_and_verification/goal_orchestration:
+        dir_name: Thread Goal 目标编排与验证子模块
+        title: Thread Goal 目标编排与验证子模块
+        scope:
+            - packages/agent-modules/goal/src/
+        source_files: []
+        children: []
+        depends_on: []
+        related_to: []
+    agent_modules/goal_and_verification/verification:
+        dir_name: Goal 验证器适配层
+        title: Goal 验证器适配层
+        scope:
+            - packages/agent-modules/goal/src/verification/
+        source_files: []
+        children: []
+        depends_on: []
+        related_to:
+            - path: local_runtime_v2/service_layer/agent_session_turn/session_system
+              reason: Goal 验证器适配层依赖 session-system 的消息/文件索引以定位并读取工具调用结果与产物，实现 met/not_met 判定。
+    agent_modules/mcp_client:
+        dir_name: MCP 运行时共享子层（@mavis_mcp）
+        title: MCP 运行时共享子层（@mavis/mcp）
+        scope:
+            - packages/agent-modules/mcp/
+        source_files: []
+        children: []
+        depends_on: []
+        related_to:
+            - path: local_runtime_v2/service_layer/tool_execution_cluster/mcp_subsystem
+              reason: "@mavis/mcp 共享子层复用 @modelcontextprotocol/sdk 封装连接池、传输工厂与认证拦截，被 local-runtime-v2 的 MCP 子系统消费。"
+    agent_modules/permission_engine:
+        dir_name: Agent 工具调用权限决策引擎
+        title: Agent 工具调用权限决策引擎
+        scope:
+            - packages/agent-modules/permission/
+        source_files: []
+        children: []
+        depends_on: []
+        related_to:
+            - path: agent_modules/goal_and_verification
+              reason: Thread Goal 编排的子模块包含 LLM 工具定义，通过 permission/permission_engine 对 bash/fs/MCP/Cloud 等调用路径做权限决策。
+            - path: local_runtime_v2/service_layer/safety_permission_policy
+              reason: Permission Engine 在 agent_modules 提供工具调用权限决策检查器集合，由 local_runtime_v2 的 safety_permission_policy 复用组装。
+    agent_modules/plugin_hooks:
+        dir_name: Plugin Hook 解析与执行编排
+        title: Plugin Hook 解析与执行编排
+        scope:
+            - packages/agent-modules/plugin-hooks/
+        source_files: []
+        children: []
+        depends_on: []
+        related_to:
+            - path: agent_runtime
+              reason: Plugin Hook 解析与沙箱执行由 agent_runtime 的 extension 机制注入到 per-turn 生命周期编排中。
+    agent_modules/runaway_guard:
+        dir_name: Runaway Agent Guard & Bounded Reminder策略
+        title: Runaway Agent Guard & Bounded Reminder策略
+        scope:
+            - packages/agent-modules/runaway-guard/
+        source_files: []
+        children: []
+        depends_on: []
+        related_to: []
+    agent_modules/scheduler_session:
+        dir_name: Cron 调度与会话诊断报告子模块
+        title: Cron 调度与会话诊断报告子模块
+        scope:
+            - packages/agent-modules/cron/
+            - packages/agent-modules/session-report/
+        source_files: []
+        children: []
+        depends_on: []
+        related_to:
+            - path: local_runtime_v2/service_layer/orchestration_services
+              reason: Cron 调度引擎在 agent_modules 与 local_runtime_v2/orchestration_services 均有实现，后者为宿主提供可插拔 cron 编排能力。
+            - path: local_runtime_v2/service_layer/diagnostics_infrastructure
+              reason: session_report 诊断制品收集由 scheduler_session 与 local_runtime_v2 diagnostics_infrastructure 共同依赖 @mavis/session-report 产出统一指标。
+    agent_modules/skills_registry:
+        dir_name: Skills 注册表与目录监听子系统
+        title: Skills 注册表与目录监听子系统
+        scope:
+            - packages/agent-modules/skills/
+        source_files: []
+        children: []
+        depends_on: []
+        related_to: []
+    agent_modules/system_reminder:
+        dir_name: System Reminder 注入框架
+        title: System Reminder 注入框架
+        scope:
+            - packages/agent-modules/system-reminder/
+        source_files: []
+        children: []
+        depends_on: []
+        related_to:
+            - path: agent_runtime
+              reason: System Reminder 框架按注册表链式执行各 provider 并注入系统提示，被 Agent Runtime 与 Turn Compaction 引用。
+    agent_runtime:
+        dir_name: Agent 运行时扩展层（@mavis_agent-runtime）
+        title: Agent 运行时扩展层（@mavis/agent-runtime）
+        scope:
+            - packages/agent-runtime/
+        source_files: []
+        children: []
+        depends_on: []
+        related_to:
+            - path: agent_extension
+              reason: Agent Extension 适配器将会话报告、权限、技能、来源引用等能力对接到 agent-runtime 的 Extension SPI 生命周期。
+            - path: agent_core
+              reason: "@mavis/agent-runtime 在 @mavis/agent-core 之上装配 per-turn 扩展，并从其 exports 复用工具与 next-step 契约类型。"
+    agent_tools:
+        dir_name: Mavis Agent 运行时工具集 (@mavis_agent-tools)
+        title: Mavis Agent 运行时工具集 (@mavis/agent-tools)
+        scope:
+            - packages/agent-tools/
+        source_files: []
+        children: []
+        depends_on: []
+        related_to:
+            - path: agent_runtime
+              reason: Agent Runtime Extension SPI（extension SPI + assembly）被 @mavis/agent-tools 的工具集与本地运行时复用以扩展 turn 装配。
+            - path: agent_modules/skills_registry
+              reason: agent_modules/skills_registry 提供基于文件系统的 Skills 注册中心，被 agent_tools 的工具装配复用以暴露给宿主。
+            - path: agent_core
+              reason: "@mavis/agent-tools 暴露 MCP/Skill Catalog 等核心工具类给 Mavis 宿主消费，是 agent-core 的运行时工具实现。"
+    browser_core:
+        dir_name: 浏览器核心层（Browser Core）
+        title: 浏览器核心层（Browser Core）
+        scope:
+            - packages/browser-core/
+        source_files: []
+        children: []
+        depends_on: []
+        related_to: []
+    ci_github:
+        dir_name: GitHub CI_CD 与 Agent 技能编排
+        title: GitHub CI/CD 与 Agent 技能编排
+        scope:
+            - .github/
+            - .agents/
+        source_files: []
+        children: []
+        depends_on: []
+        related_to: []
+    config:
+        dir_name: Mavis 运行时配置加载与解析子系统
+        title: Mavis 运行时配置加载与解析子系统
+        scope:
+            - packages/config/
+        source_files: []
+        children: []
+        depends_on: []
+        related_to:
+            - path: local_runtime_v2
+              reason: Config 配置解析子系统为 local_runtime_v2 提供 YAML 配置加载、默认值回退与文件状态跟踪。
+    docs:
+        dir_name: 文档与用户_维护者指南
+        title: 文档与用户/维护者指南
+        scope:
+            - docs/
+        source_files: []
+        children: []
+        depends_on: []
+        related_to: []
+    examples:
+        dir_name: MiniMax Code 示例与教学用例
+        title: MiniMax Code 示例与教学用例
+        scope:
+            - examples/
+        source_files: []
+        children: []
+        depends_on: []
+        related_to: []
+    local_runtime:
+        dir_name: Mavis Local Runtime Host
+        title: Mavis Local Runtime Host
+        scope:
+            - packages/local-runtime/
+        source_files: []
+        children: []
+        depends_on: []
+        related_to:
+            - path: local_runtime_v2/application_layer
+              reason: application/assembleLocalRuntimeApplications 依赖旧版 createLocalRuntimeHost 以复用 BackgroundTask / Cron / Skills / Permission 等既有能力。
+            - path: local_runtime_v2/service_layer/v1_conversation_compat
+              reason: v1 Conversation API 适配层将 RuntimeConversation 调用翻译为 session/turn/queue 内部服务，直接复用 @mavis/local-runtime 导出能力。
+        version_of:
+            - path: local_runtime_v2
+              reason: Local Runtime v2 是 v1 的替换实现，通过 package.json 依赖 @mavis/local-runtime 并暴露 createLocalRuntimeHostV2。
+    local_runtime_v2:
+        dir_name: Local Runtime v2（本地运行时 v2 进程包）
+        title: Local Runtime v2（本地运行时 v2 进程包）
+        scope:
+            - packages/local-runtime-v2/
+        source_files: []
+        children:
+            - local_runtime_v2/application_layer
+            - local_runtime_v2/built_in_agents_prompts
+            - local_runtime_v2/infra_layer
+            - local_runtime_v2/runtime_entry_and_compat
+            - local_runtime_v2/service_layer
+            - local_runtime_v2/test_suite
+        depends_on: []
+        related_to: []
+    local_runtime_v2/application_layer:
+        dir_name: Local Runtime V2 Application Layer (use-case facade)
+        title: Local Runtime V2 Application Layer (use-case facade)
+        scope:
+            - packages/local-runtime-v2/src/application/
+        source_files: []
+        children: []
+        depends_on: []
+        related_to: []
+    local_runtime_v2/built_in_agents_prompts:
+        dir_name: 内置 Agent Prompt 模板资源
+        title: 内置 Agent Prompt 模板资源
+        scope:
+            - packages/local-runtime-v2/assets/agents/
+        source_files: []
+        children: []
+        depends_on: []
+        related_to:
+            - path: local_runtime_v2/service_layer/agent_session_turn/turn_system
+              reason: built_in_agents_prompts 静态提示词模板被 session-system 与 Turn 系统引用，作为内置 Agent/mavis/explore/worker 等子模式的模板源。
+    local_runtime_v2/infra_layer:
+        dir_name: 本地运行时 v2 基础设施层 (Infra Layer)
+        title: 本地运行时 v2 基础设施层 (Infra Layer)
+        scope:
+            - packages/local-runtime-v2/src/infra/
+        source_files: []
+        children: []
+        depends_on: []
+        related_to: []
+    local_runtime_v2/runtime_entry_and_compat:
+        dir_name: Local Runtime v2 运行时入口与 v1 兼容层
+        title: Local Runtime v2 运行时入口与 v1 兼容层
+        scope:
+            - packages/local-runtime-v2/src/
+            - packages/local-runtime-v2/package.json
+        source_files: []
+        children: []
+        depends_on: []
+        related_to:
+            - path: local_runtime
+              reason: 本地运行时 v2 的进程入口 re-export createLocalRuntimeHost / LocalRuntimeApiHost 并依赖旧版 API（如 SqliteSessionAssetStore、ThreadGoalContractError）做兼容。
+            - path: local_runtime_v2/test_suite
+              reason: Test Suite 覆盖 Agent、会话系统、V1 兼容层及 MCP，为 local_runtime_v2 各服务层提供验证入口。
+    local_runtime_v2/service_layer:
+        dir_name: Local Runtime v2 服务层（service）
+        title: Local Runtime v2 服务层（service）
+        scope:
+            - packages/local-runtime-v2/src/service/
+        source_files: []
+        children:
+            - local_runtime_v2/service_layer/agent_session_turn
+            - local_runtime_v2/service_layer/browser_use_background
+            - local_runtime_v2/service_layer/canvas_sandbox_miniapp
+            - local_runtime_v2/service_layer/diagnostics_infrastructure
+            - local_runtime_v2/service_layer/orchestration_services
+            - local_runtime_v2/service_layer/prompt_config_workspace_pin
+            - local_runtime_v2/service_layer/safety_permission_policy
+            - local_runtime_v2/service_layer/tool_execution_cluster
+            - local_runtime_v2/service_layer/v1_conversation_compat
+        depends_on: []
+        related_to: []
+    local_runtime_v2/service_layer/agent_session_turn:
+        dir_name: Local Runtime v2 服务层（Agent _ Session _ Turn）
+        title: Local Runtime v2 服务层（Agent / Session / Turn）
+        scope:
+            - packages/local-runtime-v2/src/service/agent/
+            - packages/local-runtime-v2/src/service/session-system/
+            - packages/local-runtime-v2/src/service/turn-system/
+        source_files: []
+        children:
+            - local_runtime_v2/service_layer/agent_session_turn/agent_core
+            - local_runtime_v2/service_layer/agent_session_turn/session_system
+            - local_runtime_v2/service_layer/agent_session_turn/turn_system
+        depends_on: []
+        related_to: []
+    local_runtime_v2/service_layer/agent_session_turn/agent_core:
+        dir_name: 本地 Agent v2 服务层与运行时编排
+        title: 本地 Agent v2 服务层与运行时编排
+        scope:
+            - packages/local-runtime-v2/src/service/agent/
+        source_files: []
+        children: []
+        depends_on: []
+        related_to: []
+    local_runtime_v2/service_layer/agent_session_turn/session_system:
+        dir_name: Session System 本地运行时会话服务层
+        title: Session System 本地运行时会话服务层
+        scope:
+            - packages/local-runtime-v2/src/service/session-system/
+        source_files: []
+        children:
+            - local_runtime_v2/service_layer/agent_session_turn/session_system/diffs
+            - local_runtime_v2/service_layer/agent_session_turn/session_system/files
+            - local_runtime_v2/service_layer/agent_session_turn/session_system/fork
+            - local_runtime_v2/service_layer/agent_session_turn/session_system/legacy_migration
+            - local_runtime_v2/service_layer/agent_session_turn/session_system/messages
+            - local_runtime_v2/service_layer/agent_session_turn/session_system/mutation
+            - local_runtime_v2/service_layer/agent_session_turn/session_system/projects
+            - local_runtime_v2/service_layer/agent_session_turn/session_system/queue
+            - local_runtime_v2/service_layer/agent_session_turn/session_system/sessions
+            - local_runtime_v2/service_layer/agent_session_turn/session_system/shared_utils
+            - local_runtime_v2/service_layer/agent_session_turn/session_system/stream
+            - local_runtime_v2/service_layer/agent_session_turn/session_system/usage
+        depends_on: []
+        related_to:
+            - path: local_runtime_v2/service_layer/agent_session_turn/turn_system
+              reason: 会话系统以 Drizzle SQLite 作为统一持久化后端编排 Session/Message/File/Project/Queue，是 Turn System 的会话数据层。
+    local_runtime_v2/service_layer/agent_session_turn/session_system/diffs:
+        dir_name: Session Diff 能力入口与 Eligibility 校验
+        title: Session Diff 能力入口与 Eligibility 校验
+        scope:
+            - packages/local-runtime-v2/src/service/session-system/diffs/
+        source_files: []
+        children: []
+        depends_on: []
+        related_to:
+            - path: local_runtime_v2/service_layer/agent_session_turn/session_system/fork
+              reason: Session Diff 子能力与 Fork 能力均依赖 sessions/messages 以探测显示边界与历史边界，并执行资产复制补偿。
+    local_runtime_v2/service_layer/agent_session_turn/session_system/files:
+        dir_name: 会话文件索引与资源仓库
+        title: 会话文件索引与资源仓库
+        scope:
+            - packages/local-runtime-v2/src/service/session-system/files/
+        source_files: []
+        children: []
+        depends_on: []
+        related_to: []
+    local_runtime_v2/service_layer/agent_session_turn/session_system/fork:
+        dir_name: 会话分叉（Fork）能力与边界计算
+        title: 会话分叉（Fork）能力与边界计算
+        scope:
+            - packages/local-runtime-v2/src/service/session-system/fork/
+        source_files: []
+        children: []
+        depends_on: []
+        related_to: []
+    local_runtime_v2/service_layer/agent_session_turn/session_system/legacy_migration:
+        dir_name: Legacy OpenCode Session → PI-Agent Session 迁移层
+        title: Legacy OpenCode Session → PI-Agent Session 迁移层
+        scope:
+            - packages/local-runtime-v2/src/service/session-system/legacy-migration/
+        source_files: []
+        children: []
+        depends_on: []
+        related_to: []
+    local_runtime_v2/service_layer/agent_session_turn/session_system/messages:
+        dir_name: 会话消息持久化与回放仓储
+        title: 会话消息持久化与回放仓储
+        scope:
+            - packages/local-runtime-v2/src/service/session-system/messages/
+        source_files: []
+        children: []
+        depends_on: []
+        related_to: []
+    local_runtime_v2/service_layer/agent_session_turn/session_system/mutation:
+        dir_name: 会话操作意图与对话变更状态
+        title: 会话操作意图与对话变更状态
+        scope:
+            - packages/local-runtime-v2/src/service/session-system/mutation/
+        source_files: []
+        children: []
+        depends_on: []
+        related_to:
+            - path: local_runtime_v2/service_layer/agent_session_turn/session_system/sessions
+              reason: Mutation 提供进程内 Session 操作意图仓库，被 sessions 的 write-back/计划状态编排消费。
+    local_runtime_v2/service_layer/agent_session_turn/session_system/projects:
+        dir_name: 会话系统项目域（Project Domain）
+        title: 会话系统项目域（Project Domain）
+        scope:
+            - packages/local-runtime-v2/src/service/session-system/projects/
+        source_files: []
+        children: []
+        depends_on: []
+        related_to: []
+    local_runtime_v2/service_layer/agent_session_turn/session_system/queue:
+        dir_name: 会话队列持久化与服务层
+        title: 会话队列持久化与服务层
+        scope:
+            - packages/local-runtime-v2/src/service/session-system/queue/
+        source_files: []
+        children: []
+        depends_on: []
+        related_to: []
+    local_runtime_v2/service_layer/agent_session_turn/session_system/sessions:
+        dir_name: Session 领域与仓储层 (sessions)
+        title: Session 领域与仓储层 (sessions)
+        scope:
+            - packages/local-runtime-v2/src/service/session-system/sessions/
+        source_files: []
+        children: []
+        depends_on: []
+        related_to:
+            - path: local_runtime_v2/service_layer/agent_session_turn/session_system/messages
+              reason: Session System 的 messages/queue/files/projects/sub-domain 依赖 sessions 领域模型与仓储，共同构成会话持久化层。
+        version_of:
+            - path: local_runtime_v2/service_layer/agent_session_turn/session_system/legacy_migration
+              reason: session-system/legacy-migration 将旧版 opencode Session/历史单向迁移为 pi-agent Session/canonical history，与 sessions 域模型对应。
+    local_runtime_v2/service_layer/agent_session_turn/session_system/shared_utils:
+        dir_name: 会话系统路径与默认工作区共享工具
+        title: 会话系统路径与默认工作区共享工具
+        scope:
+            - packages/local-runtime-v2/src/service/session-system/shared/
+        source_files: []
+        children: []
+        depends_on: []
+        related_to: []
+    local_runtime_v2/service_layer/agent_session_turn/session_system/stream:
+        dir_name: 会话流与帧环形缓冲区服务
+        title: 会话流与帧环形缓冲区服务
+        scope:
+            - packages/local-runtime-v2/src/service/session-system/stream/
+        source_files: []
+        children: []
+        depends_on: []
+        related_to:
+            - path: local_runtime_v2/service_layer/agent_session_turn/session_system/messages
+              reason: Session Stream 与 Messages/Queue 共同构成会话持久化与回放流：Stream 基于帧环形缓冲 + 持久回放，被 messages 消费。
+            - path: local_runtime_v2/service_layer/agent_session_turn/turn_system
+              reason: Session Stream 以有序帧环形缓冲 + 持久回放支撑 Turn 执行期间的流式写入与订阅推送。
+    local_runtime_v2/service_layer/agent_session_turn/session_system/usage:
+        dir_name: Session Usage 计量与聚合服务
+        title: Session Usage 计量与聚合服务
+        scope:
+            - packages/local-runtime-v2/src/service/session-system/usage/
+        source_files: []
+        children: []
+        depends_on: []
+        related_to: []
+    local_runtime_v2/service_layer/agent_session_turn/turn_system:
+        dir_name: Turn System 编排层（local-runtime-v2）
+        title: Turn System 编排层（local-runtime-v2）
+        scope:
+            - packages/local-runtime-v2/src/service/turn-system/
+        source_files: []
+        children:
+            - local_runtime_v2/service_layer/agent_session_turn/turn_system/agent_host
+            - local_runtime_v2/service_layer/agent_session_turn/turn_system/compaction
+            - local_runtime_v2/service_layer/agent_session_turn/turn_system/execution
+            - local_runtime_v2/service_layer/agent_session_turn/turn_system/lifecycle
+            - local_runtime_v2/service_layer/agent_session_turn/turn_system/persistence
+            - local_runtime_v2/service_layer/agent_session_turn/turn_system/runaway_guard
+        depends_on: []
+        related_to: []
+    local_runtime_v2/service_layer/agent_session_turn/turn_system/agent_host:
+        dir_name: Agent Host：本地 Agent Turn 运行宿主与会话生命周期
+        title: Agent Host：本地 Agent Turn 运行宿主与会话生命周期
+        scope:
+            - packages/local-runtime-v2/src/service/turn-system/agent-host/
+        source_files: []
+        children: []
+        depends_on: []
+        related_to:
+            - path: local_runtime_v2/service_layer/agent_session_turn/turn_system/execution
+              reason: Turn Execution 通过 initializeTurnSystem 装配 AgentHost、Compaction、Runaway Guard 与 Persistence，共同驱动单条 Turn 生命周期。
+    local_runtime_v2/service_layer/agent_session_turn/turn_system/compaction:
+        dir_name: 自动上下文压缩与检查点生成（Compaction）
+        title: 自动上下文压缩与检查点生成（Compaction）
+        scope:
+            - packages/local-runtime-v2/src/service/turn-system/compaction/
+        source_files: []
+        children: []
+        depends_on: []
+        related_to:
+            - path: agent_modules/context_manager
+              reason: Context Manager Token 预算管理能力被 Turn System Compaction 引用以评估历史长度、计量视觉 token 与预算控制。
+    local_runtime_v2/service_layer/agent_session_turn/turn_system/execution:
+        dir_name: Turn 执行与编排（Execution Layer）
+        title: Turn 执行与编排（Execution Layer）
+        scope:
+            - packages/local-runtime-v2/src/service/turn-system/execution/
+        source_files: []
+        children: []
+        depends_on: []
+        related_to:
+            - path: local_runtime_v2/service_layer/agent_session_turn/turn_system/compaction
+              reason: Turn Execution 在持久化准入与结果结算之间嵌入 Compaction 检查点，将压缩检查点写回 session-system。
+    local_runtime_v2/service_layer/agent_session_turn/turn_system/lifecycle:
+        dir_name: Turn 系统生命周期与 Session 操作门控
+        title: Turn 系统生命周期与 Session 操作门控
+        scope:
+            - packages/local-runtime-v2/src/service/turn-system/lifecycle/
+        source_files: []
+        children: []
+        depends_on: []
+        related_to:
+            - path: local_runtime_v2/service_layer/agent_session_turn/turn_system/execution
+              reason: Turn System Lifecycle 封装 Session 排他访问与会话删除编排，被 Turn Execution 在准入阶段调用。
+    local_runtime_v2/service_layer/agent_session_turn/turn_system/persistence:
+        dir_name: Turn 会话持久化与租约恢复
+        title: Turn 会话持久化与租约恢复
+        scope:
+            - packages/local-runtime-v2/src/service/turn-system/persistence/
+        source_files: []
+        children: []
+        depends_on: []
+        related_to:
+            - path: local_runtime_v2/service_layer/agent_session_turn/turn_system/execution
+              reason: Turn 持久化提供 Drizzle ORM 表与分布式租约（lockfile）给 Execution/Lifecycle 使用以实现进程重启恢复。
+    local_runtime_v2/service_layer/agent_session_turn/turn_system/runaway_guard:
+        dir_name: Runaway Guard 运行期防护装配层
+        title: Runaway Guard 运行期防护装配层
+        scope:
+            - packages/local-runtime-v2/src/service/turn-system/runaway-guard/
+        source_files: []
+        children: []
+        depends_on: []
+        related_to:
+            - path: local_runtime_v2/service_layer/agent_session_turn/turn_system/agent_host
+              reason: Runaway Guard 作为 turn-system 扩展注入到 AgentHost 执行链路，监听工具调用事件并上报策略。
+        similar_to:
+            - path: agent_modules/runaway_guard
+              reason: Turn System Runaway Guard 与 agent_modules/runaway_guard 共享失控检测思路，前者为生产装配扩展、后者为独立 runbook 子模块。
+    local_runtime_v2/service_layer/browser_use_background:
+        dir_name: 本地运行时服务：Browser Use 与后台 Bash
+        title: 本地运行时服务：Browser Use 与后台 Bash
+        scope:
+            - packages/local-runtime-v2/src/service/browser-use/
+            - packages/local-runtime-v2/src/service/background-bash/
+        source_files: []
+        children: []
+        depends_on: []
+        related_to:
+            - path: browser_core
+              reason: browser_core 作为 Provider 中立的浏览器控制核心，被 local_runtime_v2 的 Browser Use 服务层以 playwight 后端复用。
+    local_runtime_v2/service_layer/canvas_sandbox_miniapp:
+        dir_name: 本地运行时 Canvas _ MiniApp 沙箱服务层
+        title: 本地运行时 Canvas / MiniApp 沙箱服务层
+        scope:
+            - packages/local-runtime-v2/src/service/canvas/
+            - packages/local-runtime-v2/src/service/sandbox/
+            - packages/local-runtime-v2/src/service/miniapp/
+        source_files: []
+        children: []
+        depends_on: []
+        related_to: []
+    local_runtime_v2/service_layer/diagnostics_infrastructure:
+        dir_name: LLM Context Inspector 诊断基础设施
+        title: LLM Context Inspector 诊断基础设施
+        scope:
+            - packages/local-runtime-v2/src/service/llm-context-inspector/
+        source_files: []
+        children: []
+        depends_on: []
+        related_to: []
+    local_runtime_v2/service_layer/orchestration_services:
+        dir_name: 编排服务层（Cron、Channel、Host Connector）
+        title: 编排服务层（Cron、Channel、Host Connector）
+        scope:
+            - packages/local-runtime-v2/src/service/cron/
+            - packages/local-runtime-v2/src/service/channel-system/
+            - packages/local-runtime-v2/src/service/host-connector-system/
+        source_files: []
+        children: []
+        depends_on: []
+        related_to:
+            - path: agent_modules/agent_lifecycle
+              reason: Agent Lifecycle 后台任务与会话契约被 local_runtime_v2 的 orchestrator 服务（Cron、Channel、Connector）作为跨会话领域模型引用。
+    local_runtime_v2/service_layer/prompt_config_workspace_pin:
+        dir_name: Prompt、Workspace 与 Pin 服务层
+        title: Prompt、Workspace 与 Pin 服务层
+        scope:
+            - packages/local-runtime-v2/src/service/prompt-config/
+            - packages/local-runtime-v2/src/service/workspace/
+            - packages/local-runtime-v2/src/service/pin/
+        source_files: []
+        children: []
+        depends_on: []
+        related_to: []
+    local_runtime_v2/service_layer/safety_permission_policy:
+        dir_name: 本地运行时安全、权限与计划（Plan）策略层
+        title: 本地运行时安全、权限与计划（Plan）策略层
+        scope:
+            - packages/local-runtime-v2/src/service/content-safety/
+            - packages/local-runtime-v2/src/service/permission/
+            - packages/local-runtime-v2/src/service/plan/
+        source_files: []
+        children: []
+        depends_on: []
+        related_to: []
+    local_runtime_v2/service_layer/tool_execution_cluster:
+        dir_name: Local Runtime v2 服务层工具执行集群（Model_MCP_Plugin 三子系统集成）
+        title: Local Runtime v2 服务层工具执行集群（Model/MCP/Plugin 三子系统集成）
+        scope:
+            - packages/local-runtime-v2/src/service/model-system/
+            - packages/local-runtime-v2/src/service/mcp/
+            - packages/local-runtime-v2/src/service/plugin-system/
+        source_files: []
+        children:
+            - local_runtime_v2/service_layer/tool_execution_cluster/mcp_subsystem
+            - local_runtime_v2/service_layer/tool_execution_cluster/model_system
+            - local_runtime_v2/service_layer/tool_execution_cluster/plugin_system
+        depends_on: []
+        related_to:
+            - path: local_runtime_v2/service_layer/agent_session_turn/turn_system
+              reason: Tool Execution Cluster 以 Model/MCP/Plugin 三子系统集成装配，被 turn-system 的 AgentHost 消费以提供工具执行能力。
+    local_runtime_v2/service_layer/tool_execution_cluster/mcp_subsystem:
+        dir_name: MCP 子系统集成（配置、OAuth、运行时与服务装配）
+        title: MCP 子系统集成（配置、OAuth、运行时与服务装配）
+        scope:
+            - packages/local-runtime-v2/src/service/mcp/
+        source_files: []
+        children: []
+        depends_on: []
+        related_to: []
+    local_runtime_v2/service_layer/tool_execution_cluster/model_system:
+        dir_name: Model System（模型解析与 Provider 管理 Owner）
+        title: Model System（模型解析与 Provider 管理 Owner）
+        scope:
+            - packages/local-runtime-v2/src/service/model-system/
+        source_files: []
+        children: []
+        depends_on: []
+        related_to:
+            - path: local_runtime_v2/service_layer/tool_execution_cluster/plugin_system
+              reason: 插件系统组合 App/MCP/Skill 等子模块向外部暴露统一插件服务接口，被 Tool Execution Cluster 聚合使用。
+            - path: local_runtime_v2/service_layer/agent_session_turn/turn_system/compaction
+              reason: Model System 将运行时配置、认证上下文与 Agent 模型引用解析为 LLMModelConfig，被 Turn Execution 与 Compaction 用于对话压缩。
+            - path: local_runtime_v2/service_layer/tool_execution_cluster/plugin_system/mcp_bridge
+              reason: MCP Bridge 作为 Plugin System 的服务端实现，复用 model-system 的认证上下文与 mcp_subsystem 的连接管理。
+    local_runtime_v2/service_layer/tool_execution_cluster/plugin_system:
+        dir_name: Plugin System（插件系统与运行时编排层）
+        title: Plugin System（插件系统与运行时编排层）
+        scope:
+            - packages/local-runtime-v2/src/service/plugin-system/
+        source_files: []
+        children:
+            - local_runtime_v2/service_layer/tool_execution_cluster/plugin_system/app
+            - local_runtime_v2/service_layer/tool_execution_cluster/plugin_system/mcp_bridge
+            - local_runtime_v2/service_layer/tool_execution_cluster/plugin_system/plugin_import
+            - local_runtime_v2/service_layer/tool_execution_cluster/plugin_system/plugin_package
+            - local_runtime_v2/service_layer/tool_execution_cluster/plugin_system/plugin_runtime
+            - local_runtime_v2/service_layer/tool_execution_cluster/plugin_system/skill
+        depends_on: []
+        related_to:
+            - path: local_runtime_v2/service_layer/tool_execution_cluster/mcp_subsystem
+              reason: MCP 子系统提供工具发现与服务装配，被 AgentHost 和 Plugin Runtime 通过 @mavis/mcp 共享子层调用。
+    local_runtime_v2/service_layer/tool_execution_cluster/plugin_system/app:
+        dir_name: 插件系统 App 运行时（Desktop Connector & MiniApp 参考解析）
+        title: 插件系统 App 运行时（Desktop Connector & MiniApp 参考解析）
+        scope:
+            - packages/local-runtime-v2/src/service/plugin-system/app/
+            - packages/local-runtime-v2/src/service/plugin-system/index.ts
+            - packages/local-runtime-v2/src/service/plugin-system/initialize.ts
+        source_files: []
+        children: []
+        depends_on: []
+        related_to: []
+    local_runtime_v2/service_layer/tool_execution_cluster/plugin_system/mcp_bridge:
+        dir_name: Plugin MCP 运行时桥接层
+        title: Plugin MCP 运行时桥接层
+        scope:
+            - packages/local-runtime-v2/src/service/plugin-system/mcp/
+        source_files: []
+        children: []
+        depends_on: []
+        related_to:
+            - path: local_runtime_v2/service_layer/tool_execution_cluster/mcp_subsystem
+              reason: Plugin MCP Bridge 为 Plugin System 提供 MCP 服务端连接池管理与 OAuth 绑定，是 mcp_subsystem 在插件侧的实现。
+    local_runtime_v2/service_layer/tool_execution_cluster/plugin_system/plugin_import:
+        dir_name: GitHub 插件导入与名称冲突校验
+        title: GitHub 插件导入与名称冲突校验
+        scope:
+            - packages/local-runtime-v2/src/service/plugin-system/plugin/import/
+        source_files: []
+        children: []
+        depends_on: []
+        related_to: []
+    local_runtime_v2/service_layer/tool_execution_cluster/plugin_system/plugin_package:
+        dir_name: 插件包清单读取与归档校验层
+        title: 插件包清单读取与归档校验层
+        scope:
+            - packages/local-runtime-v2/src/service/plugin-system/plugin/package/
+        source_files: []
+        children: []
+        depends_on: []
+        related_to: []
+    local_runtime_v2/service_layer/tool_execution_cluster/plugin_system/plugin_runtime:
+        dir_name: 插件运行时发布与快照构建核心
+        title: 插件运行时发布与快照构建核心
+        scope:
+            - packages/local-runtime-v2/src/service/plugin-system/plugin/runtime/
+            - packages/local-runtime-v2/src/service/plugin-system/publication.ts
+        source_files: []
+        children: []
+        depends_on: []
+        related_to:
+            - path: local_runtime_v2/service_layer/tool_execution_cluster/plugin_system/skill
+              reason: Plugin Runtime 发布与快照构建管线依赖 Skill 解析模块以生成默认名称并管理启用状态。
+    local_runtime_v2/service_layer/tool_execution_cluster/plugin_system/skill:
+        dir_name: Skill 定义与启用状态解析
+        title: Skill 定义与启用状态解析
+        scope:
+            - packages/local-runtime-v2/src/service/plugin-system/skill/
+        source_files: []
+        children: []
+        depends_on: []
+        related_to:
+            - path: agent_modules/skills_registry
+              reason: Skill 定义与启用状态解析由 Plugin Skill 模块复用并扩展，负责 YAML frontmatter 解析与持久化启用/禁用状态。
+    local_runtime_v2/service_layer/v1_conversation_compat:
+        dir_name: v1 Conversation API 兼容性适配层
+        title: v1 Conversation API 兼容性适配层
+        scope:
+            - packages/local-runtime-v2/src/service/v1-conversation-compat/
+        source_files: []
+        children: []
+        depends_on: []
+        related_to: []
+    local_runtime_v2/test_suite:
+        dir_name: 本地运行时 v2 测试套件
+        title: 本地运行时 v2 测试套件
+        scope:
+            - packages/local-runtime-v2/test/
+        source_files: []
+        children: []
+        depends_on: []
+        related_to: []
+    protocol_and_oauth:
+        dir_name: 协议类型与本地 OAuth 认证核心
+        title: 协议类型与本地 OAuth 认证核心
+        scope:
+            - packages/protocol/
+            - packages/oauth-core/
+            - packages/oauth-lease-protocol/
+        source_files: []
+        children: []
+        depends_on: []
+        related_to:
+            - path: agent_modules/mcp_client
+              reason: MCP 客户端在连接时通过 oauth-lease-protocol/协议类型获取本地访问令牌，与 protocol_and_oauth 的凭据存储协作。
+            - path: sdk_packages
+              reason: SDK TypeScript/Python 客户端通过 IPC 协议访问本地 Mavis 代理（mcode），是 mcode-tools-host 的远端调用方。
+            - path: local_runtime_v2/service_layer/tool_execution_cluster/mcp_subsystem
+              reason: MCP 子系统在本地矩阵服务器场景下使用 protocol_and_oauth 提供的本地 OAuth 状态管理与令牌租约协议。
+    root:
+        dir_name: MiniMax Code Monorepo（pnpm Workspace 根）
+        title: MiniMax Code Monorepo（pnpm Workspace 根）
+        scope:
+            - README.md
+            - README_ZH.md
+            - AGENTS.md
+            - CONTRIBUTING.md
+            - LICENSE-STATUS.md
+            - SECURITY.md
+            - .eslintrc.cjs
+            - .gitignore
+            - .npmrc
+            - package.json
+            - pnpm-workspace.yaml
+            - tsconfig.node.json
+            - vitest.oss.config.mjs
+        source_files: []
+        children:
+            - agent_core
+            - agent_extension
+            - agent_modules
+            - agent_runtime
+            - agent_tools
+            - browser_core
+            - ci_github
+            - config
+            - docs
+            - examples
+            - local_runtime
+            - local_runtime_v2
+            - protocol_and_oauth
+            - root_tests
+            - scripts_build
+            - sdk_packages
+            - shared_lib
+            - tui
+        depends_on: []
+        related_to: []
+    root_tests:
+        dir_name: 测试套件与插件契约定义
+        title: 测试套件与插件契约定义
+        scope:
+            - test/
+            - schemas/
+            - tools/
+            - third_party/
+            - release/
+            - test-vectors/
+        source_files: []
+        children: []
+        depends_on: []
+        related_to:
+            - path: local_runtime_v2/service_layer/tool_execution_cluster/plugin_system
+              reason: Root Tests 聚合 vitest 套件编排与插件契约定义（Plugin V1 JSON Schema），为本地运行时插件验证提供基座。
+            - path: ci_github
+              reason: root_tests 聚合端到端测试与 vitest 套件编排，并校验 plugin schema；被 ci_github 工作流在 CI 中调用执行。
+    scripts_build:
+        dir_name: MiniMax Code CLI 构建与发布脚本集
+        title: MiniMax Code CLI 构建与发布脚本集
+        scope:
+            - scripts/
+            - patches/
+        source_files: []
+        children: []
+        depends_on: []
+        related_to: []
+    sdk_packages:
+        dir_name: MiniMax Code (mcode) 多语言 SDK 工具集
+        title: MiniMax Code (mcode) 多语言 SDK 工具集
+        scope:
+            - packages/code-sdk/
+            - packages/code-sdk-python/
+            - packages/mcode-tools-host/
+        source_files: []
+        children: []
+        depends_on: []
+        related_to: []
+    shared_lib:
+        dir_name: Mavis 共享工具与运行时协议库 (@mavis_shared)
+        title: Mavis 共享工具与运行时协议库 (@mavis/shared)
+        scope:
+            - packages/shared/
+        source_files: []
+        children: []
+        depends_on: []
+        related_to:
+            - path: protocol_and_oauth
+              reason: shared_lib 与 protocol_and_oauth 共享运行时协议常量/枚举（如 @mavis/protocol），共同定义进程内 IPC 通信协议。
+            - path: agent_runtime
+              reason: shared_lib 提供跨环境通用类型、日志指标、消息协议，被 agent_runtime、agent_tools、local_runtime 等本地运行时代码复用。
+    tui:
+        dir_name: Minimax Code CLI_TUI 产品包
+        title: Minimax Code CLI/TUI 产品包
+        scope:
+            - packages/tui/
+        source_files: []
+        children: []
+        depends_on: []
+        related_to:
+            - path: local_runtime
+              reason: TUI 通过 createLocalRuntimeHost / LocalRuntimeApiHost 消费本地运行时，提供命令行与终端交互界面。
+            - path: scripts_build
+              reason: TUI 通过 scripts_build 的 esbuild 脚本构建产物（TUI/MCode Tools CLI），scripts_build 维护依赖更新与发布清单。
+            - path: config
+              reason: TUI CLI/TUI 产品包消费 @mavis/config 以加载运行时配置，并调用 createLocalRuntimeHost 启动本地会话。

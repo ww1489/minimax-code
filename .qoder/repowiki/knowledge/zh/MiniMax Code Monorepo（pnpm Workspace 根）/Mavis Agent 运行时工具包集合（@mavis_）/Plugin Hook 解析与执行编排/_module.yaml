@@ -1,0 +1,28 @@
+schema_version: 1
+module_path: agent_modules/plugin_hooks
+title: Plugin Hook 解析与执行编排
+scope:
+    - packages/agent-modules/plugin-hooks/
+source_files: []
+depends_on: []
+related_to:
+    - path: agent_runtime
+      reason: Plugin Hook 解析与沙箱执行由 agent_runtime 的 extension 机制注入到 per-turn 生命周期编排中。
+kk_module_id: 1301afcb-69ef-4941-9654-f9ec8622cf59
+kk_ordinal: 6
+kk_cards:
+    architecture_design:
+        id: d039058c-7f3f-4314-9420-8b62b61f1e1c
+        title: Plugin Hook 解析与执行编排
+    coding_conventions:
+        id: 11b166d7-041a-42b5-9e6d-afda3f1d1770
+        title: Plugin Hook 解析与执行编排
+    overview:
+        id: d398179f-eefd-48e1-a357-c6b75141c02d
+        title: Plugin Hook 解析与执行编排
+    tech_stack:
+        id: 29fdf1d9-485c-4f22-a71f-04305ed3ee8e
+        title: Plugin Hook 解析与执行编排
+    unique_setup_and_commands:
+        id: 79cb3004-a71f-4a64-abfd-f1e54b3bc650
+        title: Plugin Hook 解析与执行编排

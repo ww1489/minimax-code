@@ -1,0 +1,25 @@
+schema_version: 1
+module_path: config
+title: Mavis 运行时配置加载与解析子系统
+scope:
+    - packages/config/
+source_files: []
+depends_on: []
+related_to:
+    - path: local_runtime_v2
+      reason: Config 配置解析子系统为 local_runtime_v2 提供 YAML 配置加载、默认值回退与文件状态跟踪。
+kk_module_id: 9fe8fca6-0f53-42d6-a20e-95c98d936ba2
+kk_ordinal: 9
+kk_cards:
+    architecture_design:
+        id: 3f10ec06-cc21-4c5f-a80f-c1628086398f
+        title: Mavis 运行时配置加载与解析子系统
+    coding_conventions:
+        id: c44b333d-a88c-4d56-b3ea-9c1cc3ae398f
+        title: Mavis 运行时配置加载与解析子系统
+    overview:
+        id: f95f0bfb-ffcd-4e74-8ff7-1a11efd88070
+        title: Mavis 运行时配置加载与解析子系统
+    tech_stack:
+        id: 45e5004a-50ef-4f7a-b88a-c332bf2bf870
+        title: Mavis 运行时配置加载与解析子系统

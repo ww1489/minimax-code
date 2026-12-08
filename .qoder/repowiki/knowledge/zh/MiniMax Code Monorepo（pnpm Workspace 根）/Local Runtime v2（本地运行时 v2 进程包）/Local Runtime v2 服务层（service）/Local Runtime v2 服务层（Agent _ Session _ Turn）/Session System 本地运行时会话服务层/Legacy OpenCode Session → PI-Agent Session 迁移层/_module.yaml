@@ -1,0 +1,23 @@
+schema_version: 1
+module_path: local_runtime_v2/service_layer/agent_session_turn/session_system/legacy_migration
+title: Legacy OpenCode Session → PI-Agent Session 迁移层
+scope:
+    - packages/local-runtime-v2/src/service/session-system/legacy-migration/
+source_files: []
+depends_on: []
+related_to: []
+kk_module_id: ddc0fcc3-08ea-4a1c-aa60-783348647df7
+kk_ordinal: 10
+kk_cards:
+    architecture_design:
+        id: 409f63fb-6096-42b2-b2f5-d58b8e27c1e6
+        title: Legacy OpenCode Session → PI-Agent Session 迁移层
+    coding_conventions:
+        id: aa74bb8f-0594-4796-a400-bf74e3bf8da4
+        title: Legacy OpenCode Session → PI-Agent Session 迁移层
+    overview:
+        id: 726598fd-c0cd-45e7-ae94-6da7eef13f03
+        title: Legacy OpenCode Session → PI-Agent Session 迁移层
+    tech_stack:
+        id: 2209cbc2-aa02-4d27-8564-d3c410d624a7
+        title: Legacy OpenCode Session → PI-Agent Session 迁移层

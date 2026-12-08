@@ -1,0 +1,28 @@
+schema_version: 1
+module_path: agent_modules/system_reminder
+title: System Reminder 注入框架
+scope:
+    - packages/agent-modules/system-reminder/
+source_files: []
+depends_on: []
+related_to:
+    - path: agent_runtime
+      reason: System Reminder 框架按注册表链式执行各 provider 并注入系统提示，被 Agent Runtime 与 Turn Compaction 引用。
+kk_module_id: 7238d52b-4558-4bda-9910-607a18ada5e1
+kk_ordinal: 9
+kk_cards:
+    architecture_design:
+        id: 2a551732-a9c0-48ed-84f3-3cae1412b271
+        title: System Reminder 注入框架
+    coding_conventions:
+        id: 80d8c85b-9e99-459b-95e1-8a025f5092f2
+        title: System Reminder 注入框架
+    overview:
+        id: 3bb6ed7b-cef7-4c9e-826d-58b8b618851b
+        title: System Reminder 注入框架
+    tech_stack:
+        id: 2bad73f2-ea29-4988-bb4e-e1881ae470b4
+        title: System Reminder 注入框架
+    unique_setup_and_commands:
+        id: c8eedccd-ccc2-4464-9a30-dbd3813f8184
+        title: System Reminder 注入框架

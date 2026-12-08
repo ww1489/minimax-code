@@ -1,0 +1,377 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>MiniMax Code 阅读笔记 · 静态图表审阅</title>
+  <style>
+    body { margin: 0; background: #0f172a; color: #f8fafc; font-family: "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", sans-serif; }
+    main { width: min(900px, calc(100% - 32px)); margin: 32px auto; }
+    h1 { margin: 0 0 16px; font-size: 28px; line-height: 1.5; }
+    p { margin: 0 0 32px; font-size: 20px; line-height: 1.7; color: #cbd5e1; }
+    figure { margin: 0 0 36px; overflow-x: auto; }
+    figcaption { padding: 8px 0; font-size: 18px; line-height: 1.6; color: #cbd5e1; }
+    svg { display: block; width: 900px; height: auto; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>MiniMax Code 阅读笔记图表</h1>
+  <p>八张教学简图。每张 SVG 可直接放入 Markdown。窄屏可横向滚动，文字不缩小。</p>
+  <figure>
+    <figcaption>01-request-flow.svg</figcaption>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="308" viewBox="0 0 900 308" role="img" aria-labelledby="d01-title d01-desc" lang="zh-CN" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="20" fill="#f8fafc">
+  <title id="d01-title">一次任务，谁负责哪一段？</title>
+  <desc id="d01-desc">用户输入任务，MiniMax 准备会话和工具，pi 推进模型与工具循环，宿主保存并展示结果。这是任务分工，不是四个独立服务。</desc>
+  <defs>
+    <marker id="d01-arrow" markerWidth="10" markerHeight="8" refX="10" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M 0 0 L 10 4 L 0 8 Z" fill="#94a3b8"/></marker>
+  </defs>
+  <rect width="900" height="308" fill="#0f172a"/>
+  <g fill="none" stroke="#94a3b8" stroke-width="2" marker-end="url(#d01-arrow)">
+    <path d="M 198 165 H 253"/>
+    <path d="M 428 165 H 483"/>
+    <path d="M 673 165 H 728"/>
+  </g>
+  <g stroke-width="2">
+    <rect x="28" y="108" width="170" height="114" rx="10" fill="#0c2234" stroke="#22d3ee"/>
+    <rect x="253" y="108" width="175" height="114" rx="10" fill="#0b2d31" stroke="#34d399"/>
+    <rect x="483" y="108" width="190" height="114" rx="10" fill="#0b2d31" stroke="#34d399"/>
+    <rect x="728" y="108" width="144" height="114" rx="10" fill="#0b2d31" stroke="#34d399"/>
+  </g>
+  <text x="28" y="49" font-size="28" font-weight="700">一次任务，谁负责哪一段？</text>
+  <g text-anchor="middle">
+    <text x="113" y="155" font-size="22">用户输入</text>
+    <text x="113" y="190" font-size="16" fill="#cbd5e1">“帮我改代码”</text>
+    <text x="340.5" y="153" font-size="22">MiniMax</text>
+    <text x="340.5" y="190">准备会话和工具</text>
+    <text x="578" y="142" font-size="22">pi</text>
+    <text x="578" y="174">推进模型</text>
+    <text x="578" y="203">与工具循环</text>
+    <text x="800" y="153" font-size="22">宿主</text>
+    <text x="800" y="190">保存并展示</text>
+    <g font-size="16" fill="#cbd5e1">
+      <text x="225.5" y="148">提交</text>
+      <text x="455.5" y="148">交给</text>
+      <text x="700.5" y="148">回传</text>
+    </g>
+    <text x="450" y="278">pi 负责反复问模型，MiniMax 负责本地执行与产品能力。</text>
+  </g>
+</svg>
+  </figure>
+  <figure>
+    <figcaption>02-process-boundaries.svg</figcaption>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="470" viewBox="0 0 900 470" role="img" aria-labelledby="d02-title d02-desc" lang="zh-CN" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="20" fill="#f8fafc">
+  <title id="d02-title">两种启动方式，进程边界不同</title>
+  <desc id="d02-desc">方式一是交互式 TUI，TUI、本地宿主和 pi 都在同一个 mcode 进程里，以函数调用连接。方式二是外部 Python 或 TypeScript 脚本，通过标准输入输出连接另一个 mcode exec 进程，输入 JSON，输出 JSONL。两行是不同启动方式，不是一条同时运行的链，也不是 HTTP 通信。</desc>
+  <defs>
+    <marker id="d02-arrow" markerWidth="10" markerHeight="8" refX="10" refY="4" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0 L 10 4 L 0 8 Z" fill="#94a3b8"/></marker>
+  </defs>
+  <rect width="900" height="470" fill="#0f172a"/>
+  <rect x="28" y="112" width="844" height="146" rx="12" fill="none" stroke="#fbbf24" stroke-width="2" stroke-dasharray="8 4"/>
+  <g fill="none" stroke="#94a3b8" stroke-width="2" marker-end="url(#d02-arrow)">
+    <path d="M 234 198 H 348"/>
+    <path d="M 552 198 H 666"/>
+    <path d="M 288 391 H 602" marker-start="url(#d02-arrow)"/>
+  </g>
+  <g stroke-width="2">
+    <rect x="54" y="166" width="180" height="64" rx="10" fill="#0c2234" stroke="#22d3ee"/>
+    <rect x="348" y="166" width="204" height="64" rx="10" fill="#0b2d31" stroke="#34d399"/>
+    <rect x="666" y="166" width="180" height="64" rx="10" fill="#0b2d31" stroke="#34d399"/>
+    <rect x="28" y="334" width="260" height="100" rx="10" fill="#172033" stroke="#94a3b8"/>
+    <rect x="602" y="334" width="270" height="100" rx="10" fill="#0b2d31" stroke="#34d399"/>
+  </g>
+  <text x="28" y="49" font-size="28" font-weight="700">两种启动方式，进程边界不同</text>
+  <text x="28" y="82" font-size="18" fill="#cbd5e1">两行选其一，不是同一条链同时运行。</text>
+  <text x="48" y="143">方式一：交互式 TUI</text>
+  <text x="848" y="143" text-anchor="end" font-size="18" fill="#fbbf24">同一个 mcode 进程</text>
+  <text x="28" y="308">方式二：外部脚本启动</text>
+  <g text-anchor="middle">
+    <text x="144" y="206" font-size="22">TUI</text>
+    <text x="450" y="206" font-size="22">本地宿主</text>
+    <text x="756" y="206" font-size="22">pi</text>
+    <text x="158" y="373">外部 Python / TS 脚本</text>
+    <text x="158" y="407" font-size="18" fill="#cbd5e1">脚本自己的进程</text>
+    <text x="737" y="373" font-size="22">mcode exec</text>
+    <text x="737" y="407">另一个进程</text>
+    <g font-size="16" fill="#cbd5e1">
+      <text x="291" y="181">函数调用</text>
+      <text x="609" y="181">函数调用</text>
+      <text x="445" y="373">stdio：输入 JSON / 输出 JSONL</text>
+    </g>
+  </g>
+</svg>
+  </figure>
+  <figure>
+    <figcaption>03-agent-loop.svg</figcaption>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="504" viewBox="0 0 900 504" role="img" aria-labelledby="d03-title d03-desc" lang="zh-CN" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="20" fill="#f8fafc">
+  <title id="d03-title">反复问模型的循环，由 pi 推进</title>
+  <desc id="d03-desc">pi 请求模型，模型决定下一步。需要工具时交给 MiniMax 执行，工具结果加入对话，再由 pi 请求模型。调用若被宿主策略拒绝，也可以返回错误结果，不代表每次都会真正执行。模型完成回答时结束循环，宿主没有重新实现另一套循环。</desc>
+  <defs>
+    <marker id="d03-arrow" markerWidth="10" markerHeight="8" refX="10" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M 0 0 L 10 4 L 0 8 Z" fill="#94a3b8"/></marker>
+  </defs>
+  <rect width="900" height="504" fill="#0f172a"/>
+  <g fill="none" stroke="#94a3b8" stroke-width="2" marker-end="url(#d03-arrow)">
+    <path d="M 262 178 H 358"/>
+    <path d="M 572 178 H 690"/>
+    <path d="M 465 224 V 324"/>
+    <path d="M 358 374 H 262"/>
+    <path d="M 152 324 V 224"/>
+  </g>
+  <g stroke-width="2">
+    <rect x="42" y="132" width="220" height="92" rx="10" fill="#0b2d31" stroke="#34d399"/>
+    <rect x="358" y="132" width="214" height="92" rx="10" fill="#172033" stroke="#94a3b8"/>
+    <rect x="690" y="132" width="168" height="92" rx="10" fill="#0c2234" stroke="#22d3ee"/>
+    <rect x="358" y="324" width="214" height="100" rx="10" fill="#0b2d31" stroke="#34d399"/>
+    <rect x="42" y="324" width="220" height="100" rx="10" fill="#172033" stroke="#94a3b8"/>
+  </g>
+  <text x="28" y="49" font-size="28" font-weight="700">反复问模型的循环，由 pi 推进</text>
+  <text x="28" y="82" font-size="18" fill="#cbd5e1">模型决定继续用工具，还是直接完成回答。</text>
+  <g text-anchor="middle">
+    <text x="152" y="186" font-size="22">pi 请求模型</text>
+    <text x="465" y="186" font-size="22">模型决定下一步</text>
+    <text x="774" y="186" font-size="22">结束</text>
+    <text x="465" y="366">MiniMax 执行工具</text>
+    <text x="465" y="402" font-size="16" fill="#cbd5e1">被拒时返回错误结果</text>
+    <text x="152" y="382" font-size="22">结果加入对话</text>
+    <g font-size="16" fill="#cbd5e1">
+      <text x="310" y="161">发起请求</text>
+      <text x="631" y="161">回答完成</text>
+      <text x="310" y="357">带回结果</text>
+    </g>
+  </g>
+  <g font-size="16" fill="#cbd5e1">
+    <text x="482" y="280">需要工具</text>
+    <text x="174" y="280">带着结果再问</text>
+  </g>
+  <text x="28" y="478" font-size="18" fill="#cbd5e1">工具执行前仍受宿主策略约束。</text>
+</svg>
+  </figure>
+  <figure>
+    <figcaption>04-tool-bridge.svg</figcaption>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="506" viewBox="0 0 900 506" role="img" aria-labelledby="d04-title d04-desc" lang="zh-CN" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="20" fill="#f8fafc">
+  <title id="d04-title">工具先接好，模型说要用时再执行</title>
+  <desc id="d04-desc">准备时，MiniMax 工具包含说明和真实函数，经过适配转成 pi 工具，再交给 pi。模型只收到说明，真实函数不出本机。执行时，模型提出要调用 read，pi 按名称找到工具，再调用 MiniMax 的真实函数。</desc>
+  <defs>
+    <marker id="d04-arrow" markerWidth="10" markerHeight="8" refX="10" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M 0 0 L 10 4 L 0 8 Z" fill="#94a3b8"/></marker>
+  </defs>
+  <rect width="900" height="506" fill="#0f172a"/>
+  <g fill="none" stroke="#94a3b8" stroke-width="2" marker-end="url(#d04-arrow)">
+    <path d="M 262 168 H 354"/>
+    <path d="M 546 168 H 642"/>
+    <path d="M 262 381 H 354"/>
+    <path d="M 546 381 H 642"/>
+  </g>
+  <g stroke-width="2">
+    <rect x="32" y="116" width="230" height="104" rx="10" fill="#0b2d31" stroke="#34d399"/>
+    <rect x="354" y="116" width="192" height="104" rx="10" fill="#0b2d31" stroke="#34d399"/>
+    <rect x="642" y="116" width="226" height="104" rx="10" fill="#0b2d31" stroke="#34d399"/>
+    <rect x="32" y="330" width="230" height="102" rx="10" fill="#172033" stroke="#94a3b8"/>
+    <rect x="354" y="330" width="192" height="102" rx="10" fill="#0b2d31" stroke="#34d399"/>
+    <rect x="642" y="330" width="226" height="102" rx="10" fill="#0b2d31" stroke="#34d399"/>
+  </g>
+  <text x="28" y="49" font-size="28" font-weight="700">工具先接好，模型说要用时再执行</text>
+  <text x="32" y="92" fill="#34d399">准备时</text>
+  <text x="32" y="306" fill="#34d399">执行时</text>
+  <g text-anchor="middle">
+    <text x="147" y="155" font-size="22">MiniMax 工具</text>
+    <text x="147" y="190">说明 + 真实函数</text>
+    <text x="450" y="155" font-size="22">适配工具</text>
+    <text x="450" y="190">转成 pi 工具</text>
+    <text x="755" y="155" font-size="22">交给 pi</text>
+    <text x="755" y="190">pi 保留真实函数</text>
+    <text x="450" y="261">模型只收到说明；真实函数不出本机。</text>
+    <text x="147" y="366">模型提出请求</text>
+    <text x="147" y="401">“要调用 read”</text>
+    <text x="450" y="366">pi 按名称</text>
+    <text x="450" y="401">找到工具</text>
+    <text x="755" y="366">调用 MiniMax</text>
+    <text x="755" y="401">的真实函数</text>
+    <g font-size="16" fill="#cbd5e1">
+      <text x="308" y="151">转换</text>
+      <text x="594" y="151">接入</text>
+      <text x="308" y="364">提出调用</text>
+      <text x="594" y="364">实际执行</text>
+    </g>
+  </g>
+  <text x="32" y="478" font-size="18" fill="#cbd5e1">模型给出工具名和参数，不运行函数。</text>
+</svg>
+  </figure>
+  <figure>
+    <figcaption>05-tool-search.svg</figcaption>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="366" viewBox="0 0 900 366" role="img" aria-labelledby="d05-title d05-desc" lang="zh-CN" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="20" fill="#f8fafc">
+  <title id="d05-title">已开启按需披露时，先找用法，再做业务</title>
+  <desc id="d05-desc">这是非 PTC 示例。用户想查工单，先通过 tool_search 获取工具名称和参数说明，再通过 mcp_invoke 执行查询，模型才得到工单状态。搜索本身不返回业务数据，也不动态注册工具。再查另一张工单时，如果历史仍有用法，可以直接查询，不必再次搜索。</desc>
+  <defs>
+    <marker id="d05-arrow" markerWidth="10" markerHeight="8" refX="10" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M 0 0 L 10 4 L 0 8 Z" fill="#94a3b8"/></marker>
+  </defs>
+  <rect width="900" height="366" fill="#0f172a"/>
+  <g fill="none" stroke="#94a3b8" stroke-width="2" marker-end="url(#d05-arrow)">
+    <path d="M 192 180 H 250"/>
+    <path d="M 440 180 H 498"/>
+    <path d="M 674 180 H 732"/>
+  </g>
+  <g stroke-width="2">
+    <rect x="28" y="122" width="164" height="112" rx="10" fill="#0c2234" stroke="#22d3ee"/>
+    <rect x="250" y="122" width="190" height="112" rx="10" fill="#0b2d31" stroke="#34d399"/>
+    <rect x="498" y="122" width="176" height="112" rx="10" fill="#0b2d31" stroke="#34d399"/>
+    <rect x="732" y="122" width="140" height="112" rx="10" fill="#172033" stroke="#94a3b8"/>
+  </g>
+  <text x="28" y="49" font-size="28" font-weight="700">已开启按需披露时，先找用法，再做业务</text>
+  <text x="28" y="82" font-size="18" fill="#cbd5e1">非 PTC 示例：先搜索说明，再调用工具。</text>
+  <g text-anchor="middle">
+    <text x="110" y="170">用户想查工单</text>
+    <text x="110" y="205" font-size="16" fill="#cbd5e1">比如 DEMO-42</text>
+    <text x="345" y="170">找到工具用法</text>
+    <text x="345" y="205" font-size="16" fill="#cbd5e1">tool_search</text>
+    <text x="586" y="170">执行工单查询</text>
+    <text x="586" y="205" font-size="16" fill="#cbd5e1">mcp_invoke</text>
+    <text x="802" y="170">模型得到</text>
+    <text x="802" y="205">工单状态</text>
+    <g font-size="16" fill="#cbd5e1">
+      <text x="221" y="163">先找</text>
+      <text x="469" y="163">再查</text>
+      <text x="703" y="163">返回</text>
+    </g>
+    <text x="450" y="279">搜索返回名称和参数说明，不是工单数据，也不动态注册工具。</text>
+    <text x="450" y="330">再查另一张工单：历史仍有用法 → 可直接查询，不必再搜索。</text>
+  </g>
+</svg>
+  </figure>
+  <figure>
+    <figcaption>06-approval.svg</figcaption>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="584" viewBox="0 0 900 584" role="img" aria-labelledby="d06-title d06-desc" lang="zh-CN" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="20" fill="#f8fafc">
+  <title id="d06-title">进入通用权限检查后的三种结果</title>
+  <desc id="d06-desc">工具调用进入通用权限检查后，由策略判断。deny 表示不执行并返回错误，allow 表示执行工具，ask 表示请用户选择，允许才执行，拒绝就不执行。当前 TUI 的部分内置工具会跳过这层通用检查，其他策略仍可拦截，不能理解为所有写入都会弹窗。</desc>
+  <defs>
+    <marker id="d06-arrow" markerWidth="10" markerHeight="8" refX="10" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M 0 0 L 10 4 L 0 8 Z" fill="#fb7185"/></marker>
+  </defs>
+  <rect width="900" height="584" fill="#0f172a"/>
+  <g fill="none" stroke="#fb7185" stroke-width="2" stroke-dasharray="5 4">
+    <path d="M 450 105 V 132" marker-end="url(#d06-arrow)"/>
+    <path d="M 450 200 V 236"/>
+    <path d="M 160 236 H 740"/>
+    <path d="M 160 236 V 280" marker-end="url(#d06-arrow)"/>
+    <path d="M 450 236 V 280" marker-end="url(#d06-arrow)"/>
+    <path d="M 740 236 V 280" marker-end="url(#d06-arrow)"/>
+    <path d="M 160 350 V 410" marker-end="url(#d06-arrow)"/>
+    <path d="M 450 350 V 410" marker-end="url(#d06-arrow)"/>
+    <path d="M 740 350 V 410" marker-end="url(#d06-arrow)"/>
+  </g>
+  <g stroke-width="2">
+    <rect x="350" y="132" width="200" height="68" rx="10" fill="#3f152f" stroke="#fb7185"/>
+    <rect x="40" y="280" width="240" height="70" rx="10" fill="#3f152f" stroke="#fb7185"/>
+    <rect x="330" y="280" width="240" height="70" rx="10" fill="#0b2d31" stroke="#34d399"/>
+    <rect x="620" y="280" width="240" height="70" rx="10" fill="#0c2234" stroke="#22d3ee"/>
+    <rect x="40" y="410" width="240" height="92" rx="10" fill="#3f152f" stroke="#fb7185"/>
+    <rect x="330" y="410" width="240" height="92" rx="10" fill="#0b2d31" stroke="#34d399"/>
+    <rect x="620" y="410" width="240" height="92" rx="10" fill="#0c2234" stroke="#22d3ee"/>
+  </g>
+  <text x="28" y="49" font-size="28" font-weight="700">进入通用权限检查后的三种结果</text>
+  <g text-anchor="middle">
+    <text x="450" y="96">工具调用</text>
+    <text x="450" y="174" font-size="22">策略判断</text>
+    <text x="160" y="323">拒绝这次调用</text>
+    <text x="450" y="323">直接放行</text>
+    <text x="740" y="323">请用户选择</text>
+    <text x="160" y="448">不执行工具</text>
+    <text x="160" y="480">返回错误结果</text>
+    <text x="450" y="464" font-size="22">执行工具</text>
+    <text x="740" y="448">允许就执行</text>
+    <text x="740" y="480">拒绝则不执行</text>
+    <text x="450" y="551" font-size="18" fill="#cbd5e1">当前 TUI 的部分内置工具会跳过这层通用检查，其他策略仍可拦截。</text>
+  </g>
+  <g font-size="16" fill="#cbd5e1">
+    <text x="178" y="265">deny</text>
+    <text x="468" y="265">allow</text>
+    <text x="758" y="265">ask</text>
+    <text x="178" y="387">按拒绝处理</text>
+    <text x="468" y="387">按允许处理</text>
+    <text x="758" y="387">根据选择</text>
+  </g>
+</svg>
+  </figure>
+  <figure>
+    <figcaption>07-extension-hook.svg</figcaption>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="426" viewBox="0 0 900 426" role="img" aria-labelledby="d07-title d07-desc" lang="zh-CN" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="20" fill="#f8fafc">
+  <title id="d07-title">满足外置条件的长日志</title>
+  <desc id="d07-desc">测试工具返回满足外置条件的长日志后，程序自动触发结果后处理。完整日志存到本地文件，短回执交给模型。这两个结果的目标不同，无需模型再调用一个扩展工具。</desc>
+  <defs>
+    <marker id="d07-arrow" markerWidth="10" markerHeight="8" refX="10" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M 0 0 L 10 4 L 0 8 Z" fill="#94a3b8"/></marker>
+  </defs>
+  <rect width="900" height="426" fill="#0f172a"/>
+  <g fill="none" stroke="#94a3b8" stroke-width="2" stroke-linejoin="round" marker-end="url(#d07-arrow)">
+    <path d="M 218 218 H 308"/>
+    <path d="M 550 206 H 588 V 158 H 674"/>
+    <path d="M 550 238 H 588 V 344 H 674"/>
+  </g>
+  <g stroke-width="2">
+    <rect x="28" y="170" width="190" height="96" rx="10" fill="#0b2d31" stroke="#34d399"/>
+    <rect x="308" y="170" width="242" height="96" rx="10" fill="#0b2d31" stroke="#34d399"/>
+    <rect x="674" y="120" width="198" height="76" rx="10" fill="#271955" stroke="#a78bfa"/>
+    <rect x="674" y="306" width="198" height="76" rx="10" fill="#172033" stroke="#94a3b8"/>
+  </g>
+  <text x="28" y="49" font-size="28" font-weight="700">满足外置条件的长日志</text>
+  <text x="28" y="82" font-size="18" fill="#cbd5e1">日志按条件自动处理，不增加模型的一次工具调用。</text>
+  <g text-anchor="middle">
+    <text x="123" y="207">测试工具</text>
+    <text x="123" y="240">返回长日志</text>
+    <text x="429" y="207">程序自动触发</text>
+    <text x="429" y="240">结果后处理</text>
+    <text x="773" y="150">完整日志</text>
+    <text x="773" y="179">存本地文件</text>
+    <text x="773" y="336">短回执</text>
+    <text x="773" y="365">交给模型</text>
+    <g font-size="16" fill="#cbd5e1">
+      <text x="263" y="201">返回日志</text>
+      <text x="636" y="141">完整内容</text>
+      <text x="636" y="327">简短结果</text>
+    </g>
+  </g>
+  <g font-size="18" fill="#cbd5e1">
+    <text x="28" y="336">无需模型再调用</text>
+    <text x="28" y="365">一个扩展工具。</text>
+  </g>
+</svg>
+  </figure>
+  <figure>
+    <figcaption>08-history.svg</figcaption>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="316" viewBox="0 0 900 316" role="img" aria-labelledby="d08-title d08-desc" lang="zh-CN" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="20" fill="#f8fafc">
+  <title id="d08-title">下一轮怎么接着聊？先保存，再读回</title>
+  <desc id="d08-desc">第一轮 Agent 执行后，宿主把历史保存到文件。第二轮宿主读取历史，交给新 Agent 接着处理。连续对话靠保存并重读历史，不靠同一个 Agent 一直活着。本图不展开数据库细节。</desc>
+  <defs>
+    <marker id="d08-arrow" markerWidth="10" markerHeight="8" refX="10" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M 0 0 L 10 4 L 0 8 Z" fill="#94a3b8"/></marker>
+  </defs>
+  <rect width="900" height="316" fill="#0f172a"/>
+  <g fill="none" stroke="#94a3b8" stroke-width="2" marker-end="url(#d08-arrow)">
+    <path d="M 198 180 H 253"/>
+    <path d="M 433 180 H 488"/>
+    <path d="M 672 180 H 727"/>
+  </g>
+  <g stroke-width="2">
+    <rect x="28" y="130" width="170" height="100" rx="10" fill="#0b2d31" stroke="#34d399"/>
+    <rect x="253" y="130" width="180" height="100" rx="10" fill="#271955" stroke="#a78bfa"/>
+    <rect x="488" y="130" width="184" height="100" rx="10" fill="#0b2d31" stroke="#34d399"/>
+    <rect x="727" y="130" width="145" height="100" rx="10" fill="#0b2d31" stroke="#34d399"/>
+  </g>
+  <text x="28" y="49" font-size="28" font-weight="700">下一轮怎么接着聊？先保存，再读回</text>
+  <g text-anchor="middle">
+    <text x="113" y="166">第一轮</text>
+    <text x="113" y="201">Agent 执行</text>
+    <text x="343" y="166">宿主保存历史</text>
+    <text x="343" y="201">存入文件</text>
+    <text x="580" y="166">第二轮</text>
+    <text x="580" y="201">宿主读取历史</text>
+    <text x="799.5" y="166">新 Agent</text>
+    <text x="799.5" y="201">接着处理</text>
+    <g font-size="16" fill="#cbd5e1">
+      <text x="225.5" y="163">写入</text>
+      <text x="460.5" y="163">下一轮</text>
+      <text x="699.5" y="163">带入</text>
+    </g>
+    <text x="450" y="281">连续对话靠保存并重读历史，不靠同一个 Agent 一直活着。</text>
+  </g>
+</svg>
+  </figure>
+</main>
+</body>
+</html>

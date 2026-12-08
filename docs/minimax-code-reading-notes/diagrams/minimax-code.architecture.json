@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "diagram_type": "architecture",
+  "meta": {
+    "title": "MiniMax Code · 进程边界与通信方式",
+    "locale": "zh-CN",
+    "quality_profile": "showcase",
+    "repository": { "url": "https://github.com/ww1489/minimax-code", "revision": "009354d72657d021b5b7492e1783f8fba702e9b6" },
+    "views": [
+      { "id": "in-process", "label": "进程内主链", "focus": ["entry", "host", "assembly", "engine", "tools"], "note": "mcode 内部通过函数、Promise 与事件回调协作。pi 是同进程库，不是远程服务。" },
+      { "id": "client-ipc", "label": "客户端 IPC", "focus": ["sdk", "ide", "entry", "host"], "note": "SDK 启动 mcode exec；IDE 连接 mcode acp。两条跨进程通道都使用标准输入输出管道。" },
+      { "id": "external-transports", "label": "网络与工具边界", "focus": ["engine", "model", "tools", "mcp-local", "mcp-remote", "chrome"], "note": "默认 MiniMax 模型走 HTTPS + SSE；MCP 按配置选择 stdio 或 HTTP；本地 Chrome 走 CDP / WebSocket。" }
+    ]
+  },
+  "components": [
+    {
+      "id": "sdk", "type": "external", "label": "你的脚本进程", "sublabel": "TypeScript / Python SDK", "tag": "启动 mcode exec", "pos": [40, 180], "size": [180, 80],
+      "sources": [{ "path": "packages/code-sdk/src/args.ts", "line": 21, "end_line": 34 }, { "path": "packages/code-sdk/src/exec-process.ts", "line": 139, "end_line": 147 }, { "path": "packages/code-sdk/src/exec-process.ts", "line": 242, "end_line": 269 }]
+    },
+    {
+      "id": "ide", "type": "external", "label": "IDE / ACP 客户端", "sublabel": "独立进程", "tag": "连接 mcode acp", "pos": [40, 470], "size": [180, 80],
+      "sources": [{ "path": "packages/tui/src/cli/run-acp-command.ts", "line": 169, "end_line": 178 }, { "path": "packages/code-acp/acp.js", "line": 872, "end_line": 905 }]
+    },
+    {
+      "id": "entry", "type": "frontend", "label": "产品入口", "sublabel": "TUI / exec / ACP", "tag": "模式择一，共用宿主", "pos": [330, 300], "size": [180, 80],
+      "sources": [{ "path": "packages/tui/src/runtime/embedded-host.ts", "line": 75, "end_line": 109 }, { "path": "packages/tui/src/acp/stdio.ts", "line": 20, "end_line": 28 }]
+    },
+    {
+      "id": "host", "type": "backend", "label": "本地宿主", "sublabel": "local-runtime-v2", "tag": "会话、权限、历史、压缩", "pos": [590, 300], "size": [180, 80],
+      "sources": [{ "path": "packages/local-runtime-v2/src/service/turn-system/agent-host/preparation/turn-preflight.ts", "line": 138, "end_line": 169 }]
+    },
+    {
+      "id": "assembly", "type": "backend", "label": "能力与扩展装配", "sublabel": "agent-runtime + extensions", "tag": "工具、提示词、hooks", "pos": [590, 70], "size": [180, 80],
+      "sources": [{ "path": "packages/agent-runtime/src/registry.ts", "line": 345, "end_line": 434 }, { "path": "packages/local-runtime-v2/src/service/turn-system/production-composition.ts", "line": 595, "end_line": 630 }]
+    },
+    {
+      "id": "engine", "type": "backend", "label": "pi 适配与执行", "sublabel": "PiTurnRunner → Agent → pi-ai", "tag": "均在 mcode 进程内", "pos": [850, 300], "size": [180, 80],
+      "sources": [{ "path": "packages/agent-core/src/pi-turn-runner/agent.ts", "line": 52, "end_line": 60 }, { "path": "third_party/pi-mono/packages/agent/src/agent-loop.ts", "line": 209, "end_line": 230 }]
+    },
+    {
+      "id": "tools", "type": "backend", "label": "宿主工具实现", "sublabel": "文件 / Bash / MCP / 浏览器", "tag": "执行策略与前后回调", "pos": [850, 520], "size": [180, 80],
+      "sources": [{ "path": "packages/agent-core/src/pi-turn-runner/tools.ts", "line": 159, "end_line": 211 }, { "path": "packages/agent-modules/mcp/src/runtime/transport/factory.ts", "line": 16, "end_line": 31 }]
+    },
+    {
+      "id": "model", "type": "cloud", "label": "MiniMax 模型服务", "sublabel": "默认 Messages 兼容请求", "tag": "外部网络服务", "pos": [1170, 300], "size": [180, 80],
+      "sources": [{ "path": "third_party/pi-mono/packages/ai/src/providers/anthropic.ts", "line": 602, "end_line": 616 }, { "path": "third_party/pi-mono/packages/ai/src/providers/anthropic.ts", "line": 370, "end_line": 405 }, { "path": "packages/local-runtime-v2/src/service/model-system/resolution/local-model-resolver.ts", "line": 243, "end_line": 258 }]
+    },
+    {
+      "id": "storage", "type": "database", "label": "本地会话数据", "sublabel": "SQLite / JSONL / 快照", "tag": "磁盘文件，不是数据库服务", "pos": [590, 660], "size": [180, 80],
+      "sources": [{ "path": "packages/local-runtime-v2/src/infra/db/client.ts", "line": 186, "end_line": 200 }, { "path": "packages/local-runtime-v2/src/service/session-system/messages/history/session-history-paths.ts", "line": 77, "end_line": 86 }]
+    },
+    {
+      "id": "mcp-local", "type": "external", "label": "本地 MCP Server", "sublabel": "独立子进程 · 按配置启用", "tag": "JSON-RPC / stdio", "pos": [1170, 520], "size": [180, 80],
+      "sources": [{ "path": "packages/agent-modules/mcp/src/runtime/transport/factory.ts", "line": 20, "end_line": 22 }]
+    },
+    {
+      "id": "mcp-remote", "type": "cloud", "label": "远端 MCP Server", "sublabel": "Streamable HTTP / 旧式 SSE", "tag": "按配置启用", "pos": [1170, 660], "size": [180, 80],
+      "sources": [{ "path": "packages/agent-modules/mcp/src/runtime/transport/http.ts", "line": 31, "end_line": 55 }]
+    },
+    {
+      "id": "chrome", "type": "external", "label": "本地 Chrome 进程", "sublabel": "CLI 浏览器功能启用时", "tag": "CDP JSON / loopback", "pos": [850, 660], "size": [180, 80],
+      "sources": [{ "path": "packages/tui/src/runtime/browser/headless-chrome-transport.ts", "line": 82, "end_line": 136 }, { "path": "packages/tui/src/runtime/browser/headless-cdp-connection.ts", "line": 64, "end_line": 107 }]
+    }
+  ],
+  "boundaries": [
+    { "kind": "region", "label": "一个 mcode 进程 · 内部模块为函数 / 回调调用", "wraps": ["entry", "host", "assembly", "engine", "tools"], "pad": 32 }
+  ],
+  "connections": [
+    { "id": "sdk-pipes", "from": "sdk", "to": "entry", "label": "stdio · JSON / JSONL", "fromSide": "right", "toSide": "left", "variant": "emphasis" },
+    { "id": "acp-pipes", "from": "ide", "to": "entry", "label": "stdio · ACP JSON-RPC", "fromSide": "right", "toSide": "left", "variant": "emphasis" },
+    { "id": "entry-host", "from": "entry", "to": "host", "label": "函数调用", "variant": "emphasis" },
+    { "id": "host-assembly", "from": "host", "to": "assembly", "label": "函数 · assembleTurn", "fromSide": "top", "toSide": "bottom" },
+    { "id": "host-runner", "from": "host", "to": "engine", "label": "函数调用", "variant": "emphasis" },
+    { "id": "provider-stream", "from": "engine", "to": "model", "label": "HTTPS / SSE", "variant": "emphasis" },
+    { "id": "tool-callback", "from": "engine", "to": "tools", "label": "execute 函数 / hooks", "fromSide": "bottom", "toSide": "top", "labelAt": [940, 394] },
+    { "id": "session-io", "from": "host", "to": "storage", "label": "本地文件 I/O", "fromSide": "bottom", "toSide": "top", "labelAt": [680, 394] },
+    { "id": "mcp-stdio", "from": "tools", "to": "mcp-local", "label": "stdio · JSON-RPC", "fromSide": "right", "toSide": "left" },
+    { "id": "mcp-http", "from": "tools", "to": "mcp-remote", "label": "HTTP(S) · MCP", "fromSide": "right", "toSide": "left" },
+    { "id": "browser-cdp", "from": "tools", "to": "chrome", "label": "WebSocket · CDP", "fromSide": "bottom", "toSide": "top", "labelAt": [940, 614] }
+  ],
+  "cards": [
+    { "dot": "cyan", "title": "IPC 是跨进程通信，不专指一种协议", "items": ["SDK：stdin 送 prompt JSON，stdout 收 JSONL；stderr 仅诊断。", "ACP：stdin / stdout 承载按行分隔的 JSON-RPC。"] },
+    { "dot": "emerald", "title": "进程内结果沿回调返回", "items": ["pi 的工具结果通过 Promise 回填；文字与状态通过事件回调返回入口。", "普通文件工具走本地 I/O；Bash 可派生命令子进程。"] },
+    { "dot": "amber", "title": "图的范围与条件", "items": ["依据当前源码，不是网络抓包；默认 MiniMax 模型为 HTTPS + SSE。", "MCP、Chrome 按配置启用；可选 provider 与其他宿主连接不泛化。"] }
+  ]
+}

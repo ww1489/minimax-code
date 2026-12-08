@@ -1,0 +1,23 @@
+schema_version: 1
+module_path: local_runtime_v2/service_layer/agent_session_turn/session_system/fork
+title: 会话分叉（Fork）能力与边界计算
+scope:
+    - packages/local-runtime-v2/src/service/session-system/fork/
+source_files: []
+depends_on: []
+related_to: []
+kk_module_id: e68607a2-2c10-4a67-b9f4-393718904b82
+kk_ordinal: 6
+kk_cards:
+    architecture_design:
+        id: 651829cc-1bff-44b6-8e9a-163b7136836a
+        title: 会话分叉（Fork）能力与边界计算
+    coding_conventions:
+        id: 2014dbf3-7dcb-43e3-b3c4-d5e0eff67ff9
+        title: 会话分叉（Fork）能力与边界计算
+    overview:
+        id: 27bf3bf0-b7da-45b0-8b41-3c71e9815275
+        title: 会话分叉（Fork）能力与边界计算
+    tech_stack:
+        id: aadd3198-ad3c-4ba0-bf9d-5ceff835470e
+        title: 会话分叉（Fork）能力与边界计算

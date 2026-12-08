@@ -1,0 +1,23 @@
+schema_version: 1
+module_path: agent_modules/context_manager
+title: Mavis Agent 上下文压缩与 Token 预算管理
+scope:
+    - packages/agent-modules/context-manager/
+source_files: []
+depends_on: []
+related_to: []
+kk_module_id: d7692ccf-5ddd-4ea6-ac34-e599fbed8165
+kk_ordinal: 1
+kk_cards:
+    architecture_design:
+        id: 1c81390c-d631-4224-84cf-db4ffbc9e7f7
+        title: Mavis Agent 上下文压缩与 Token 预算管理
+    coding_conventions:
+        id: 10924c87-74ab-4fbb-984c-338a7dc54c68
+        title: Mavis Agent 上下文压缩与 Token 预算管理
+    overview:
+        id: 717dd9c4-b93e-41b0-bd6d-5d431cb2ba78
+        title: Mavis Agent 上下文压缩与 Token 预算管理
+    tech_stack:
+        id: 36ff6dbb-c470-4087-9211-163b9016770b
+        title: Mavis Agent 上下文压缩与 Token 预算管理

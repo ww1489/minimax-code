@@ -1,0 +1,33 @@
+schema_version: 1
+module_path: local_runtime
+title: Mavis Local Runtime Host
+scope:
+    - packages/local-runtime/
+source_files: []
+depends_on: []
+related_to:
+    - path: local_runtime_v2/application_layer
+      reason: application/assembleLocalRuntimeApplications 依赖旧版 createLocalRuntimeHost 以复用 BackgroundTask / Cron / Skills / Permission 等既有能力。
+    - path: local_runtime_v2/service_layer/v1_conversation_compat
+      reason: v1 Conversation API 适配层将 RuntimeConversation 调用翻译为 session/turn/queue 内部服务，直接复用 @mavis/local-runtime 导出能力。
+version_of:
+    - path: local_runtime_v2
+      reason: Local Runtime v2 是 v1 的替换实现，通过 package.json 依赖 @mavis/local-runtime 并暴露 createLocalRuntimeHostV2。
+kk_module_id: 3c5944a3-db98-4e96-ac25-8d32c8c9f902
+kk_ordinal: 10
+kk_cards:
+    architecture_design:
+        id: db27787d-e017-4659-86a9-80da952dfcb9
+        title: Mavis Local Runtime Host
+    coding_conventions:
+        id: 03a90a72-7315-4100-b94c-e43ac1cbe735
+        title: Mavis Local Runtime Host
+    overview:
+        id: 3554c2bd-c4ba-4cb5-ab0d-9ece92e0d7cf
+        title: Mavis Local Runtime Host
+    tech_stack:
+        id: 4683322f-c916-4c70-b464-b405a1ad975d
+        title: Mavis Local Runtime Host
+    unique_setup_and_commands:
+        id: 072b753c-eef2-45f5-9d8f-87275be7e443
+        title: Mavis Local Runtime Host

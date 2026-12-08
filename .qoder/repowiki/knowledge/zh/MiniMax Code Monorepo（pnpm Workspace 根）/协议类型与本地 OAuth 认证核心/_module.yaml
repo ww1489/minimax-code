@@ -1,0 +1,34 @@
+schema_version: 1
+module_path: protocol_and_oauth
+title: 协议类型与本地 OAuth 认证核心
+scope:
+    - packages/protocol/
+    - packages/oauth-core/
+    - packages/oauth-lease-protocol/
+source_files: []
+depends_on: []
+related_to:
+    - path: agent_modules/mcp_client
+      reason: MCP 客户端在连接时通过 oauth-lease-protocol/协议类型获取本地访问令牌，与 protocol_and_oauth 的凭据存储协作。
+    - path: sdk_packages
+      reason: SDK TypeScript/Python 客户端通过 IPC 协议访问本地 Mavis 代理（mcode），是 mcode-tools-host 的远端调用方。
+    - path: local_runtime_v2/service_layer/tool_execution_cluster/mcp_subsystem
+      reason: MCP 子系统在本地矩阵服务器场景下使用 protocol_and_oauth 提供的本地 OAuth 状态管理与令牌租约协议。
+kk_module_id: 318b85c1-e7ff-4fd1-afb9-bbc8a4e3ca95
+kk_ordinal: 7
+kk_cards:
+    architecture_design:
+        id: 6181a4c5-2f3a-4e0c-b26f-af3acecd6701
+        title: 协议类型与本地 OAuth 认证核心
+    coding_conventions:
+        id: 0c71a2f3-75c8-4374-a3e7-8bd4922d9646
+        title: 协议类型与本地 OAuth 认证核心
+    overview:
+        id: 94b8e4f7-f011-4949-8dea-46f28e3831b0
+        title: 协议类型与本地 OAuth 认证核心
+    tech_stack:
+        id: ecbe4470-6512-403d-b83e-7eaa63ba3c1c
+        title: 协议类型与本地 OAuth 认证核心
+    unique_setup_and_commands:
+        id: 06c30406-96bb-4d75-b86b-3e1c431ab9fe
+        title: 协议类型与本地 OAuth 认证核心

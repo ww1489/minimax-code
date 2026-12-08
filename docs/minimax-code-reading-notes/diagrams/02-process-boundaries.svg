@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="470" viewBox="0 0 900 470" role="img" aria-labelledby="d02-title d02-desc" lang="zh-CN" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="20" fill="#f8fafc">
+  <title id="d02-title">两种启动方式，进程边界不同</title>
+  <desc id="d02-desc">方式一是交互式 TUI，TUI、本地宿主和 pi 都在同一个 mcode 进程里，以函数调用连接。方式二是外部 Python 或 TypeScript 脚本，通过标准输入输出连接另一个 mcode exec 进程，输入 JSON，输出 JSONL。两行是不同启动方式，不是一条同时运行的链，也不是 HTTP 通信。</desc>
+  <defs>
+    <marker id="d02-arrow" markerWidth="10" markerHeight="8" refX="10" refY="4" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0 L 10 4 L 0 8 Z" fill="#94a3b8"/></marker>
+  </defs>
+  <rect width="900" height="470" fill="#0f172a"/>
+  <rect x="28" y="112" width="844" height="146" rx="12" fill="none" stroke="#fbbf24" stroke-width="2" stroke-dasharray="8 4"/>
+  <g fill="none" stroke="#94a3b8" stroke-width="2" marker-end="url(#d02-arrow)">
+    <path d="M 234 198 H 348"/>
+    <path d="M 552 198 H 666"/>
+    <path d="M 288 391 H 602" marker-start="url(#d02-arrow)"/>
+  </g>
+  <g stroke-width="2">
+    <rect x="54" y="166" width="180" height="64" rx="10" fill="#0c2234" stroke="#22d3ee"/>
+    <rect x="348" y="166" width="204" height="64" rx="10" fill="#0b2d31" stroke="#34d399"/>
+    <rect x="666" y="166" width="180" height="64" rx="10" fill="#0b2d31" stroke="#34d399"/>
+    <rect x="28" y="334" width="260" height="100" rx="10" fill="#172033" stroke="#94a3b8"/>
+    <rect x="602" y="334" width="270" height="100" rx="10" fill="#0b2d31" stroke="#34d399"/>
+  </g>
+  <text x="28" y="49" font-size="28" font-weight="700">两种启动方式，进程边界不同</text>
+  <text x="28" y="82" font-size="18" fill="#cbd5e1">两行选其一，不是同一条链同时运行。</text>
+  <text x="48" y="143">方式一：交互式 TUI</text>
+  <text x="848" y="143" text-anchor="end" font-size="18" fill="#fbbf24">同一个 mcode 进程</text>
+  <text x="28" y="308">方式二：外部脚本启动</text>
+  <g text-anchor="middle">
+    <text x="144" y="206" font-size="22">TUI</text>
+    <text x="450" y="206" font-size="22">本地宿主</text>
+    <text x="756" y="206" font-size="22">pi</text>
+    <text x="158" y="373">外部 Python / TS 脚本</text>
+    <text x="158" y="407" font-size="18" fill="#cbd5e1">脚本自己的进程</text>
+    <text x="737" y="373" font-size="22">mcode exec</text>
+    <text x="737" y="407">另一个进程</text>
+    <g font-size="16" fill="#cbd5e1">
+      <text x="291" y="181">函数调用</text>
+      <text x="609" y="181">函数调用</text>
+      <text x="445" y="373">stdio：输入 JSON / 输出 JSONL</text>
+    </g>
+  </g>
+</svg>

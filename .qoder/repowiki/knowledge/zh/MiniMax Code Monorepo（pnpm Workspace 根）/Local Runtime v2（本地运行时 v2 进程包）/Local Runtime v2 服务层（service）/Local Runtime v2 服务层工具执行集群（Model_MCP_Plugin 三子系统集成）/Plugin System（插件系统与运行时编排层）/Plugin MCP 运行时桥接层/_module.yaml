@@ -1,0 +1,25 @@
+schema_version: 1
+module_path: local_runtime_v2/service_layer/tool_execution_cluster/plugin_system/mcp_bridge
+title: Plugin MCP 运行时桥接层
+scope:
+    - packages/local-runtime-v2/src/service/plugin-system/mcp/
+source_files: []
+depends_on: []
+related_to:
+    - path: local_runtime_v2/service_layer/tool_execution_cluster/mcp_subsystem
+      reason: Plugin MCP Bridge 为 Plugin System 提供 MCP 服务端连接池管理与 OAuth 绑定，是 mcp_subsystem 在插件侧的实现。
+kk_module_id: c0820e95-b9f1-4372-959d-16acaa25b920
+kk_ordinal: 1
+kk_cards:
+    architecture_design:
+        id: 98344fa8-8b4a-4e94-8639-b98f9360362e
+        title: Plugin MCP 运行时桥接层
+    coding_conventions:
+        id: 856e84f5-bd3d-479d-a951-ef479673bf76
+        title: Plugin MCP 运行时桥接层
+    overview:
+        id: fd07fc65-1c2a-4349-83a0-e6e370f10f44
+        title: Plugin MCP 运行时桥接层
+    tech_stack:
+        id: 921c7dcb-1c71-4bcc-bed0-c177c0989a58
+        title: Plugin MCP 运行时桥接层

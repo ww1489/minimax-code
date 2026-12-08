@@ -1,0 +1,24 @@
+schema_version: 1
+module_path: local_runtime_v2/service_layer/tool_execution_cluster/plugin_system/app
+title: 插件系统 App 运行时（Desktop Connector & MiniApp 参考解析）
+scope:
+    - packages/local-runtime-v2/src/service/plugin-system/app/
+    - packages/local-runtime-v2/src/service/plugin-system/index.ts
+    - packages/local-runtime-v2/src/service/plugin-system/initialize.ts
+source_files: []
+depends_on: []
+related_to: []
+kk_module_id: 80589ac2-e892-453e-afe6-2f263aa3678d
+kk_cards:
+    architecture_design:
+        id: 281489c3-0bb6-4214-b80d-2382b1890042
+        title: 插件系统 App 运行时（Desktop Connector & MiniApp 参考解析）
+    coding_conventions:
+        id: 2ff424bc-a101-413b-be61-ce93e8e35a72
+        title: 插件系统 App 运行时（Desktop Connector & MiniApp 参考解析）
+    overview:
+        id: 22fe029d-0577-4a4a-b259-4ae3b5414276
+        title: 插件系统 App 运行时（Desktop Connector & MiniApp 参考解析）
+    tech_stack:
+        id: 67fa0d47-3d24-4654-ab1e-5ac2c8873db1
+        title: 插件系统 App 运行时（Desktop Connector & MiniApp 参考解析）

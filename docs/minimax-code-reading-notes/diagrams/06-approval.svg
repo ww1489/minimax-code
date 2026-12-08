@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="584" viewBox="0 0 900 584" role="img" aria-labelledby="d06-title d06-desc" lang="zh-CN" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="20" fill="#f8fafc">
+  <title id="d06-title">进入通用权限检查后的三种结果</title>
+  <desc id="d06-desc">工具调用进入通用权限检查后，由策略判断。deny 表示不执行并返回错误，allow 表示执行工具，ask 表示请用户选择，允许才执行，拒绝就不执行。当前 TUI 的部分内置工具会跳过这层通用检查，其他策略仍可拦截，不能理解为所有写入都会弹窗。</desc>
+  <defs>
+    <marker id="d06-arrow" markerWidth="10" markerHeight="8" refX="10" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M 0 0 L 10 4 L 0 8 Z" fill="#fb7185"/></marker>
+  </defs>
+  <rect width="900" height="584" fill="#0f172a"/>
+  <g fill="none" stroke="#fb7185" stroke-width="2" stroke-dasharray="5 4">
+    <path d="M 450 105 V 132" marker-end="url(#d06-arrow)"/>
+    <path d="M 450 200 V 236"/>
+    <path d="M 160 236 H 740"/>
+    <path d="M 160 236 V 280" marker-end="url(#d06-arrow)"/>
+    <path d="M 450 236 V 280" marker-end="url(#d06-arrow)"/>
+    <path d="M 740 236 V 280" marker-end="url(#d06-arrow)"/>
+    <path d="M 160 350 V 410" marker-end="url(#d06-arrow)"/>
+    <path d="M 450 350 V 410" marker-end="url(#d06-arrow)"/>
+    <path d="M 740 350 V 410" marker-end="url(#d06-arrow)"/>
+  </g>
+  <g stroke-width="2">
+    <rect x="350" y="132" width="200" height="68" rx="10" fill="#3f152f" stroke="#fb7185"/>
+    <rect x="40" y="280" width="240" height="70" rx="10" fill="#3f152f" stroke="#fb7185"/>
+    <rect x="330" y="280" width="240" height="70" rx="10" fill="#0b2d31" stroke="#34d399"/>
+    <rect x="620" y="280" width="240" height="70" rx="10" fill="#0c2234" stroke="#22d3ee"/>
+    <rect x="40" y="410" width="240" height="92" rx="10" fill="#3f152f" stroke="#fb7185"/>
+    <rect x="330" y="410" width="240" height="92" rx="10" fill="#0b2d31" stroke="#34d399"/>
+    <rect x="620" y="410" width="240" height="92" rx="10" fill="#0c2234" stroke="#22d3ee"/>
+  </g>
+  <text x="28" y="49" font-size="28" font-weight="700">进入通用权限检查后的三种结果</text>
+  <g text-anchor="middle">
+    <text x="450" y="96">工具调用</text>
+    <text x="450" y="174" font-size="22">策略判断</text>
+    <text x="160" y="323">拒绝这次调用</text>
+    <text x="450" y="323">直接放行</text>
+    <text x="740" y="323">请用户选择</text>
+    <text x="160" y="448">不执行工具</text>
+    <text x="160" y="480">返回错误结果</text>
+    <text x="450" y="464" font-size="22">执行工具</text>
+    <text x="740" y="448">允许就执行</text>
+    <text x="740" y="480">拒绝则不执行</text>
+    <text x="450" y="551" font-size="18" fill="#cbd5e1">当前 TUI 的部分内置工具会跳过这层通用检查，其他策略仍可拦截。</text>
+  </g>
+  <g font-size="16" fill="#cbd5e1">
+    <text x="178" y="265">deny</text>
+    <text x="468" y="265">allow</text>
+    <text x="758" y="265">ask</text>
+    <text x="178" y="387">按拒绝处理</text>
+    <text x="468" y="387">按允许处理</text>
+    <text x="758" y="387">根据选择</text>
+  </g>
+</svg>

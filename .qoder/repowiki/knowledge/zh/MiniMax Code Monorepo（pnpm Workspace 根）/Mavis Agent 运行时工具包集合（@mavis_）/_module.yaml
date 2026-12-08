@@ -1,0 +1,26 @@
+schema_version: 1
+module_path: agent_modules
+title: Mavis Agent 运行时工具包集合（@mavis/*）
+scope:
+    - packages/agent-modules/
+source_files: []
+depends_on: []
+related_to: []
+kk_module_id: 63d88087-f810-4d18-afd0-7138439cb86b
+kk_ordinal: 2
+kk_cards:
+    architecture_design:
+        id: e071b6f4-81f5-445c-85f0-87a37f480ee6
+        title: Mavis Agent 运行时工具包集合（@mavis/*）
+    coding_conventions:
+        id: 08840525-8363-4b0c-8834-ea464509f68e
+        title: Mavis Agent 运行时工具包集合（@mavis/*）
+    overview:
+        id: 261c0e52-14c3-4674-97a2-8321496d91ee
+        title: Mavis Agent 运行时工具包集合（@mavis/*）
+    tech_stack:
+        id: d6bf663c-36c2-49b2-b685-7d21ca73c4f7
+        title: Mavis Agent 运行时工具包集合（@mavis/*）
+    unique_setup_and_commands:
+        id: d5548ae9-8cc3-4683-87e3-f82609676200
+        title: Mavis Agent 运行时工具包集合（@mavis/*）

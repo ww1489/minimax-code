@@ -1,0 +1,23 @@
+schema_version: 1
+module_path: local_runtime_v2/service_layer/agent_session_turn/session_system/usage
+title: Session Usage 计量与聚合服务
+scope:
+    - packages/local-runtime-v2/src/service/session-system/usage/
+source_files: []
+depends_on: []
+related_to: []
+kk_module_id: 5c4b0ab5-cad2-4278-8eb6-78d528eca37c
+kk_ordinal: 8
+kk_cards:
+    architecture_design:
+        id: e59cf958-a25c-4793-84c0-8240aaff8146
+        title: Session Usage 计量与聚合服务
+    coding_conventions:
+        id: 6787d57b-716f-4e22-bf2c-5a39c2926107
+        title: Session Usage 计量与聚合服务
+    overview:
+        id: 566db569-2a02-466a-8574-124d12ea5842
+        title: Session Usage 计量与聚合服务
+    tech_stack:
+        id: b934e5ac-4a97-42ce-ac9c-3872d4f102d1
+        title: Session Usage 计量与聚合服务

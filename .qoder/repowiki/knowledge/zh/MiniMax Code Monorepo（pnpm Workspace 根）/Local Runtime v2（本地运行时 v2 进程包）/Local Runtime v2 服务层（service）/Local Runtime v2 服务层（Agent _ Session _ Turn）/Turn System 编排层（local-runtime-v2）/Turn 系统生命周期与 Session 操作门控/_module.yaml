@@ -1,0 +1,25 @@
+schema_version: 1
+module_path: local_runtime_v2/service_layer/agent_session_turn/turn_system/lifecycle
+title: Turn 系统生命周期与 Session 操作门控
+scope:
+    - packages/local-runtime-v2/src/service/turn-system/lifecycle/
+source_files: []
+depends_on: []
+related_to:
+    - path: local_runtime_v2/service_layer/agent_session_turn/turn_system/execution
+      reason: Turn System Lifecycle 封装 Session 排他访问与会话删除编排，被 Turn Execution 在准入阶段调用。
+kk_module_id: 03551602-12fa-4099-92c0-fe894bd5e130
+kk_ordinal: 3
+kk_cards:
+    architecture_design:
+        id: 79434abe-a396-4412-bebc-214cb86eafc8
+        title: Turn 系统生命周期与 Session 操作门控
+    coding_conventions:
+        id: 2e2a8347-7340-494a-8645-918fffb3b2a7
+        title: Turn 系统生命周期与 Session 操作门控
+    overview:
+        id: 15369192-950c-4229-a71a-203dd60b0f49
+        title: Turn 系统生命周期与 Session 操作门控
+    tech_stack:
+        id: ebd6f872-cfbc-451e-8eb8-91883fb9a593
+        title: Turn 系统生命周期与 Session 操作门控

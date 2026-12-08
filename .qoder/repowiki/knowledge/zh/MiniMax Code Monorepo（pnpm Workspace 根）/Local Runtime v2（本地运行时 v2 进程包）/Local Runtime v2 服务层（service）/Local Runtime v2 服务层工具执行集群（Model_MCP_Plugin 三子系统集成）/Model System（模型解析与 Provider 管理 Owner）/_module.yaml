@@ -1,0 +1,28 @@
+schema_version: 1
+module_path: local_runtime_v2/service_layer/tool_execution_cluster/model_system
+title: Model System（模型解析与 Provider 管理 Owner）
+scope:
+    - packages/local-runtime-v2/src/service/model-system/
+source_files: []
+depends_on: []
+related_to:
+    - path: local_runtime_v2/service_layer/tool_execution_cluster/plugin_system
+      reason: 插件系统组合 App/MCP/Skill 等子模块向外部暴露统一插件服务接口，被 Tool Execution Cluster 聚合使用。
+    - path: local_runtime_v2/service_layer/agent_session_turn/turn_system/compaction
+      reason: Model System 将运行时配置、认证上下文与 Agent 模型引用解析为 LLMModelConfig，被 Turn Execution 与 Compaction 用于对话压缩。
+    - path: local_runtime_v2/service_layer/tool_execution_cluster/plugin_system/mcp_bridge
+      reason: MCP Bridge 作为 Plugin System 的服务端实现，复用 model-system 的认证上下文与 mcp_subsystem 的连接管理。
+kk_module_id: 4475ef37-c234-4f6e-9feb-7c65c8a0a4bc
+kk_cards:
+    architecture_design:
+        id: a670600a-7014-4bac-a24d-dc28dff01412
+        title: Model System（模型解析与 Provider 管理 Owner）
+    coding_conventions:
+        id: 44229ac0-0133-4525-9e61-4481f7739420
+        title: Model System（模型解析与 Provider 管理 Owner）
+    overview:
+        id: cb5c702c-54d8-48d6-8768-d56d45193f29
+        title: Model System（模型解析与 Provider 管理 Owner）
+    tech_stack:
+        id: c0465a4a-912a-4dcd-82d5-58b560aa1e6c
+        title: Model System（模型解析与 Provider 管理 Owner）

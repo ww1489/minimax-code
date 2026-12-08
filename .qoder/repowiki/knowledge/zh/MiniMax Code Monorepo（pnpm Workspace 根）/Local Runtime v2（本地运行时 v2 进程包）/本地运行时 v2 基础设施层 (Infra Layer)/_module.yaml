@@ -1,0 +1,26 @@
+schema_version: 1
+module_path: local_runtime_v2/infra_layer
+title: 本地运行时 v2 基础设施层 (Infra Layer)
+scope:
+    - packages/local-runtime-v2/src/infra/
+source_files: []
+depends_on: []
+related_to: []
+kk_module_id: 5ffe66e9-da01-4435-85e8-88c558740077
+kk_ordinal: 1
+kk_cards:
+    architecture_design:
+        id: 6ccb30d6-ac96-4f92-ad5e-2f14b01227e6
+        title: 本地运行时 v2 基础设施层 (Infra Layer)
+    coding_conventions:
+        id: d27a3253-718e-4123-ad0d-103544766abc
+        title: 本地运行时 v2 基础设施层 (Infra Layer)
+    overview:
+        id: 18b5d99d-b13d-4f38-a2e9-80c92b12a029
+        title: 本地运行时 v2 基础设施层 (Infra Layer)
+    tech_stack:
+        id: cd814c3e-6752-4edf-aca1-9ea837f5dcfe
+        title: 本地运行时 v2 基础设施层 (Infra Layer)
+    unique_setup_and_commands:
+        id: 5463e0d1-9305-43f7-8e73-872f77a8876e
+        title: 本地运行时 v2 基础设施层 (Infra Layer)

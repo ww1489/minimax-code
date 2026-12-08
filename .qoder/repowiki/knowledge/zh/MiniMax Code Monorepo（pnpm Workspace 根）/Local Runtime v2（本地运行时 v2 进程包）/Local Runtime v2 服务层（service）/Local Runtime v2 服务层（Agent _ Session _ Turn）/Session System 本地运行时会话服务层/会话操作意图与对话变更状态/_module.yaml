@@ -1,0 +1,25 @@
+schema_version: 1
+module_path: local_runtime_v2/service_layer/agent_session_turn/session_system/mutation
+title: 会话操作意图与对话变更状态
+scope:
+    - packages/local-runtime-v2/src/service/session-system/mutation/
+source_files: []
+depends_on: []
+related_to:
+    - path: local_runtime_v2/service_layer/agent_session_turn/session_system/sessions
+      reason: Mutation 提供进程内 Session 操作意图仓库，被 sessions 的 write-back/计划状态编排消费。
+kk_module_id: 1cee0499-218d-4780-a1e2-480ada6cbdb2
+kk_ordinal: 9
+kk_cards:
+    architecture_design:
+        id: e568879b-e06b-4df2-9389-9e84c8d5a476
+        title: 会话操作意图与对话变更状态
+    coding_conventions:
+        id: 16fb8f81-098f-44f5-a16b-ea30255fb7f3
+        title: 会话操作意图与对话变更状态
+    overview:
+        id: c4d4cd36-b96b-4eb2-8267-0065785b08d5
+        title: 会话操作意图与对话变更状态
+    tech_stack:
+        id: 59b89c86-248f-41f7-b127-83ef1f469c23
+        title: 会话操作意图与对话变更状态

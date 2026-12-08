@@ -1,0 +1,24 @@
+schema_version: 1
+module_path: local_runtime_v2/service_layer/agent_session_turn
+title: Local Runtime v2 服务层（Agent / Session / Turn）
+scope:
+    - packages/local-runtime-v2/src/service/agent/
+    - packages/local-runtime-v2/src/service/session-system/
+    - packages/local-runtime-v2/src/service/turn-system/
+source_files: []
+depends_on: []
+related_to: []
+kk_module_id: 5af036b1-1ea8-4ca6-869e-2d4458bddd8a
+kk_cards:
+    architecture_design:
+        id: d1825deb-1fdf-444a-b967-4edf1219b8d6
+        title: Local Runtime v2 服务层（Agent / Session / Turn）
+    coding_conventions:
+        id: db0d6d97-05eb-4b7d-aa18-055a7c02c8c5
+        title: Local Runtime v2 服务层（Agent / Session / Turn）
+    overview:
+        id: 105d1044-1bd7-4eff-b063-b0656c823443
+        title: Local Runtime v2 服务层（Agent / Session / Turn）
+    tech_stack:
+        id: 58339756-ec28-4df2-91cf-e7b6a40eeda0
+        title: Local Runtime v2 服务层（Agent / Session / Turn）

@@ -1,0 +1,23 @@
+schema_version: 1
+module_path: local_runtime_v2/service_layer/v1_conversation_compat
+title: v1 Conversation API 兼容性适配层
+scope:
+    - packages/local-runtime-v2/src/service/v1-conversation-compat/
+source_files: []
+depends_on: []
+related_to: []
+kk_module_id: e7c73ecf-3e13-4137-aa16-a29c635b6808
+kk_ordinal: 8
+kk_cards:
+    architecture_design:
+        id: c4b64f7e-8537-4eac-a7ad-aa08d2114081
+        title: v1 Conversation API 兼容性适配层
+    coding_conventions:
+        id: 88150b3d-8ca2-49ee-a8c6-1bbf371a724d
+        title: v1 Conversation API 兼容性适配层
+    overview:
+        id: 8771b4c7-e982-4fba-8c9f-5913d6d080c0
+        title: v1 Conversation API 兼容性适配层
+    tech_stack:
+        id: 481ada3c-247c-4a21-a117-6ad69f2af699
+        title: v1 Conversation API 兼容性适配层

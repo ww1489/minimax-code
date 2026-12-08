@@ -1,0 +1,26 @@
+schema_version: 1
+module_path: local_runtime_v2/application_layer
+title: Local Runtime V2 Application Layer (use-case facade)
+scope:
+    - packages/local-runtime-v2/src/application/
+source_files: []
+depends_on: []
+related_to: []
+kk_module_id: 5e624d3c-9027-463b-8b26-e6cb62f72914
+kk_ordinal: 2
+kk_cards:
+    architecture_design:
+        id: a0d0e498-5bca-4307-9bf8-e7cc9fc314c2
+        title: Local Runtime V2 Application Layer (use-case facade)
+    coding_conventions:
+        id: d290f00a-2944-40bc-80ea-f495f068570c
+        title: Local Runtime V2 Application Layer (use-case facade)
+    overview:
+        id: 343fe672-b203-496c-a69f-b602fcc18420
+        title: Local Runtime V2 Application Layer (use-case facade)
+    tech_stack:
+        id: 3312849d-8ffd-4646-9e52-44511109e77e
+        title: Local Runtime V2 Application Layer (use-case facade)
+    unique_setup_and_commands:
+        id: 4f209d21-319b-4a17-9456-b129e09141f3
+        title: Local Runtime V2 Application Layer (use-case facade)

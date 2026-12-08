@@ -1,0 +1,28 @@
+schema_version: 1
+module_path: agent_modules/scheduler_session
+title: Cron 调度与会话诊断报告子模块
+scope:
+    - packages/agent-modules/cron/
+    - packages/agent-modules/session-report/
+source_files: []
+depends_on: []
+related_to:
+    - path: local_runtime_v2/service_layer/orchestration_services
+      reason: Cron 调度引擎在 agent_modules 与 local_runtime_v2/orchestration_services 均有实现，后者为宿主提供可插拔 cron 编排能力。
+    - path: local_runtime_v2/service_layer/diagnostics_infrastructure
+      reason: session_report 诊断制品收集由 scheduler_session 与 local_runtime_v2 diagnostics_infrastructure 共同依赖 @mavis/session-report 产出统一指标。
+kk_module_id: 1d98c8b7-2501-413a-a7a9-052eac483dcd
+kk_ordinal: 2
+kk_cards:
+    architecture_design:
+        id: 4a994187-89be-43b3-997e-dc9bfbca7337
+        title: Cron 调度与会话诊断报告子模块
+    coding_conventions:
+        id: 83f38784-b13e-495e-bec8-388f0b624569
+        title: Cron 调度与会话诊断报告子模块
+    overview:
+        id: 5fddd6b7-132a-4fea-9cf8-49cbf1036a63
+        title: Cron 调度与会话诊断报告子模块
+    tech_stack:
+        id: 0d388e27-c79a-4518-afa0-eaf2ed9a1418
+        title: Cron 调度与会话诊断报告子模块

@@ -1,0 +1,28 @@
+schema_version: 1
+module_path: sdk_packages
+title: MiniMax Code (mcode) 多语言 SDK 工具集
+scope:
+    - packages/code-sdk/
+    - packages/code-sdk-python/
+    - packages/mcode-tools-host/
+source_files: []
+depends_on: []
+related_to: []
+kk_module_id: 7ca22716-b5e7-4829-b576-626c29c00b1d
+kk_ordinal: 6
+kk_cards:
+    architecture_design:
+        id: e3ac6322-596b-4c96-b25a-c95910808b35
+        title: MiniMax Code (mcode) 多语言 SDK 工具集
+    coding_conventions:
+        id: f3008f61-c6ab-4bd2-8bfc-15ee5c1b5396
+        title: MiniMax Code (mcode) 多语言 SDK 工具集
+    overview:
+        id: 7eada58f-8d38-4989-ab93-a87deeca438c
+        title: MiniMax Code (mcode) 多语言 SDK 工具集
+    tech_stack:
+        id: 88c995e0-ea38-4800-b450-aa5d373cb3cb
+        title: MiniMax Code (mcode) 多语言 SDK 工具集
+    unique_setup_and_commands:
+        id: d5831763-18ec-47d4-b95d-c63b691dfe65
+        title: MiniMax Code (mcode) 多语言 SDK 工具集

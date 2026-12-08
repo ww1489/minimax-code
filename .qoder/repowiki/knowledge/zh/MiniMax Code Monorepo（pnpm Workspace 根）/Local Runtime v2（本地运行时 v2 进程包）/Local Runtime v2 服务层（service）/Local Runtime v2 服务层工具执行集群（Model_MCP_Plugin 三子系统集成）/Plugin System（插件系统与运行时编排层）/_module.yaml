@@ -1,0 +1,28 @@
+schema_version: 1
+module_path: local_runtime_v2/service_layer/tool_execution_cluster/plugin_system
+title: Plugin System（插件系统与运行时编排层）
+scope:
+    - packages/local-runtime-v2/src/service/plugin-system/
+source_files: []
+depends_on: []
+related_to:
+    - path: local_runtime_v2/service_layer/tool_execution_cluster/mcp_subsystem
+      reason: MCP 子系统提供工具发现与服务装配，被 AgentHost 和 Plugin Runtime 通过 @mavis/mcp 共享子层调用。
+kk_module_id: 6dd3f799-ee17-462d-b382-7707c99da882
+kk_ordinal: 2
+kk_cards:
+    architecture_design:
+        id: 25141342-a8c5-4e77-a29c-fcb415e8e393
+        title: Plugin System（插件系统与运行时编排层）
+    coding_conventions:
+        id: ffecd95b-3349-4e72-aee0-f46beede9182
+        title: Plugin System（插件系统与运行时编排层）
+    overview:
+        id: b15149da-4e30-4ec0-9614-6b11ca781e01
+        title: Plugin System（插件系统与运行时编排层）
+    tech_stack:
+        id: 9ebda589-3ebd-46cd-9b5a-cba31c7841c2
+        title: Plugin System（插件系统与运行时编排层）
+    unique_setup_and_commands:
+        id: a63ac815-7fed-491a-9008-6114c93b4bae
+        title: Plugin System（插件系统与运行时编排层）

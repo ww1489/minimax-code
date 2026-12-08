@@ -1,0 +1,27 @@
+schema_version: 1
+module_path: local_runtime_v2/service_layer/tool_execution_cluster
+title: Local Runtime v2 服务层工具执行集群（Model/MCP/Plugin 三子系统集成）
+scope:
+    - packages/local-runtime-v2/src/service/model-system/
+    - packages/local-runtime-v2/src/service/mcp/
+    - packages/local-runtime-v2/src/service/plugin-system/
+source_files: []
+depends_on: []
+related_to:
+    - path: local_runtime_v2/service_layer/agent_session_turn/turn_system
+      reason: Tool Execution Cluster 以 Model/MCP/Plugin 三子系统集成装配，被 turn-system 的 AgentHost 消费以提供工具执行能力。
+kk_module_id: 9836cf0c-45c7-48f4-aa6d-8bdd477e5336
+kk_ordinal: 1
+kk_cards:
+    architecture_design:
+        id: 32fa15aa-24a3-4263-bcc0-98a543e446de
+        title: Local Runtime v2 服务层工具执行集群（Model/MCP/Plugin 三子系统集成）
+    coding_conventions:
+        id: a91e6e61-ee80-47e0-adeb-f4124cf36095
+        title: Local Runtime v2 服务层工具执行集群（Model/MCP/Plugin 三子系统集成）
+    overview:
+        id: fa7eacaa-d22a-4773-94b8-6e78155b3ae4
+        title: Local Runtime v2 服务层工具执行集群（Model/MCP/Plugin 三子系统集成）
+    tech_stack:
+        id: 220ddfdf-39b9-4d60-ac98-c4ccf41bc93d
+        title: Local Runtime v2 服务层工具执行集群（Model/MCP/Plugin 三子系统集成）

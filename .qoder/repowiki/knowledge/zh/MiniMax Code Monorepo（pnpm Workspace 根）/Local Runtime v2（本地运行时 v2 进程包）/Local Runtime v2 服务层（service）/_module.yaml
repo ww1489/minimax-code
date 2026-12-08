@@ -1,0 +1,22 @@
+schema_version: 1
+module_path: local_runtime_v2/service_layer
+title: Local Runtime v2 服务层（service）
+scope:
+    - packages/local-runtime-v2/src/service/
+source_files: []
+depends_on: []
+related_to: []
+kk_module_id: f3772959-b57b-40aa-ba2d-57d49e26053c
+kk_cards:
+    architecture_design:
+        id: 0502cab7-8420-4686-a7b0-b0cd05de2bef
+        title: Local Runtime v2 服务层（service）
+    coding_conventions:
+        id: fde23aee-8882-4f11-8771-a73a4ece1a85
+        title: Local Runtime v2 服务层（service）
+    overview:
+        id: 3dde5b61-90bc-4495-8a12-7ae8d3fc45d1
+        title: Local Runtime v2 服务层（service）
+    tech_stack:
+        id: 1d94cc15-7160-47d5-aecc-d760ae1ebc16
+        title: Local Runtime v2 服务层（service）

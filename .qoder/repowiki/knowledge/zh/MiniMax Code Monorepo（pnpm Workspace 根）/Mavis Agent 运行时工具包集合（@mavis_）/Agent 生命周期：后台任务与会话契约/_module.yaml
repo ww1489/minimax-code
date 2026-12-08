@@ -1,0 +1,23 @@
+schema_version: 1
+module_path: agent_modules/agent_lifecycle
+title: Agent 生命周期：后台任务与会话契约
+scope:
+    - packages/agent-modules/background-task/
+    - packages/agent-modules/conversation-contract/
+source_files: []
+depends_on: []
+related_to: []
+kk_module_id: d272b3cb-e0fb-48d9-9d00-dd567ceb484b
+kk_cards:
+    architecture_design:
+        id: 7def35b4-0c4e-49ee-a71b-8ae8fbaa3609
+        title: Agent 生命周期：后台任务与会话契约
+    coding_conventions:
+        id: d16cf2de-a9f2-410c-8dfd-f3308abeae13
+        title: Agent 生命周期：后台任务与会话契约
+    overview:
+        id: febbfe8b-aa5e-45fb-9750-20722ecad830
+        title: Agent 生命周期：后台任务与会话契约
+    tech_stack:
+        id: 7ba918a6-04d0-409e-ace9-d6f4c539e155
+        title: Agent 生命周期：后台任务与会话契约

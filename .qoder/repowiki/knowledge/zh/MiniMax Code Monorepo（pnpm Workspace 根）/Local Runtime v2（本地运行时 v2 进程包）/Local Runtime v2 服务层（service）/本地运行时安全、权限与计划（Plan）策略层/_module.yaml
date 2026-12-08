@@ -1,0 +1,28 @@
+schema_version: 1
+module_path: local_runtime_v2/service_layer/safety_permission_policy
+title: 本地运行时安全、权限与计划（Plan）策略层
+scope:
+    - packages/local-runtime-v2/src/service/content-safety/
+    - packages/local-runtime-v2/src/service/permission/
+    - packages/local-runtime-v2/src/service/plan/
+source_files: []
+depends_on: []
+related_to: []
+kk_module_id: 6d78dc17-46a8-42c0-8c07-540f4217221d
+kk_ordinal: 5
+kk_cards:
+    architecture_design:
+        id: 42b52a48-0186-4dae-8771-ab4abc41d0b8
+        title: 本地运行时安全、权限与计划（Plan）策略层
+    coding_conventions:
+        id: d3b4ee3b-62e3-4194-9d9e-e4ee1ff0ff12
+        title: 本地运行时安全、权限与计划（Plan）策略层
+    overview:
+        id: 69d995f5-3c9d-4dc2-a37e-a09dfbba2091
+        title: 本地运行时安全、权限与计划（Plan）策略层
+    tech_stack:
+        id: 5c59b786-f55e-4d91-9303-ea86d235d650
+        title: 本地运行时安全、权限与计划（Plan）策略层
+    unique_setup_and_commands:
+        id: 034ccae1-2eaa-4b92-9d94-521f0cf42627
+        title: 本地运行时安全、权限与计划（Plan）策略层

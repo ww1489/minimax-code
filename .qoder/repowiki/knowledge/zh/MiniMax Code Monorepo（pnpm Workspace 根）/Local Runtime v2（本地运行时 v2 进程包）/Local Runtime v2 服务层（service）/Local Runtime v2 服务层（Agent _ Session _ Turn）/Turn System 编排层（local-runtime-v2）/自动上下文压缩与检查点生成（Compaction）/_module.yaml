@@ -1,0 +1,25 @@
+schema_version: 1
+module_path: local_runtime_v2/service_layer/agent_session_turn/turn_system/compaction
+title: 自动上下文压缩与检查点生成（Compaction）
+scope:
+    - packages/local-runtime-v2/src/service/turn-system/compaction/
+source_files: []
+depends_on: []
+related_to:
+    - path: agent_modules/context_manager
+      reason: Context Manager Token 预算管理能力被 Turn System Compaction 引用以评估历史长度、计量视觉 token 与预算控制。
+kk_module_id: b6ddb4af-b032-4ca7-a5fd-5d998802591e
+kk_ordinal: 1
+kk_cards:
+    architecture_design:
+        id: 2ab5ce4a-4cc3-480c-87e8-c89cc476498a
+        title: 自动上下文压缩与检查点生成（Compaction）
+    coding_conventions:
+        id: ff3ab420-b53b-4612-a2eb-8844ada32e39
+        title: 自动上下文压缩与检查点生成（Compaction）
+    overview:
+        id: 467bb3b8-98e8-48d8-9dd0-8814f6dcef28
+        title: 自动上下文压缩与检查点生成（Compaction）
+    tech_stack:
+        id: 87f357ed-6f5d-46a9-bc35-b9afa05aaf54
+        title: 自动上下文压缩与检查点生成（Compaction）

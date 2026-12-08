@@ -1,0 +1,23 @@
+schema_version: 1
+module_path: local_runtime_v2/service_layer/tool_execution_cluster/plugin_system/plugin_import
+title: GitHub 插件导入与名称冲突校验
+scope:
+    - packages/local-runtime-v2/src/service/plugin-system/plugin/import/
+source_files: []
+depends_on: []
+related_to: []
+kk_module_id: 1e00f296-07a3-4b98-ac0a-9476ae15d054
+kk_ordinal: 2
+kk_cards:
+    architecture_design:
+        id: bdbdd051-a8ee-46e3-a1c9-76ad0f03d57b
+        title: GitHub 插件导入与名称冲突校验
+    coding_conventions:
+        id: 9ca83704-09f5-45bf-b60a-a7111e9dd190
+        title: GitHub 插件导入与名称冲突校验
+    overview:
+        id: a5f2e6d8-5b9e-4dd7-b9b2-1fb7da8adb27
+        title: GitHub 插件导入与名称冲突校验
+    tech_stack:
+        id: 5e5f54e0-45c8-4c51-b325-4f881d1cc637
+        title: GitHub 插件导入与名称冲突校验

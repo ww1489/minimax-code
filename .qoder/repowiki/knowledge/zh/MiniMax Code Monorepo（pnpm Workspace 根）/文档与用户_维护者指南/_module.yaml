@@ -1,0 +1,23 @@
+schema_version: 1
+module_path: docs
+title: 文档与用户/维护者指南
+scope:
+    - docs/
+source_files: []
+depends_on: []
+related_to: []
+kk_module_id: c60e30fc-39f7-4cfb-a8a7-a2e5dd821470
+kk_ordinal: 13
+kk_cards:
+    architecture_design:
+        id: 36eaba3a-f4b7-4381-b487-57f01edb1638
+        title: 文档与用户/维护者指南
+    coding_conventions:
+        id: ebdb6fe2-a4ef-4518-b40a-40495022b91e
+        title: 文档与用户/维护者指南
+    overview:
+        id: 7d538021-559b-4e33-b4e6-57347f61a2e3
+        title: 文档与用户/维护者指南
+    tech_stack:
+        id: fe0822ad-9bde-4cf7-aaa7-9b699127cf83
+        title: 文档与用户/维护者指南

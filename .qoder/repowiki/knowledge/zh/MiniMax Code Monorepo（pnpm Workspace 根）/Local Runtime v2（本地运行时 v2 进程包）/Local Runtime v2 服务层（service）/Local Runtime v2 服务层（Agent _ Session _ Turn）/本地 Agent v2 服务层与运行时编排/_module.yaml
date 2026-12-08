@@ -1,0 +1,25 @@
+schema_version: 1
+module_path: local_runtime_v2/service_layer/agent_session_turn/agent_core
+title: 本地 Agent v2 服务层与运行时编排
+scope:
+    - packages/local-runtime-v2/src/service/agent/
+source_files: []
+depends_on: []
+related_to: []
+kk_module_id: 2b4218ac-89be-4f87-b1f1-81cbfc65b747
+kk_cards:
+    architecture_design:
+        id: 894eaa23-af86-4a8e-a727-a651b525e9c8
+        title: 本地 Agent v2 服务层与运行时编排
+    coding_conventions:
+        id: cd1aac07-258d-4f21-8e68-d65887a61460
+        title: 本地 Agent v2 服务层与运行时编排
+    overview:
+        id: d5e6a9cc-5625-4a85-ae53-7121b239c85e
+        title: 本地 Agent v2 服务层与运行时编排
+    tech_stack:
+        id: 88695337-6132-435a-a046-7b5b780a96c1
+        title: 本地 Agent v2 服务层与运行时编排
+    unique_setup_and_commands:
+        id: 6f1187ba-fb3f-43df-8690-dac7639aa2d0
+        title: 本地 Agent v2 服务层与运行时编排

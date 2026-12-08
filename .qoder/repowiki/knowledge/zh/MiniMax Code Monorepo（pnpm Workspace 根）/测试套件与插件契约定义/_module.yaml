@@ -1,0 +1,35 @@
+schema_version: 1
+module_path: root_tests
+title: 测试套件与插件契约定义
+scope:
+    - test/
+    - schemas/
+    - tools/
+    - third_party/
+    - release/
+    - test-vectors/
+source_files: []
+depends_on: []
+related_to:
+    - path: local_runtime_v2/service_layer/tool_execution_cluster/plugin_system
+      reason: Root Tests 聚合 vitest 套件编排与插件契约定义（Plugin V1 JSON Schema），为本地运行时插件验证提供基座。
+    - path: ci_github
+      reason: root_tests 聚合端到端测试与 vitest 套件编排，并校验 plugin schema；被 ci_github 工作流在 CI 中调用执行。
+kk_module_id: 51bdd1bf-1cde-4e36-89fd-9f1eb787dcb9
+kk_ordinal: 17
+kk_cards:
+    architecture_design:
+        id: 68f12304-f907-480b-8570-27f89648dfe6
+        title: 测试套件与插件契约定义
+    coding_conventions:
+        id: 7d645c26-9c1d-4824-8746-b2fe0680d283
+        title: 测试套件与插件契约定义
+    overview:
+        id: bc8371bc-5415-4d65-85f3-d8c8f06243e0
+        title: 测试套件与插件契约定义
+    tech_stack:
+        id: 64b46e69-d6fc-4957-84bb-773c812d2d2f
+        title: 测试套件与插件契约定义
+    unique_setup_and_commands:
+        id: bc48a4d4-b7ed-4145-91f7-5bd49abed8a0
+        title: 测试套件与插件契约定义

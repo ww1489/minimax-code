@@ -1,0 +1,27 @@
+schema_version: 1
+module_path: shared_lib
+title: Mavis 共享工具与运行时协议库 (@mavis/shared)
+scope:
+    - packages/shared/
+source_files: []
+depends_on: []
+related_to:
+    - path: protocol_and_oauth
+      reason: shared_lib 与 protocol_and_oauth 共享运行时协议常量/枚举（如 @mavis/protocol），共同定义进程内 IPC 通信协议。
+    - path: agent_runtime
+      reason: shared_lib 提供跨环境通用类型、日志指标、消息协议，被 agent_runtime、agent_tools、local_runtime 等本地运行时代码复用。
+kk_module_id: 0dd808e0-bd99-460c-924a-0602a43c58c9
+kk_ordinal: 8
+kk_cards:
+    architecture_design:
+        id: 32eb81ac-2a5b-4514-9c3a-7229a44c52c3
+        title: Mavis 共享工具与运行时协议库 (@mavis/shared)
+    coding_conventions:
+        id: 5c688666-7012-4a01-ae50-b3002a425ce3
+        title: Mavis 共享工具与运行时协议库 (@mavis/shared)
+    overview:
+        id: ae17bef7-d203-433f-8acd-ab322823729e
+        title: Mavis 共享工具与运行时协议库 (@mavis/shared)
+    tech_stack:
+        id: 002a36e5-7ad5-4aea-a04a-aabf154bf977
+        title: Mavis 共享工具与运行时协议库 (@mavis/shared)

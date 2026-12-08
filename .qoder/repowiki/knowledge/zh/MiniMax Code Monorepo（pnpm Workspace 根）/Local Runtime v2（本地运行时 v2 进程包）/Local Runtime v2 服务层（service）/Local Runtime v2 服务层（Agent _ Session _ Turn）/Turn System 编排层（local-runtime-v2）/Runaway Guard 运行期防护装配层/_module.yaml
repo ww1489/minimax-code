@@ -1,0 +1,28 @@
+schema_version: 1
+module_path: local_runtime_v2/service_layer/agent_session_turn/turn_system/runaway_guard
+title: Runaway Guard 运行期防护装配层
+scope:
+    - packages/local-runtime-v2/src/service/turn-system/runaway-guard/
+source_files: []
+depends_on: []
+related_to:
+    - path: local_runtime_v2/service_layer/agent_session_turn/turn_system/agent_host
+      reason: Runaway Guard 作为 turn-system 扩展注入到 AgentHost 执行链路，监听工具调用事件并上报策略。
+similar_to:
+    - path: agent_modules/runaway_guard
+      reason: Turn System Runaway Guard 与 agent_modules/runaway_guard 共享失控检测思路，前者为生产装配扩展、后者为独立 runbook 子模块。
+kk_module_id: 27598040-b305-4eb9-9199-85986e787381
+kk_ordinal: 5
+kk_cards:
+    architecture_design:
+        id: e04b913e-ad7d-415c-913c-1d4736917514
+        title: Runaway Guard 运行期防护装配层
+    coding_conventions:
+        id: 22685b43-408b-4142-9887-a232e8196cf7
+        title: Runaway Guard 运行期防护装配层
+    overview:
+        id: c1762086-b73f-4b53-a419-bf155827215a
+        title: Runaway Guard 运行期防护装配层
+    tech_stack:
+        id: e38becbc-3b84-4866-8869-03d70676bfa1
+        title: Runaway Guard 运行期防护装配层

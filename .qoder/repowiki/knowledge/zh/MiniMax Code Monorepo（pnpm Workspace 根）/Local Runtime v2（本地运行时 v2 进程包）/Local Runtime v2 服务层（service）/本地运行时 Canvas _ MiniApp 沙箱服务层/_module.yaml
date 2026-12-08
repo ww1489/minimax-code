@@ -1,0 +1,25 @@
+schema_version: 1
+module_path: local_runtime_v2/service_layer/canvas_sandbox_miniapp
+title: 本地运行时 Canvas / MiniApp 沙箱服务层
+scope:
+    - packages/local-runtime-v2/src/service/canvas/
+    - packages/local-runtime-v2/src/service/sandbox/
+    - packages/local-runtime-v2/src/service/miniapp/
+source_files: []
+depends_on: []
+related_to: []
+kk_module_id: e7f37aa1-4edd-4332-8246-72906a1f4117
+kk_ordinal: 2
+kk_cards:
+    architecture_design:
+        id: f615e4f6-843a-4d57-b0a6-f2d5ea6d44f5
+        title: 本地运行时 Canvas / MiniApp 沙箱服务层
+    coding_conventions:
+        id: 186c0def-f984-4957-8f4d-ea8c110627c0
+        title: 本地运行时 Canvas / MiniApp 沙箱服务层
+    overview:
+        id: e3e0a217-eed5-4d6f-99ee-befcf69d1523
+        title: 本地运行时 Canvas / MiniApp 沙箱服务层
+    tech_stack:
+        id: cbcb6f8f-45dc-4c26-9311-ead91082d3ac
+        title: 本地运行时 Canvas / MiniApp 沙箱服务层
